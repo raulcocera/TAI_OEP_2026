@@ -63,8 +63,7 @@
         {
           "title": "CI, entrega y despliegue",
           "lines": [
-            "Forman un continuo con automatización creciente, desde validar cada integración hasta llevarla a producción sin intervención.",
-            "Integración continua: integrar a menudo y validar automáticamente.",
+            "Integración continua: integrar a menudo y validar automáticamente (forman un continuo con automatización creciente).",
             "Entrega continua: versión desplegable; pasar a producción puede requerir decisión manual.",
             "Despliegue continuo: promoción a producción automatizada si supera controles."
           ]

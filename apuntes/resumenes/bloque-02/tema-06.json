@@ -8,17 +8,15 @@
         {
           "title": "Clases de aprendizaje",
           "lines": [
-            "El **aprendizaje automático** se clasifica según el tipo de datos y de señal disponible para entrenar el modelo.",
             "Supervisado: ejemplos etiquetados. Clasificación predice clases; regresión, valores.",
             "No supervisado: descubre estructura; autosupervisado: objetivos obtenidos de los datos.",
-            "Refuerzo: acciones guiadas por recompensas."
+            "Refuerzo: acciones guiadas por recompensas (clasificación según tipo de datos y señal disponible)."
           ]
         },
         {
           "title": "Entrenar y evaluar",
           "lines": [
-            "Un modelo se construye en fases separadas para evitar que la evaluación quede contaminada por los propios datos de entrenamiento.",
-            "Entrenamiento ajusta parámetros; validación orienta la configuración; prueba estima generalización.",
+            "Entrenamiento ajusta parámetros; validación orienta la configuración; prueba estima generalización (evita contaminar la evaluación).",
             "Fuga de datos: uso de información que no estaría disponible en el uso real. Sobreajuste: aprender ruido o detalles del entrenamiento.",
             "Lote reúne ejemplos; época = pasada por el conjunto; inferencia aplica el modelo entrenado."
           ]

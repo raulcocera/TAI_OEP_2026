@@ -8,7 +8,6 @@
         {
           "title": "Riesgo y objetivos",
           "lines": [
-            "Toda medida de seguridad busca sostener estos tres pilares frente a amenazas que explotan vulnerabilidades.",
             "Confidencialidad: solo acceso autorizado; integridad: evitar alteración indebida; disponibilidad: servicio accesible.",
             "Amenaza puede aprovechar vulnerabilidad y causar impacto sobre un activo.",
             "Clasifica riesgo y aplica controles preventivos, de detección y de recuperación."
@@ -17,8 +16,7 @@
         {
           "title": "Control de accesos",
           "lines": [
-            "El acceso se gestiona en tres fases que conviene distinguir para aplicar el control correcto en cada una.",
-            "Autenticar: comprobar identidad; autorizar: decidir acciones permitidas; auditar: registrar.",
+            "Autenticar: comprobar identidad; autorizar: decidir acciones permitidas; auditar: registrar (tres fases que conviene distinguir).",
             "Mínimo privilegio y separación de funciones limitan el daño.",
             "MFA exige factores de categorías distintas, no dos contraseñas."
           ]

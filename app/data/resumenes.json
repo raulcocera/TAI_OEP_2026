@@ -27,16 +27,16 @@
             "title": "Principios y estructura del título I",
             "lines": [
               "Art. 1 · Estado social y democrático de Derecho, soberanía del pueblo español y monarquía parlamentaria.",
-              "Art. 14 · Igualdad ante la ley, antes de las dos secciones del capítulo II. El art. 9.2 impulsa la igualdad real y efectiva.",
+              "Art. 14 · Igualdad ante la ley, antes de las dos secciones del capítulo II.",
               "**15–29** · Derechos fundamentales y libertades públicas. **30–38** · Derechos y deberes de los ciudadanos."
             ]
           },
           {
             "title": "Libertades y sus límites",
             "lines": [
-              "Art. 18.2 · Entrada en domicilio con consentimiento o resolución judicial, salvo flagrante delito. Art. 18.3 · Secreto de las comunicaciones, salvo resolución judicial.",
-              "Art. 21 · Reunión pacífica y sin armas, sin autorización previa. Las reuniones en lugares de tránsito público y las manifestaciones requieren **comunicación previa**.",
-              "Art. 25 · Legalidad penal y sancionadora. Se aplica la ley vigente cuando se produjeron los hechos."
+              "Art. 18.2–3 · Entrada en domicilio y secreto de las comunicaciones, salvo resolución judicial o flagrante delito.",
+              "Art. 21 · Reunión pacífica y sin armas, sin autorización previa. En tránsito público y manifestaciones requiere **comunicación previa**.",
+              "Art. 25 · Legalidad penal y sancionadora según la ley vigente en los hechos."
             ]
           },
           {
@@ -127,59 +127,57 @@
           {
             "title": "Cortes Generales y Congreso",
             "lines": [
-              "Las Cortes representan al pueblo español, legislan, aprueban los presupuestos y controlan al Gobierno. El mandato de ambas Cámaras es de **4 años** o hasta su disolución.",
-              "Congreso · La CE prevé 300–400 diputados. La LOREG fija **350**, con 2 como mínimo por provincia y 1 en Ceuta y 1 en Melilla."
+              "Las Cortes representan al pueblo, legislan y controlan al Gobierno; mandato de **4 años** o hasta disolución.",
+              "Congreso · La CE prevé 300–400 diputados; LOREG fija **350** (2 por provincia, 1 en Ceuta y 1 en Melilla)."
             ]
           },
           {
             "title": "Senado y representación territorial",
             "lines": [
-              "**209 electivos** tras separar Ibiza y Formentera. 4 por provincia no insular, 3 por isla mayor, 1 por cada isla menor del art. 69.3 y 2 por ciudad autónoma.",
-              "Cada comunidad designa **1 más otro por cada millón** de habitantes. El Senado autoriza por mayoría absoluta las medidas del art. 155 tras un requerimiento desatendido."
+              "Cámara de representación territorial: **209 electivos** (4 por provincia, 3 por isla mayor, 1 por isla menor –art. 69.3– y 2 por ciudad autónoma).",
+              "Cada comunidad designa **1 más otro por millón** de habitantes; el Senado autoriza el art. 155 tras requerimiento desatendido."
             ]
           },
           {
             "title": "Órganos y grupos parlamentarios",
             "lines": [
-              "Mesa · **9** miembros en el Congreso y **7** en el Senado. Cada Diputación Permanente tiene al menos **21** miembros.",
-              "Grupos · 15 diputados o 10 senadores como mínimos ordinarios. Desde la XVI legislatura, vía alternativa del Congreso con al menos **5 escaños** y media del **10 %** de votos válidos donde obtuvo representación o **3 %** nacional."
+              "Mesa · **9** en el Congreso y **7** en el Senado (dirige cada Cámara); Diputación Permanente, al menos **21**.",
+              "Grupos · 15 diputados o 10 senadores; desde la XVI legislatura, alternativa de **5 escaños** y **10 %** de votos (o **3 %** nacional)."
             ]
           },
           {
             "title": "Confianza del Congreso",
             "lines": [
-              "**Investidura** · Absoluta o simple en segunda votación, 48 h después. **Cuestión de confianza** · Mayoría simple.",
-              "**Moción de censura** · Al menos 35 diputados y candidato alternativo. Se aprueba por mayoría absoluta (176 de 350)."
+              "**Investidura** · Absoluta o simple en segunda votación (48 h), vincula al Gobierno con el Congreso. **Confianza** · Mayoría simple.",
+              "**Censura** · 35 diputados y candidato alternativo; mayoría absoluta (176 de 350)."
             ]
           },
           {
             "title": "Veto, enmiendas y ley orgánica",
             "lines": [
-              "El Senado dispone de **2 meses** desde la recepción, o **20 días naturales** en tramitación urgente.",
-              "Veto por mayoría absoluta del Senado. El Congreso lo levanta por absoluta o, pasados 2 meses desde el veto, por simple. Decide las enmiendas por simple.",
-              "Ley orgánica · Mayoría absoluta del Congreso en la votación final del conjunto."
+              "Senado · **2 meses** (20 días si urgente) para frenar un proyecto; veta por absoluta, el Congreso lo levanta por absoluta o, tras 2 meses, por simple.",
+              "Ley orgánica · Mayoría absoluta del Congreso en la votación final."
             ]
           },
           {
             "title": "Iniciativa y normas del Gobierno",
             "lines": [
-              "Proyecto de ley del Gobierno. Iniciativa popular con **500.000 firmas acreditadas** y materias excluidas.",
-              "Decreto-ley · Extraordinaria y urgente necesidad. El Congreso lo convalida o deroga en **30 días** desde su promulgación.",
-              "Decreto legislativo · Delegación de las Cortes mediante ley de bases para texto articulado o ley ordinaria para texto refundido."
+              "Proyecto de ley del Gobierno (rango de ley); iniciativa popular con **500.000 firmas** y materias excluidas.",
+              "Decreto-ley · Urgente necesidad, convalidado o derogado en **30 días**. Decreto legislativo · bases (texto articulado) u ordinaria (refundido)."
             ]
           },
           {
             "title": "Reforma ordinaria (art. 167)",
             "lines": [
-              "**3/5 de cada Cámara**. Si persiste el desacuerdo tras la comisión paritaria, cabe aprobación por **2/3 del Congreso** con mayoría absoluta del Senado.",
-              "Referéndum si lo pide **1/10** de cualquier Cámara en los **15 días** siguientes a la aprobación."
+              "**3/5 de cada Cámara**, o **2/3 del Congreso** con absoluta del Senado si hay desacuerdo tras comisión paritaria; no disuelve Cámaras.",
+              "Referéndum si lo pide **1/10** de alguna Cámara en **15 días**."
             ]
           },
           {
             "title": "Reforma agravada (art. 168)",
             "lines": [
-              "Revisión total o reforma parcial de los arts. **1–9, 15–29 o 56–65**.",
-              "**2/3 de cada Cámara**, disolución, ratificación por las nuevas Cámaras y aprobación del texto por **2/3 de cada una**. Referéndum obligatorio."
+              "Revisión total o parcial de los arts. **1–9, 15–29 o 56–65** (núcleo más sensible de la Constitución).",
+              "**2/3 de cada Cámara**, disolución, ratificación por las nuevas Cámaras y **2/3** de cada una; referéndum obligatorio."
             ]
           }
         ]
@@ -190,48 +188,49 @@
           {
             "title": "Tribunal Constitucional (art. 159)",
             "lines": [
-              "El Rey nombra a **12 magistrados**. Proponen 4 el Congreso y 4 el Senado, por 3/5 cada Cámara, 2 el Gobierno y 2 el CGPJ.",
-              "Juristas de reconocida competencia con **más de 15 años** de ejercicio. Mandato de **9 años** con renovación por tercios cada **3**.",
-              "Pleno de 12, dos Salas de 6 y Secciones de 3. La presidencia se elige por el Pleno y la nombra el Rey por 3 años."
+              "El TC es el intérprete supremo de la Constitución.",
+              "El Rey nombra a **12 magistrados**: 4 el Congreso y 4 el Senado (3/5 cada Cámara), 2 el Gobierno y 2 el CGPJ.",
+              "Juristas con **más de 15 años** de ejercicio; mandato de **9 años**, renovado por tercios cada **3**. Pleno de 12, dos Salas de 6 y Secciones de 3; la presidencia la nombra el Rey por 3 años."
             ]
           },
           {
             "title": "Recurso y cuestión de inconstitucionalidad",
             "lines": [
-              "Recurso directo contra norma con rango de ley. **3 meses** desde su publicación. **9 meses** para el presidente del Gobierno o el ejecutivo autonómico si se cumplen los requisitos del art. 33.2 LOTC.",
-              "Legitimados: presidente del Gobierno, Defensor, 50 diputados, 50 senadores y órganos autonómicos en los términos del art. 32 LOTC.",
-              "Cuestión planteada por un juez o tribunal si la validez de la norma aplicable determina el fallo. Se suspende el proceso de origen."
+              "Son las dos vías para controlar la constitucionalidad de una norma con rango de ley.",
+              "Recurso directo · **3 meses** desde la publicación (**9 meses** para el presidente del Gobierno o el ejecutivo autonómico, art. 33.2 LOTC).",
+              "Legitimados: presidente del Gobierno, Defensor, 50 diputados, 50 senadores y órganos autonómicos (art. 32 LOTC). Cuestión: la plantea un juez si la validez de la norma determina el fallo, y suspende el proceso."
             ]
           },
           {
             "title": "Amparo (arts. 42–44 LOTC)",
             "lines": [
+              "Protege frente a vulneraciones concretas de derechos fundamentales.",
               "Acto parlamentario sin valor de ley: **3 meses** desde su firmeza.",
-              "Actuación administrativa: **20 días**. Actuación judicial: **30 días**. Ambos desde la notificación de la resolución judicial correspondiente.",
-              "La demanda debe justificar la **especial trascendencia constitucional**."
+              "Administrativa: **20 días**. Judicial: **30 días**, ambos desde la notificación. Exige justificar la **especial trascendencia constitucional**."
             ]
           },
           {
             "title": "Controles previos y conflictos",
             "lines": [
-              "Estatutos: **3 días** desde la publicación del texto aprobado en el BOCG. El recurso suspende los trámites posteriores.",
-              "Tratados: control antes del consentimiento del Estado. Si hay contradicción con la CE, se requiere revisión constitucional.",
-              "Conflictos de competencia territoriales o de atribuciones entre órganos constitucionales. Si el Gobierno invoca el art. 161.2 CE, el TC ratifica o levanta la suspensión en **5 meses** como máximo."
+              "El TC también actúa antes de que una norma entre en vigor o ante conflictos entre órganos.",
+              "Estatutos: **3 días** desde la publicación del texto en el BOCG; el recurso suspende los trámites.",
+              "Tratados: control antes del consentimiento del Estado. Conflictos entre órganos o territorios: si el Gobierno invoca el art. 161.2 CE, el TC resuelve la suspensión en **5 meses** como máximo."
             ]
           },
           {
             "title": "Elección del Defensor del Pueblo",
             "lines": [
-              "Alto comisionado de las Cortes por **5 años**. Elección inicial por **3/5 del Congreso** y ratificación por **3/5 del Senado** en un máximo de 20 días.",
-              "En propuestas sucesivas se mantienen los 3/5 en el Congreso y basta la mayoría absoluta en el Senado. Ambos presidentes acreditan el nombramiento."
+              "El Defensor es el alto comisionado de las Cortes para la defensa de los derechos.",
+              "Elección inicial por **3/5 del Congreso** y ratificación por **3/5 del Senado**, en un máximo de 20 días (mandato de **5 años**).",
+              "En propuestas sucesivas se mantienen los 3/5 del Congreso y basta la absoluta en el Senado."
             ]
           },
           {
             "title": "Quejas, investigación y efectos",
             "lines": [
-              "Investiga de oficio o por queja. La queja es gratuita y se presenta en **1 año** desde que se conocen los hechos. La queja deja correr los plazos de recurso.",
-              "Puede recomendar y sugerir medidas sin anular actos. Las actuaciones del art. 30.1 LODP requieren respuesta escrita en **1 mes**.",
-              "Puede interponer recurso de inconstitucionalidad y de amparo."
+              "Su actuación es de supervisión: investiga y recomienda, pero no anula actos.",
+              "Investiga de oficio o por queja gratuita, presentada en **1 año** desde los hechos; no interrumpe los plazos de recurso.",
+              "Puede recomendar sin anular actos; las actuaciones del art. 30.1 LODP exigen respuesta en **1 mes**. Puede interponer recurso de inconstitucionalidad y amparo."
             ]
           }
         ]
@@ -250,45 +249,44 @@
           {
             "title": "Composición y función constitucional",
             "lines": [
-              "Presidente, vicepresidentes si los hay y ministros. Dirige la política interior y exterior, la Administración civil y militar y la defensa (arts. 97–98 CE).",
+              "Presidente, vicepresidentes si los hay y ministros; dirige la política interior y exterior, la Administración civil y militar y la defensa (arts. 97–98 CE).",
               "Ejerce la **función ejecutiva** y la **potestad reglamentaria**."
             ]
           },
           {
             "title": "Órganos del Gobierno y de apoyo",
             "lines": [
-              "**Consejo de Ministros y Comisiones Delegadas** son órganos colegiados. Las Delegadas resuelven asuntos que no deban elevarse al Consejo.",
-              "La **Comisión General de Secretarios de Estado y Subsecretarios** prepara asuntos sin decidir por delegación. El Secretariado presta apoyo técnico y los Gabinetes asesoran."
+              "**Consejo de Ministros y Comisiones Delegadas** son órganos colegiados; las Delegadas resuelven asuntos que no deban elevarse al Consejo.",
+              "La **Comisión General de Secretarios de Estado y Subsecretarios** prepara asuntos sin decidir. El Secretariado presta apoyo técnico y los Gabinetes asesoran."
             ]
           },
           {
             "title": "Investidura, nombramiento y cese",
             "lines": [
-              "El Rey propone tras consultar a los grupos políticos con representación parlamentaria. Mayoría **absoluta** del Congreso o **simple** en segunda votación, 48 h después.",
+              "El Rey propone tras consultar a los grupos con representación parlamentaria; mayoría **absoluta** del Congreso o **simple** en segunda votación, 48 h después.",
               "Si pasan **2 meses** desde la primera votación sin investidura, el Rey disuelve ambas Cámaras con refrendo del presidente del Congreso.",
-              "El Rey nombra a vicepresidentes y ministros a propuesta del presidente. Cese del Gobierno tras elecciones generales, pérdida de confianza, dimisión o fallecimiento del presidente."
+              "El Rey nombra a vicepresidentes y ministros a propuesta del presidente. Cese tras elecciones generales, pérdida de confianza, dimisión o fallecimiento del presidente."
             ]
           },
           {
             "title": "Atribuciones y delegación",
             "lines": [
-              "El presidente dirige y coordina. Cada ministro ejerce la potestad reglamentaria en su departamento.",
+              "El presidente dirige y coordina (puede delegar funciones en órganos colegiados inferiores); cada ministro ejerce la potestad reglamentaria en su departamento.",
               "El Consejo aprueba proyectos de ley, incluido el de Presupuestos, y reglamentos de su competencia.",
-              "A propuesta del presidente, el Consejo puede delegar **funciones administrativas** en las Comisiones Delegadas o asumir un asunto suyo por **acuerdo motivado** (avocación)."
+              "El Consejo puede delegar **funciones administrativas** en las Comisiones Delegadas o asumir un asunto suyo por **acuerdo motivado** (avocación)."
             ]
           },
           {
             "title": "Instrumentos normativos",
             "lines": [
               "**Real decreto legislativo** · Delegación de las Cortes, por ley de bases para texto articulado o ley ordinaria para texto refundido.",
-              "**Real decreto-ley** · Extraordinaria y urgente necesidad. El Congreso convalida o deroga en **30 días** desde la promulgación.",
-              "Un real decreto reglamentario tiene rango superior a una orden ministerial reglamentaria."
+              "**Real decreto-ley** · Extraordinaria y urgente necesidad; el Congreso convalida o deroga en **30 días**. El real decreto reglamentario tiene rango superior a la orden ministerial."
             ]
           },
           {
             "title": "Elaboración de normas",
             "lines": [
-              "**Consulta previa** · Antes del texto, **15 días naturales**. **Audiencia e información pública** · Sobre el texto redactado, **15 días hábiles**. Son plazos mínimos ordinarios.",
+              "**Consulta previa** · Antes del texto, **15 días naturales**. **Audiencia e información pública** · Sobre el texto redactado, **15 días hábiles**.",
               "Memoria de impacto preceptiva. En urgencia, dispensa de consulta previa y audiencia de **7 días hábiles** cuando proceda."
             ]
           }
@@ -300,9 +298,8 @@
           {
             "title": "Control y Gobierno en funciones",
             "lines": [
-              "**Congreso y Senado** controlan al Gobierno, incluso en funciones. Solo ante el **Congreso** responde solidariamente de su gestión política.",
-              "En funciones se limita al despacho ordinario, salvo urgencia acreditada o interés general justificado.",
-              "Quedan vedados la disolución, el referéndum consultivo y la cuestión de confianza. El Gobierno tampoco presenta proyectos de ley ni aprueba el proyecto de Presupuestos."
+              "**Congreso y Senado** controlan al Gobierno (que no cesa aunque esté en funciones); ante el **Congreso** responde de su gestión.",
+              "Se limita al despacho ordinario, salvo urgencia o interés general; no disuelve, ni plantea referéndum o confianza, ni presenta proyectos."
             ]
           },
           {
@@ -315,36 +312,36 @@
           {
             "title": "Moción de censura",
             "lines": [
-              "Mínimo **1/10** de diputados (35) y candidato alternativo. Votación tras **5 días**, con alternativas en los **2 primeros**.",
-              "Mayoría **absoluta** (176 de 350). Si prospera, dimite el Gobierno y queda investido el candidato. Si fracasa, sus firmantes esperan otro período de sesiones."
+              "Instrumento de la oposición: **1/10** de diputados (35) y candidato alternativo; votación tras **5 días** (alternativas en los 2 primeros).",
+              "Mayoría **absoluta** (176 de 350); si prospera, dimite el Gobierno y queda investido el candidato. Si fracasa, otro período de sesiones."
             ]
           },
           {
             "title": "Disolución ordinaria (art. 115 CE)",
             "lines": [
-              "El presidente propone tras deliberación del Consejo de Ministros. El Rey decreta y el presidente refrenda.",
+              "El presidente propone tras deliberación del Consejo de Ministros, con límites frente a su uso abusivo; el Rey decreta y el presidente refrenda.",
               "Se impide con censura en trámite o antes de **1 año** desde la anterior, salvo el art. 99.5 CE."
             ]
           },
           {
             "title": "Alarma, excepción y sitio",
             "lines": [
-              "**Alarma** · Gobierno hasta **15 días**. El Congreso recibe información y autoriza la prórroga.",
-              "**Excepción** · Gobierno con autorización previa del Congreso. Hasta **30 días**, prorrogables por otros **30** con autorización.",
-              "**Sitio** · Congreso por **mayoría absoluta**, a propuesta exclusiva del Gobierno."
+              "**Alarma** · Gobierno hasta **15 días**; el Congreso recibe información y autoriza la prórroga.",
+              "**Excepción** · Autorización previa del Congreso, hasta **30 días**, prorrogables por otros **30**.",
+              "**Sitio** · Mayoría **absoluta** del Congreso, a propuesta exclusiva del Gobierno."
             ]
           },
           {
             "title": "Otras intervenciones de las Cámaras",
             "lines": [
               "El Gobierno presenta el proyecto de Presupuestos y las Cortes examinan, enmiendan y aprueban.",
-              "Por **mayoría absoluta**, el Congreso autoriza el referéndum consultivo y el Senado las medidas del art. 155 tras requerimiento desatendido."
+              "**Mayoría absoluta**: el Congreso autoriza el referéndum consultivo; el Senado, el art. 155 tras requerimiento desatendido."
             ]
           },
           {
             "title": "Responsabilidad penal (art. 102 CE)",
             "lines": [
-              "Presidente y demás miembros del Gobierno ante la Sala de lo Penal del Tribunal Supremo.",
+              "Fuero especial: presidente y demás miembros del Gobierno ante la Sala de lo Penal del Tribunal Supremo.",
               "Por traición o delito contra la seguridad del Estado en el ejercicio de sus funciones, se exige iniciativa de **1/4** del Congreso (88) y mayoría **absoluta**."
             ]
           }
@@ -364,20 +361,21 @@
           {
             "title": "Clases y acceso",
             "lines": [
-              "Funcionario de carrera, interino, laboral y eventual. El eventual realiza funciones de confianza o asesoramiento especial.",
+              "Funcionario de carrera, interino, laboral y eventual (régimen distinto cada uno); el eventual realiza funciones de confianza o asesoramiento especial.",
               "Acceso: igualdad, mérito y capacidad; publicidad y transparencia."
             ]
           },
           {
             "title": "Interinidad por vacante",
             "lines": [
-              "Tres años como regla. Si el proceso queda desierto, cabe nuevo nombramiento interino.",
+              "Cubre temporalmente una plaza vacante hasta su provisión definitiva; tres años como regla. Si el proceso queda desierto, cabe nuevo nombramiento interino.",
               "Puede continuar hasta que se resuelva la convocatoria publicada dentro de los tres años, en los términos del art. 10.4."
             ]
           },
           {
             "title": "Derechos y deberes",
             "lines": [
+              "Los empleados públicos tienen derechos laborales propios y deberes de conducta derivados de su función.",
               "Vacaciones: 22 días hábiles por año completo; asuntos particulares: 6 al año como regla básica.",
               "Teletrabajo voluntario y reversible salvo excepciones justificadas.",
               "Imparcialidad, objetividad, diligencia e integridad guían la conducta."
@@ -386,6 +384,7 @@
           {
             "title": "Permisos clave",
             "lines": [
+              "El EBEP regula permisos retribuidos para situaciones familiares relevantes, con plazos según el grado de parentesco.",
               "Hospitalización: 5 días hábiles para cónyuge, pareja, primer grado o conviviente con cuidado efectivo; 4 para segundo grado.",
               "Duelo: 10 días hábiles para cónyuge, pareja de hecho o primer grado por consanguinidad. Primer grado por afinidad o segundo por consanguinidad o afinidad: 3 en la misma localidad, 5 en distinta.",
               "Nacimiento y cuidado: 20 semanas por persona, 34 en monoparentalidad. La parte adicional del RDL 42/2026 se solicita desde el 1 de marzo de 2027."
@@ -394,13 +393,14 @@
           {
             "title": "Provisión y carrera",
             "lines": [
-              "Concurso: ordinario. Libre designación: convocatoria pública y apreciación de idoneidad.",
+              "Concurso (ordinario) y libre designación (convocatoria pública y apreciación de idoneidad), con distinta valoración de méritos.",
               "Carrera horizontal: progresa sin cambiar de puesto. Promoción interna: acceso a otro cuerpo o escala."
             ]
           },
           {
             "title": "Situaciones y disciplina",
             "lines": [
+              "Las situaciones administrativas y el régimen disciplinario regulan la relación del empleado con la Administración.",
               "Servicio activo, especiales, otras Administraciones, excedencia y suspensión.",
               "Faltas muy graves, graves y leves prescriben en 3 años, 2 años y 6 meses. Sus sanciones: 3 años, 2 años y 1 año.",
               "Incompatibilidades: regla de un puesto público; compatibilidad excepcional con reconocimiento o autorización."
@@ -414,6 +414,7 @@
           {
             "title": "Publicidad activa y acceso",
             "lines": [
+              "La Ley de Transparencia combina la difusión de oficio con el derecho de cualquiera a solicitar información.",
               "Publicidad activa: difundir información de oficio, periódica y actualizada.",
               "Acceso: cualquier persona puede solicitar información pública, sin obligación de motivar."
             ]
@@ -421,6 +422,7 @@
           {
             "title": "Límites y admisión",
             "lines": [
+              "El acceso a la información pública no es absoluto: puede limitarse o inadmitirse en los supuestos tasados por la ley.",
               "Los límites del art. 14 se ponderan y justifican; datos personales: régimen del art. 15.",
               "Acceso parcial si procede; inadmisión del art. 18 exige motivación y no equivale a denegación por límite."
             ]
@@ -428,6 +430,7 @@
           {
             "title": "Plazos de acceso",
             "lines": [
+              "La resolución de una solicitud de acceso sigue plazos propios, distintos de los del procedimiento administrativo general.",
               "Un mes desde recepción por órgano competente, ampliable otro por volumen o complejidad con aviso previo.",
               "Silencio desestimatorio. Si no se entrega al notificar la resolución, acceso en hasta 10 días."
             ]
@@ -435,6 +438,7 @@
           {
             "title": "Reclamación",
             "lines": [
+              "Frente a la denegación de acceso cabe una reclamación específica, previa y potestativa, antes de acudir a los tribunales.",
               "Ante el CTBG u órgano autonómico competente: potestativa y previa al contencioso.",
               "Plazo de interposición: un mes. Resolución y notificación: tres meses; silencio desestimatorio."
             ]
@@ -442,6 +446,7 @@
           {
             "title": "Buen gobierno",
             "lines": [
+              "La Ley de Transparencia también fija principios éticos y de actuación exigibles a los cargos públicos.",
               "Principios de actuación para responsables públicos incluidos en la Ley 19/2013.",
               "CTBG: vela por la publicidad activa y el derecho de acceso. No tramita ordinariamente la solicitud inicial."
             ]
@@ -449,6 +454,7 @@
           {
             "title": "Agenda 2030",
             "lines": [
+              "Es el marco internacional de desarrollo sostenible que orienta las políticas públicas hasta 2030.",
               "17 ODS y 169 metas, de alcance universal.",
               "Cinco ámbitos: personas, planeta, prosperidad, paz y alianzas."
             ]
@@ -470,6 +476,7 @@
           {
             "title": "Mapa normativo",
             "lines": [
+              "Varias leyes conforman el marco de la igualdad de trato y la tutela frente a la discriminación.",
               "LO 3/2007: igualdad efectiva de mujeres y hombres. LO 1/2004: violencia de género.",
               "Ley 15/2022: igualdad de trato general. Ley 4/2023: personas trans y LGTBI."
             ]
@@ -477,6 +484,7 @@
           {
             "title": "Directa, indirecta y acoso",
             "lines": [
+              "La discriminación puede manifestarse de formas distintas, cada una definida por la ley para su identificación.",
               "Directa: trato menos favorable. Indirecta: regla aparentemente neutra que causa desventaja sin justificación suficiente.",
               "Acoso: atenta contra la dignidad y crea un entorno hostil o degradante. También se prohíben las represalias."
             ]
@@ -484,6 +492,7 @@
           {
             "title": "Empresas: 50 no es 51",
             "lines": [
+              "El tamaño de la plantilla determina qué obligaciones de igualdad asume cada empresa.",
               "Plan de igualdad de mujeres y hombres: 50 o más personas trabajadoras, salvo otros supuestos de obligatoriedad.",
               "Medidas LGTBI, con protocolo contra acoso o violencia: más de 50."
             ]
@@ -491,6 +500,7 @@
           {
             "title": "Igualdad en el sector público",
             "lines": [
+              "Las Administraciones deben incorporar la perspectiva de igualdad tanto en sus políticas como en su propio personal.",
               "Integrar la perspectiva de igualdad en las políticas públicas y en el empleo público.",
               "Presencia equilibrada: cada sexo entre el 40 % y el 60 % como regla, sin perjuicio de reglas especiales."
             ]
@@ -498,6 +508,7 @@
           {
             "title": "Violencia de género",
             "lines": [
+              "La LO 1/2004 ofrece una respuesta integral frente a la violencia ejercida sobre la mujer por su pareja o expareja.",
               "LO 1/2004: violencia sobre una mujer por cónyuge o pareja análoga, actual o anterior, incluso sin convivencia.",
               "Respuesta integral: prevención, asistencia, derechos laborales y económicos y tutela judicial."
             ]
@@ -505,6 +516,7 @@
           {
             "title": "Igualdad de trato y tutela",
             "lines": [
+              "Ante indicios de discriminación se invierte la carga de la prueba, y hay formas agravadas si concurren varias causas.",
               "Con indicios fundados de discriminación, corresponde justificar objetivamente el trato en los procedimientos en que rige esa regla.",
               "Asociación: por vínculo con otra persona. Por error: atribución equivocada. Múltiple: varias causas a la vez o sucesivas; interseccional: se combinan y generan una forma específica."
             ]
@@ -517,6 +529,7 @@
           {
             "title": "Rectificación registral",
             "lines": [
+              "La ley permite adecuar el nombre y sexo registral a la identidad sentida, con requisitos según la edad.",
               "Desde 16 años: solicitud propia; de 14 a menos de 16, con asistencia de representantes; de 12 a menos de 14, autorización judicial.",
               "No requiere informe médico o psicológico. Ratificación: citación en máximo tres meses desde comparecencia inicial."
             ]
@@ -524,6 +537,7 @@
           {
             "title": "Discapacidad",
             "lines": [
+              "La discapacidad surge de la interacción entre una deficiencia y las barreras del entorno, y se mide por un grado.",
               "Resulta de la interacción entre deficiencias y barreras. El grado se expresa en porcentaje.",
               "La ley reconoce, en particular, a quienes tienen grado igual o superior al 33 %; contempla asimilaciones con efectos concretos."
             ]
@@ -531,6 +545,7 @@
           {
             "title": "Inclusión y accesibilidad",
             "lines": [
+              "Accesibilidad universal y ajustes razonables son herramientas complementarias para garantizar la inclusión.",
               "Accesibilidad universal: entornos y servicios utilizables. Ajustes razonables: adaptaciones en un caso particular.",
               "Empresas con 50 o más personas trabajadoras: reserva del 2 % para personas con discapacidad, salvo excepciones reguladas."
             ]
@@ -538,6 +553,7 @@
           {
             "title": "Dependencia",
             "lines": [
+              "La dependencia valora la necesidad de apoyos de una persona por la pérdida de autonomía, en tres grados crecientes.",
               "Necesidad de apoyos vinculada a pérdida de autonomía; se clasifica en grados I, II y III.",
               "I moderada, II severa, III gran dependencia. La valoración corresponde a órganos públicos autonómicos."
             ]
@@ -545,6 +561,7 @@
           {
             "title": "Sistema de atención (SAAD)",
             "lines": [
+              "El SAAD organiza los servicios y prestaciones que atienden a las personas en situación de dependencia.",
               "Incluye prevención, teleasistencia, ayuda a domicilio, centros de día o noche y atención residencial.",
               "El Programa Individual de Atención concreta la intervención adecuada; no es el baremo con que se valora el grado."
             ]
@@ -552,6 +569,7 @@
           {
             "title": "No son equivalentes",
             "lines": [
+              "Discapacidad y dependencia son conceptos distintos, aunque la ley establece equivalencias para ciertos efectos.",
               "Discapacidad: reconocimiento y porcentaje. Dependencia: necesidad de apoyo y grado.",
               "A efectos del TRLGDPD, dependencia de grado I equivale al 33 %; los grados II y III, al 65 %. No sustituye una valoración exigida por otra norma."
             ]
@@ -573,6 +591,7 @@
           {
             "title": "Ámbito de la LSSI-CE",
             "lines": [
+              "La LSSI-CE regula los servicios que se prestan a distancia por medios electrónicos, normalmente con contraprestación.",
               "Servicios prestados a distancia, por vía electrónica y a petición individual, normalmente a título oneroso.",
               "Puede financiarse con publicidad: que el usuario no pague no excluye por sí solo el servicio."
             ]
@@ -580,6 +599,7 @@
           {
             "title": "Contratación y publicidad",
             "lines": [
+              "La contratación electrónica y las comunicaciones comerciales tienen reglas propias de validez y de consentimiento.",
               "El contrato electrónico es válido si concurren sus requisitos; no necesita acuerdo previo sobre el medio.",
               "Publicidad electrónica: autorización previa como regla. Excepción: relación contractual previa, servicios o productos similares propios y opción de oponerse."
             ]
@@ -587,6 +607,7 @@
           {
             "title": "Identificar, autenticar, firmar",
             "lines": [
+              "Son tres conceptos distintos y progresivos que estructuran toda la confianza en las relaciones electrónicas.",
               "Identificar: determinar quién actúa. Autenticar: comprobarlo. Firmar: vincular al firmante con los datos firmados.",
               "eIDAS: niveles de garantía bajo, sustancial y alto para identificación."
             ]
@@ -594,6 +615,7 @@
           {
             "title": "Tipos de firma",
             "lines": [
+              "eIDAS distingue niveles de firma electrónica según su solidez técnica y su equivalencia con la firma manuscrita.",
               "Avanzada: vinculación única, identificación, control del firmante y detección de modificaciones.",
               "Cualificada: avanzada más certificado cualificado y dispositivo cualificado; equivale a la manuscrita."
             ]
@@ -601,6 +623,7 @@
           {
             "title": "Firma y sello",
             "lines": [
+              "La firma identifica a una persona física y el sello a una persona jurídica, con el mismo valor probatorio reforzado.",
               "Firma: persona física. Sello: persona jurídica; acredita origen e integridad.",
               "No puede denegarse efecto a una firma solo por ser electrónica o por no ser cualificada."
             ]
@@ -608,6 +631,7 @@
           {
             "title": "Certificados y confianza",
             "lines": [
+              "El certificado electrónico es la pieza que vincula una identidad con una clave, y su validez debe poder verificarse.",
               "El certificado vincula identidad y clave pública. Validar exige revisar vigencia, cadena y estado.",
               "Sello de tiempo: vincula datos a fecha y hora. No equivale a autenticación ni a firma."
             ]
@@ -620,6 +644,7 @@
           {
             "title": "Identificación frente a firma",
             "lines": [
+              "No todo trámite exige firma: la LPAC distingue cuándo basta con identificarse y cuándo es necesario firmar.",
               "Art. 11 LPAC: como regla general basta acreditar identidad.",
               "Firma: solicitudes, declaraciones responsables o comunicaciones, recursos, desistimientos y renuncias."
             ]
@@ -627,6 +652,7 @@
           {
             "title": "DNI electrónico",
             "lines": [
+              "El DNIe incorpora un chip con certificados que permiten identificarse y firmar electrónicamente.",
               "El chip contiene certificados de autenticación y firma. El PIN protege el uso de las claves.",
               "MiDNI y su QR acreditan presencialmente la identidad en los usos previstos; no sustituyen por sí solos a una firma cualificada."
             ]
@@ -634,6 +660,7 @@
           {
             "title": "DNI: renovación y duplicado",
             "lines": [
+              "La renovación y el duplicado del DNI siguen plazos propios que afectan a su vigencia.",
               "Solicitud ordinaria de renovación: últimos 180 días de vigencia.",
               "Duplicado conserva la vigencia; si se expide en los últimos 90 días, toma la vigencia de una renovación."
             ]
@@ -641,6 +668,7 @@
           {
             "title": "Cartera europea",
             "lines": [
+              "La cartera europea de identidad digital es un instrumento distinto del DNIe pensado para su uso en toda la UE.",
               "eIDAS regula la cartera europea de identidad digital para identificarse y presentar atributos verificables.",
               "DNI físico, MiDNI, Cl@ve y cartera europea no son el mismo instrumento."
             ]
@@ -648,6 +676,7 @@
           {
             "title": "Firma de la Administración",
             "lines": [
+              "Cuando actúa de forma automatizada, la Administración usa sus propios mecanismos de firma y verificación.",
               "Actuación automatizada: sello electrónico o código seguro de verificación, según el sistema previsto.",
               "CSV: permite verificar autenticidad e integridad cotejando en la sede correspondiente."
             ]
@@ -655,6 +684,7 @@
           {
             "title": "Década Digital 2030",
             "lines": [
+              "Es la estrategia europea que fija objetivos de digitalización para esta década.",
               "Cuatro ámbitos: competencias, infraestructuras, empresas y servicios públicos digitales.",
               "Entre sus metas: al menos el 80 % de la población de 16 a 74 años con competencias digitales básicas."
             ]
@@ -676,13 +706,15 @@
           {
             "title": "Principios y bases",
             "lines": [
-              "Licitud, lealtad, transparencia, finalidad, minimización, exactitud, conservación limitada y seguridad.",
+              "El RGPD exige que todo tratamiento de datos se apoye en un principio y en una base jurídica legítima.",
+              "Licitud, lealtad, transparencia, finalidad, minimización, exactitud, conservación limitada, integridad y confidencialidad. El responsable acredita el cumplimiento.",
               "Bases: consentimiento, contrato, obligación legal, interés vital, interés público o poderes públicos, e interés legítimo en sus términos."
             ]
           },
           {
             "title": "Actores",
             "lines": [
+              "El RGPD distingue papeles con responsabilidades distintas en el tratamiento de datos personales.",
               "Responsable: decide fines y medios. Encargado: trata por cuenta del responsable y conforme a sus instrucciones.",
               "Delegado: asesora y supervisa; no sustituye al responsable. AEPD: autoridad de control."
             ]
@@ -690,29 +722,33 @@
           {
             "title": "Derechos y plazos",
             "lines": [
+              "El RGPD reconoce a las personas varios derechos sobre sus datos, que deben atenderse en plazos tasados.",
               "Acceso, rectificación, supresión, limitación, portabilidad, oposición y garantías ante decisiones automatizadas.",
               "Responder en un mes desde la recepción; ampliable dos meses con aviso motivado dentro del primero."
             ]
           },
           {
-            "title": "Brechas y alto riesgo",
+            "title": "Brechas y evaluación de impacto",
             "lines": [
+              "Una brecha de seguridad y un tratamiento de alto riesgo activan obligaciones específicas de notificación y evaluación.",
               "El encargado avisa al responsable sin dilación indebida. El responsable notifica a la autoridad sin demora y, si es posible, dentro de 72 h desde que tiene constancia, salvo que el riesgo sea improbable.",
-              "Si hay alto riesgo, comunica también a los afectados, salvo excepción. La evaluación de impacto es previa cuando es probable que haya alto riesgo."
+              "Alto riesgo probable: aviso a los afectados, salvo excepción. Se documentan todas las brechas. La evaluación de impacto precede a tratamientos con alto riesgo probable."
             ]
           },
           {
-            "title": "Consentimiento y seguridad",
+            "title": "Consentimiento e identificación",
             "lines": [
+              "El consentimiento debe reunir requisitos estrictos, y existen técnicas para reducir el riesgo de identificación de las personas.",
               "Consentimiento libre, específico, informado e inequívoco; retirar debe ser tan fácil como prestar.",
-              "El RGPD no se aplica a datos que ya no permiten identificar razonablemente a la persona. Los datos seudonimizados siguen protegidos."
+              "Seudonimizar: la identificación exige información adicional. Anonimizar: la persona deja de ser identificable por medios razonables."
             ]
           },
           {
             "title": "Derechos digitales",
             "lines": [
+              "La LOPDGDD añade derechos digitales propios que completan la protección del RGPD en el entorno laboral y en redes.",
               "LOPDGDD: desconexión digital, intimidad frente a dispositivos de trabajo y reglas para videovigilancia y geolocalización.",
-              "Olvido y portabilidad digital tienen reglas propias; no confundir con su régimen general en el RGPD."
+              "Olvido en buscadores: desindexación por nombre. Olvido en redes: supresión de los datos publicados en los casos del art. 94."
             ]
           }
         ]
@@ -723,20 +759,23 @@
           {
             "title": "La lógica del riesgo",
             "lines": [
+              "El Reglamento europeo de IA gradúa sus exigencias según el riesgo que plantea cada sistema.",
               "Reglamento (UE) 2024/1689, directamente aplicable, modificado por el Reglamento (UE) 2026/1744.",
               "Distingue prácticas prohibidas, alto riesgo, obligaciones de transparencia y modelos de uso general."
             ]
           },
           {
-            "title": "Prohibición frente a alto riesgo",
+            "title": "Prácticas prohibidas y alto riesgo",
             "lines": [
+              "Ciertos usos de la IA están vedados por su riesgo inaceptable, y otros se consideran de alto riesgo sujeto a control.",
               "Prohibidos en los términos del art. 5: ciertos usos manipuladores, puntuación social y otros en los supuestos previstos.",
-              "Alto riesgo no significa prohibido: exige gestión de riesgos, datos, documentación, supervisión humana y conformidad."
+              "Los sistemas de alto riesgo se someten a gestión de riesgos, gobernanza de datos, documentación, supervisión humana y evaluación de conformidad."
             ]
           },
           {
             "title": "Anexo I y anexo III",
             "lines": [
+              "Dos anexos del Reglamento delimitan qué sistemas se consideran de alto riesgo según su uso o su producto.",
               "Anexo I: determinados productos o componentes de seguridad sujetos a evaluación externa de conformidad.",
               "Anexo III: usos enumerados, como selección de personal. Si un sistema de ese anexo elabora perfiles de personas físicas, es de alto riesgo."
             ]
@@ -744,6 +783,7 @@
           {
             "title": "Calendario esencial",
             "lines": [
+              "El Reglamento entra en aplicación de forma escalonada, con fechas distintas según el tipo de obligación.",
               "Aplicación general: 2 de agosto de 2026, salvo reglas especiales.",
               "Alto riesgo, capítulo III, secciones 1–3: anexo III desde el 2 de diciembre de 2027; anexo I desde el 2 de agosto de 2028, salvo art. 6.5."
             ]
@@ -751,6 +791,7 @@
           {
             "title": "Transparencia y modelos",
             "lines": [
+              "Más allá del riesgo, el Reglamento impone obligaciones de transparencia y reglas propias para los modelos de uso general.",
               "Distingue aviso de interacción con IA, marcado de contenido sintético y divulgación de ultrafalsificaciones conforme al art. 50.",
               "Modelos de uso general: obligaciones propias, reforzadas cuando existe riesgo sistémico."
             ]
@@ -758,9 +799,9 @@
           {
             "title": "Gobernanza y derechos",
             "lines": [
-              "AESIA es la agencia española especializada; en la UE intervienen la Oficina de IA y otras autoridades.",
-              "Se puede reclamar ante vigilancia de mercado; hay derecho a explicación en los supuestos del art. 86.",
-              "Cumplir el reglamento de IA no sustituye al RGPD."
+              "La supervisión del Reglamento se reparte entre organismos nacionales y europeos, y reconoce derechos a los afectados.",
+              "AESIA: agencia española especializada. La vigilancia de mercado se distribuye por ámbitos. La Oficina de IA forma parte de la Comisión Europea.",
+              "Reclamación ante vigilancia de mercado y explicación de ciertas decisiones (art. 86). Si se tratan datos personales, también se aplica el RGPD."
             ]
           }
         ]
@@ -779,6 +820,7 @@
           {
             "title": "Derecho o deber de uso",
             "lines": [
+              "La relación electrónica con la Administración es un derecho para las personas físicas y una obligación para otros sujetos.",
               "Personas físicas: eligen canal salvo obligación. Personas jurídicas y entidades sin personalidad: obligadas.",
               "También profesionales colegiados por razón de su actividad, representantes de obligados y empleados públicos según su régimen."
             ]
@@ -786,6 +828,7 @@
           {
             "title": "Registro y plazos",
             "lines": [
+              "El registro electrónico funciona de forma continua, lo que exige reglas propias para el cómputo de plazos.",
               "Registro 24/7. Para plazos en días hábiles, lo presentado en inhábil cuenta en la primera hora del hábil siguiente, salvo norma especial.",
               "Días hábiles: excluyen sábados, domingos y festivos. Si el último es inhábil, vence el siguiente hábil."
             ]
@@ -793,6 +836,7 @@
           {
             "title": "Documentos y expediente",
             "lines": [
+              "El expediente electrónico y sus copias auténticas deben garantizar la integridad y la identidad del contenido original.",
               "Expediente: actuaciones y documentos ordenados; su remisión electrónica utiliza índice autenticado.",
               "Copia auténtica: garantiza identidad de órgano y contenido; tiene validez y eficacia del original."
             ]
@@ -800,6 +844,7 @@
           {
             "title": "Notificación electrónica",
             "lines": [
+              "La notificación electrónica se practica cuando el interesado accede a su contenido, no cuando se envía.",
               "Por comparecencia en sede, DEHú o ambos. Se practica al acceder a su contenido.",
               "Si es obligatoria o elegida, se entiende rechazada tras 10 días naturales sin acceso desde puesta a disposición."
             ]
@@ -807,14 +852,16 @@
           {
             "title": "Aviso y plazo máximo",
             "lines": [
+              "El aviso de notificación informa, pero no sustituye a la notificación ni determina por sí mismo el cómputo de plazos.",
               "El aviso por correo o móvil no es la notificación; su ausencia no invalida la notificación.",
-              "La puesta a disposición permite cumplir el plazo máximo de notificación, sin equivaler a acceso."
+              "La puesta a disposición en plazo cumple la obligación de notificar. Si se accede, el plazo para recurrir se cuenta desde el día siguiente al acceso."
             ]
           },
           {
             "title": "Papel y notificación fallida",
             "lines": [
-              "Si nadie recibe en domicilio: un segundo intento dentro de los tres días siguientes, en la franja opuesta respecto de las 15 h y con al menos tres horas de diferencia.",
+              "Cuando la notificación en papel resulta infructuosa, existen reglas subsidiarias hasta llegar al anuncio en el BOE.",
+              "Si nadie recibe en domicilio: segundo intento en los tres días hábiles siguientes, en la franja opuesta respecto de las 15 h y con al menos tres horas de diferencia.",
               "Si es infructuosa en los supuestos del art. 44, anuncio en el BOE."
             ]
           }
@@ -826,6 +873,7 @@
           {
             "title": "ENS y ENI",
             "lines": [
+              "ENS y ENI son los dos esquemas que garantizan, respectivamente, la seguridad y la interoperabilidad entre Administraciones.",
               "ENS: protege información, servicios y sistemas (RD 311/2022).",
               "ENI: permite compartir y conservar información utilizable entre Administraciones (RD 4/2010)."
             ]
@@ -833,27 +881,31 @@
           {
             "title": "ENS: dimensiones y categoría",
             "lines": [
+              "El ENS valora cada sistema en varias dimensiones de seguridad, y la más exigente fija su categoría global.",
               "Disponibilidad, autenticidad, integridad, confidencialidad y trazabilidad.",
-              "Nivel de cada dimensión: bajo, medio o alto. El superior determina la categoría del sistema: básica, media o alta."
+              "Nivel por dimensión: bajo, medio o alto. El mayor fija la categoría del sistema: básica, media o alta. Cada dimensión conserva su nivel."
             ]
           },
           {
             "title": "ENS: gestión y control",
             "lines": [
+              "El ENS exige una gestión continua del riesgo, con revisiones periódicas que varían según la categoría del sistema.",
               "Seguridad integral, gestión de riesgos, prevención, detección, respuesta y reevaluación.",
-              "Media y alta: auditoría ordinaria al menos cada dos años; extraordinaria ante modificaciones sustanciales. Básica: autoevaluación."
+              "Al menos cada dos años: autoevaluación para básica y auditoría para media y alta. En media o alta, los cambios sustanciales en seguridad exigen auditoría extraordinaria."
             ]
           },
           {
             "title": "Responsabilidades",
             "lines": [
+              "El ENS distingue varios roles de responsabilidad, cada uno con funciones propias sobre la seguridad del sistema.",
               "Distingue responsables de información, servicio, seguridad y sistema.",
-              "Las guías CCN-STIC serie 800 orientan la implantación; no son por sí solas el real decreto."
+              "Las ITS son obligatorias. Las guías CCN-STIC 800 orientan la implantación y forman parte de la documentación de auditoría."
             ]
           },
           {
             "title": "ENI: tres dimensiones",
             "lines": [
+              "El ENI estructura la interoperabilidad en tres dimensiones para que la información pueda compartirse entre organismos.",
               "Organizativa, semántica y técnica; considera también interoperabilidad a lo largo del tiempo.",
               "Estándares, reutilización de servicios y políticas de gestión documental sostienen el intercambio."
             ]
@@ -861,6 +913,7 @@
           {
             "title": "NTI y registro",
             "lines": [
+              "Las normas técnicas de interoperabilidad concretan el ENI, y SICRES y SIR permiten el intercambio registral.",
               "Las NTI concretan reglas de documento, expediente, digitalización, firma e intermediación.",
               "SICRES normaliza el intercambio registral. SIR es la infraestructura que lo realiza."
             ]
@@ -879,8 +932,9 @@
         "subtitle": "Entrar, identificarse y tramitar",
         "cards": [
           {
-            "title": "Portal, sede y PAG",
+            "title": "Portal, sede y PAGe",
             "lines": [
+              "Portal, sede electrónica y Punto de Acceso General cumplen funciones distintas en el acceso a la Administración.",
               "Portal: informa y facilita acceso. Sede: dirección oficial con responsabilidad sobre integridad, veracidad y actualización.",
               "Punto de Acceso General (PAGe): facilita el acceso a información, servicios y sedes."
             ]
@@ -888,13 +942,15 @@
           {
             "title": "Carpeta Ciudadana",
             "lines": [
-              "Vista personalizada de datos, expedientes y trámites obtenidos de otros sistemas.",
-              "No sustituye al registro que recibe el escrito, a su expediente original ni a DEHú."
+              "Es el espacio personal que centraliza la consulta de expedientes y notificaciones del ciudadano.",
+              "Área personalizada de consulta de datos y expedientes de organismos integrados.",
+              "Para comparecer a una notificación pendiente, enlaza con DEHú."
             ]
           },
           {
             "title": "Cl@ve, certificado y firma",
             "lines": [
+              "Cl@ve, el certificado electrónico y el DNIe son medios distintos para identificarse o firmar ante la Administración.",
               "Cl@ve ofrece sistemas concertados de identificación; identificarse no implica firmar.",
               "Cl@ve Firma es firma en la nube en los supuestos habilitados. Certificado y DNIe son otros medios admitidos."
             ]
@@ -902,6 +958,7 @@
           {
             "title": "Validación y portafirmas",
             "lines": [
+              "Existen herramientas específicas para verificar firmas y certificados y para gestionar el circuito de firma de los documentos.",
               "@firma: validación de certificados y firmas. VALIDe: permite verificar firmas y certificados.",
               "AutoFirma: aplicación cliente para firmar. Portafirmas: gestiona el circuito de firmas."
             ]
@@ -909,15 +966,17 @@
           {
             "title": "Registro e interconexión",
             "lines": [
-              "REG-AGE recibe escritos y solicitudes. SIR interconecta registros; ORVE y GEISER son aplicaciones registrales.",
-              "SICRES define cómo se intercambian asientos; no es una oficina ni una aplicación."
+              "Varias aplicaciones comunes gestionan el registro de entrada y su transporte entre Administraciones.",
+              "REG-AGE: recepción de escritos y solicitudes. GEISER y ORVE: aplicaciones de registro.",
+              "SIR transporta los asientos. SICRES 4.0 define su modelo de intercambio."
             ]
           },
           {
             "title": "Canales y representación",
             "lines": [
+              "La Administración ofrece distintos canales de atención y mecanismos para acreditar la representación de terceros.",
               "Asistencia presencial, electrónica o telefónica según el servicio; oficinas de asistencia apoyan en digitalización y registro.",
-              "REA registra apoderamientos. La representación no es un sistema de identificación."
+              "REA: poderes inscritos. Representa: verificación de la habilitación de profesionales que representan a terceros."
             ]
           }
         ]
@@ -928,6 +987,7 @@
           {
             "title": "Intermediación de datos",
             "lines": [
+              "La intermediación de datos evita pedir al ciudadano documentos que la Administración ya puede consultar de otro organismo.",
               "PID permite consultar datos de otras Administraciones cuando procede, evitando solicitar al ciudadano documentos ya disponibles.",
               "SCSP facilita el intercambio de datos y certificados; no equivale a un registro de entrada."
             ]
@@ -935,13 +995,15 @@
           {
             "title": "Notificaciones",
             "lines": [
-              "Notific@ gestiona envíos; DEHú centraliza el acceso para destinatarios y representantes habilitados.",
-              "Carpeta Ciudadana y aviso por correo o móvil no sustituyen por sí solos a la comparecencia."
+              "Notifica y DEHú son los servicios comunes que gestionan el envío y el acceso a las notificaciones electrónicas.",
+              "Notifica distribuye los envíos del organismo. DEHú concentra el acceso para destinatarios y representantes habilitados.",
+              "La comparecencia se produce al acceder al contenido en sede o en DEHú. El aviso informa de la puesta a disposición."
             ]
           },
           {
             "title": "Directorios y conectividad",
             "lines": [
+              "DIR3, SIA y la Red SARA son infraestructuras comunes que identifican organismos, procedimientos y conexiones.",
               "DIR3 codifica unidades, organismos y oficinas. SIA inventaría procedimientos y servicios.",
               "Red SARA conecta Administraciones y servicios comunes: es infraestructura de comunicaciones."
             ]
@@ -949,6 +1011,7 @@
           {
             "title": "Documento y archivo",
             "lines": [
+              "InSide y Archive gestionan, respectivamente, el expediente electrónico activo y su conservación posterior.",
               "InSide gestiona documentos y expedientes conforme al ENI; G-InSide genera estructuras interoperables.",
               "Archive apoya conservación y archivo de expedientes finalizados."
             ]
@@ -956,15 +1019,17 @@
           {
             "title": "Facturas y reutilización",
             "lines": [
+              "FACe, CTT y datos.gob.es son servicios comunes orientados a la facturación electrónica y a la reutilización de información.",
               "FACe recibe facturas electrónicas dirigidas a las Administraciones adheridas. No es el registro general.",
               "CTT facilita reutilizar soluciones; datos.gob.es facilita localizar información pública reutilizable."
             ]
           },
           {
-            "title": "Mapa rápido de una solicitud",
+            "title": "Servicios transversales",
             "lines": [
-              "Entrar en sede → identificarse → firmar si corresponde → registrar → consultar seguimiento.",
-              "Si llega notificación: acceso en sede o DEHú según el canal habilitado; la alerta no es el acto."
+              "Un servicio puede declararse de uso obligatorio para toda la Administración cuando se considera transversal.",
+              "El Consejo Rector de la AEAD propone. La Comisión de Estrategia TIC declara la transversalidad.",
+              "Su uso es obligatorio y sustitutivo en el ámbito correspondiente, con las excepciones previstas."
             ]
           }
         ]
@@ -984,6 +1049,7 @@
           {
             "title": "Unidades y bases",
             "lines": [
+              "Las bases indican cuántos símbolos usa cada sistema de numeración; el ordenador trabaja de forma nativa en binario.",
               "1 B = 8 bits. 1 kB = 1 000 B; 1 KiB = 1 024 B.",
               "Cada posición pesa la base elevada a su exponente. Agrupa 3 bits para octal, 4 para hexadecimal.",
               "Ejemplo: 101101₂ = 45₁₀ = 2D₁₆."
@@ -992,6 +1058,7 @@
           {
             "title": "Enteros con signo",
             "lines": [
+              "Es la forma estándar de representar negativos en hardware: permite sumar un negativo como si fuera positivo.",
               "Complemento a dos de n bits: −2^(n−1) a 2^(n−1) − 1. Para negar, invierte y suma 1; el mínimo no tiene opuesto representable.",
               "La ampliación replica el signo. Acarreo de salida no equivale a desbordamiento con signo."
             ]
@@ -999,6 +1066,7 @@
           {
             "title": "Reales y orden de bytes",
             "lines": [
+              "El estándar IEEE 754 permite representar decimales con precisión limitada; el orden de bytes define cómo se leen en memoria.",
               "IEEE 754: binary32 → 1/8/23 bits; binary64 → 1/11/52 (signo, exponente y fracción).",
               "Little-endian guarda el byte menos significativo en la dirección más baja.",
               "BCD codifica cada dígito decimal, no el número entero completo."
@@ -1007,6 +1075,7 @@
           {
             "title": "Texto, imagen y audio",
             "lines": [
+              "Son las codificaciones básicas para representar digitalmente texto, imágenes y sonido.",
               "Unicode asigna puntos de código; UTF-8 codifica cada valor escalar en 1 a 4 bytes.",
               "Imagen sin relleno: ancho × alto × bits por píxel ÷ 8.",
               "PCM: muestras/s × bits/muestra × canales da bit/s."
@@ -1015,6 +1084,7 @@
           {
             "title": "Transmisión y errores",
             "lines": [
+              "Definen cómo viajan los datos por un canal y cómo se detectan o corrigen los fallos durante el envío.",
               "Simplex: un sentido; semidúplex: ambos por turnos; dúplex completo: ambos a la vez.",
               "Baudio = símbolos/s, no necesariamente bit/s.",
               "Paridad y CRC detectan; Hamming puede corregir un error simple."
@@ -1023,6 +1093,7 @@
           {
             "title": "Datos y lógica",
             "lines": [
+              "La lógica booleana es la base de todas las operaciones que realiza internamente un procesador.",
               "Datos interpretados en contexto → información. Un SI integra personas, procesos, datos y tecnología.",
               "Ciclo: capturar, procesar, almacenar y distribuir.",
               "XOR da 1 si las dos entradas difieren; AND exige ambas a 1."
@@ -1036,6 +1107,7 @@
           {
             "title": "CPU y ciclo de instrucción",
             "lines": [
+              "Describe cómo se organiza la memoria respecto al procesador y los pasos que sigue para ejecutar cada instrucción.",
               "Von Neumann comparte memoria para datos e instrucciones; Harvard las separa.",
               "CPU: control, ejecución y registros. PC localiza la siguiente instrucción; IR contiene la actual.",
               "Ciclo: buscar, decodificar y ejecutar."
@@ -1044,6 +1116,7 @@
           {
             "title": "Rendimiento",
             "lines": [
+              "Mide la velocidad real de ejecución más allá de la frecuencia del reloj.",
               "Tiempo CPU = instrucciones × CPI medio ÷ frecuencia.",
               "Segmentación solapa etapas; superescalar emite varias instrucciones por ciclo.",
               "SIMD aplica una instrucción a varios datos; MIMD ejecuta flujos distintos."
@@ -1052,6 +1125,7 @@
           {
             "title": "Memoria y direcciones",
             "lines": [
+              "La jerarquía de memoria equilibra velocidad y capacidad; el direccionamiento define cuánta memoria es accesible.",
               "Registros → caché SRAM → RAM DRAM → almacenamiento. En general aumentan capacidad y latencia.",
               "Con n bits de dirección y direccionamiento por byte caben 2ⁿ bytes.",
               "MMU traduce direcciones; TLB guarda traducciones recientes."
@@ -1060,6 +1134,7 @@
           {
             "title": "Caché",
             "lines": [
+              "Acelera el acceso a los datos más usados aprovechando patrones de uso habituales.",
               "Aprovecha localidad temporal y espacial. Conjuntos = capacidad de datos ÷ (tamaño de línea × vías).",
               "Write-through actualiza inmediatamente el nivel inferior; write-back difiere la escritura."
             ]
@@ -1067,6 +1142,7 @@
           {
             "title": "Entrada/salida y placa",
             "lines": [
+              "Son los mecanismos por los que el procesador se comunica con periféricos y almacenamiento.",
               "Sondeo: la CPU consulta. Interrupción: el dispositivo avisa. DMA mueve bloques sin intervención de CPU por dato.",
               "PCIe usa carriles; SATA es un enlace y NVMe suele usar PCIe.",
               "No confundir MHz con MT/s: DDR transfiere dos veces por ciclo."
@@ -1075,6 +1151,7 @@
           {
             "title": "Arranque y compatibilidad",
             "lines": [
+              "Gestionan el inicio del sistema y la seguridad del proceso de arranque.",
               "BIOS y UEFI son firmware. UEFI puede cargar un ejecutable de arranque desde la partición EFI.",
               "Secure Boot verifica firmas de la cadena de arranque; no cifra el disco.",
               "Al ampliar, comprobar zócalo, RAM, conectores, potencia y refrigeración."
@@ -1096,6 +1173,7 @@
           {
             "title": "Interfaz, conector y protocolo",
             "lines": [
+              "Distinguir estos tres niveles evita confundir un enchufe físico con las prestaciones reales que ofrece.",
               "El conector define la forma; la interfaz, el enlace; el protocolo, las reglas de intercambio.",
               "USB-C no garantiza USB4, vídeo ni una potencia concreta. Dependen de puerto, cable y equipo."
             ]
@@ -1103,6 +1181,7 @@
           {
             "title": "Gestión de dispositivos",
             "lines": [
+              "El sistema operativo necesita un **driver** para cada controlador y mecanismos que amortigüen diferencias de ritmo entre dispositivos.",
               "Controlador físico: electrónica. Driver: software del sistema operativo.",
               "Búfer absorbe diferencias de ritmo; caché reutiliza datos; spool encola trabajos.",
               "Plug and Play detecta y configura; puede requerir un driver compatible."
@@ -1111,6 +1190,7 @@
           {
             "title": "Impresión",
             "lines": [
+              "Cada tecnología de impresión sigue un proceso distinto y se mide con parámetros propios de calidad y velocidad.",
               "Láser: carga, exposición, revelado, transferencia y fijación con calor/presión.",
               "Inyección: tinta. Impacto: permite formularios multicopia.",
               "ppp mide resolución; ppm, velocidad. PCL y PostScript describen páginas; IPP permite imprimir en red."
@@ -1119,6 +1199,7 @@
           {
             "title": "HDD frente a SSD",
             "lines": [
+              "Comparar ambas tecnologías de almacenamiento ayuda a elegir y a diagnosticar su rendimiento y desgaste.",
               "HDD: búsqueda mecánica, latencia rotacional y transferencia; a 6 000 rpm, latencia media ideal de 5 ms.",
               "SSD: NAND, controlador y FTL; TRIM indica bloques lógicos que ya no se usan.",
               "TBW y DWPD expresan resistencia de escritura; SMART ayuda a diagnosticar."
@@ -1127,6 +1208,7 @@
           {
             "title": "Interfaces y organización",
             "lines": [
+              "El formato físico, la tabla de particiones y el sistema de archivos son capas independientes que organizan un disco.",
               "M.2 nombra el formato, no garantiza el protocolo; NVMe suele usar PCIe.",
               "Partición, volumen y sistema de archivos son conceptos distintos.",
               "MBR con sectores de 512 B y 32 bits direcciona hasta 2 TiB; GPT evita esa limitación clásica."
@@ -1135,6 +1217,7 @@
           {
             "title": "Local o compartido",
             "lines": [
+              "El almacenamiento puede conectarse directamente a un equipo o compartirse en red según el nivel de acceso requerido.",
               "DAS: conexión directa; NAS: archivos (SMB/NFS); SAN: bloques (p. ej., iSCSI).",
               "Cinta: acceso secuencial; flash y disco permiten acceso directo por bloques."
             ]
@@ -1147,6 +1230,7 @@
           {
             "title": "RAID de un vistazo",
             "lines": [
+              "**RAID** combina varios discos para ganar rendimiento o tolerancia a fallos a costa de capacidad útil.",
               "Con n discos equivalentes de capacidad C: RAID 0 = nC, sin tolerancia; RAID 1 (espejo completo) = C.",
               "RAID 5 = (n − 1)C, tolera 1 fallo; RAID 6 = (n − 2)C, tolera 2.",
               "RAID 10 por parejas = nC/2: admite varios fallos si no se pierde una pareja completa."
@@ -1155,6 +1239,7 @@
           {
             "title": "Reconstrucción",
             "lines": [
+              "Cuando falla un disco de un RAID con paridad, los datos restantes permiten recalcular lo perdido.",
               "Paridad simple: XOR. Si se pierde B y quedan A y P, B = A XOR P.",
               "Hot spare: disco de reserva; hot swap: sustitución en caliente.",
               "RAID no sustituye la copia de seguridad."
@@ -1163,6 +1248,7 @@
           {
             "title": "Pantallas",
             "lines": [
+              "Varias magnitudes y tecnologías determinan la calidad de imagen de una pantalla y conviene no confundirlas.",
               "Densidad (PPI) = diagonal en píxeles ÷ diagonal en pulgadas. Hz mide refresco, no tiempo de respuesta.",
               "1080p: progresivo; 1080i: entrelazado. LCD usa retroiluminación; OLED es autoemisivo.",
               "VGA es analógico; HDMI y DisplayPort, digitales."
@@ -1171,6 +1257,7 @@
           {
             "title": "Escaneado",
             "lines": [
+              "La resolución de escaneo fija el tamaño del archivo resultante y el detalle real que puede capturarse.",
               "Píxeles por eje = pulgadas × ppp. Tamaño sin compresión, cabeceras ni relleno = píxeles × bits/píxel ÷ 8.",
               "Duplicar los ppp en ambos ejes cuadruplica el tamaño a igual profundidad.",
               "ADF alimenta hojas; dúplex captura caras; OCR obtiene texto a partir de imagen."
@@ -1179,6 +1266,7 @@
           {
             "title": "Formatos y captura",
             "lines": [
+              "Elegir el formato de imagen adecuado depende de si se prioriza tamaño reducido o fidelidad sin pérdida.",
               "JPEG habitual comprime con pérdida; PNG sin pérdida; TIFF se usa en flujos de archivo.",
               "Resolución interpolada no recupera detalle óptico.",
               "Una pantalla táctil añade entrada a la visualización."
@@ -1187,6 +1275,7 @@
           {
             "title": "Videoconferencia",
             "lines": [
+              "La videoconferencia combina hardware de captura con protocolos de red que condicionan la calidad percibida.",
               "Cámara, micrófono, altavoces y códec. La cancelación de eco evita recapturar el audio reproducido.",
               "RTP transporta medios; RTCP informa de la sesión; WebRTC integra comunicación en tiempo real.",
               "Importan latencia, pérdidas y fluctuación del retardo."
@@ -1208,6 +1297,7 @@
           {
             "title": "Qué define un tipo abstracto",
             "lines": [
+              "El **TAD** separa interfaz de implementación, por eso cada estructura concreta ofrece costes distintos.",
               "Un TAD define operaciones y comportamiento, no cómo se almacena.",
               "Array: acceso por índice O(1); búsqueda no ordenada O(n) en peor caso.",
               "Lista enlazada: acceso por posición O(n); insertar al inicio O(1) si se dispone de la cabeza."
@@ -1216,6 +1306,7 @@
           {
             "title": "Pilas, colas y montículos",
             "lines": [
+              "Cada estructura restringe el orden de acceso para resolver un problema concreto de gestión de datos.",
               "Pila: LIFO. Cola: FIFO. Deque: opera por ambos extremos.",
               "Cola de prioridad extrae por prioridad, no por llegada salvo desempate.",
               "Montículo binario: raíz O(1); insertar/extraer O(log n). No es un vector ordenado."
@@ -1224,6 +1315,7 @@
           {
             "title": "Árboles",
             "lines": [
+              "Los **árboles** organizan datos jerárquicamente, permitiendo búsquedas y recorridos más eficientes que una lista.",
               "ABB: menores a la izquierda; mayores a la derecha (política de duplicados aparte).",
               "Preorden: raíz antes; inorden: raíz entre subárboles; postorden: raíz después.",
               "AVL: diferencia de alturas de hasta 1 en cada nodo."
@@ -1232,6 +1324,7 @@
           {
             "title": "Grafos",
             "lines": [
+              "Un **grafo** modela relaciones entre elementos; su representación y recorrido condicionan el coste de los algoritmos.",
               "Lista de adyacencia: O(V + E); matriz: O(V²) y consulta directa de arista.",
               "BFS usa cola y halla caminos mínimos por número de aristas (grafos sin pesos); DFS usa pila o recursión.",
               "Dijkstra exige pesos no negativos; Kruskal y Prim buscan un árbol de expansión mínima."
@@ -1240,6 +1333,7 @@
           {
             "title": "Hash",
             "lines": [
+              "Las **tablas hash** buscan acceso casi directo mediante una función que mapea claves a posiciones.",
               "Colisión: distintas claves llegan a la misma posición. Encadenamiento: cubeta con colección.",
               "Sondeo lineal: sigue por posiciones consecutivas dando la vuelta si hace falta.",
               "Buen reparto y carga controlada: búsqueda típica O(1); peor caso O(n)."
@@ -1248,6 +1342,7 @@
           {
             "title": "Direcciones y registros",
             "lines": [
+              "Calcular la **dirección** de un elemento permite acceder a él sin recorrer la estructura completa.",
               "Array: base + índice × tamaño, numerando desde cero.",
               "Matriz por filas: (fila × columnas + columna) × tamaño; por columnas: (columna × filas + fila) × tamaño.",
               "Registro fijo: cabecera + índice × longitud de registro."
@@ -1261,6 +1356,7 @@
           {
             "title": "Búsqueda y complejidad",
             "lines": [
+              "La notación de **complejidad** permite comparar algoritmos independientemente del hardware.",
               "Binaria: vector ordenado, O(log n); lineal: no exige orden, O(n).",
               "O: cota superior; Ω: inferior; Θ: ajustada. Indica el caso analizado.",
               "Un bucle que duplica el índice positivo hasta n itera Θ(log n)."
@@ -1269,6 +1365,7 @@
           {
             "title": "Ordenación",
             "lines": [
+              "Elegir el algoritmo de **ordenación** adecuado depende del tamaño de los datos y de si ya están casi ordenados.",
               "Inserción usual: estable, útil con entrada casi ordenada. Selección usual: pocos intercambios, no estable.",
               "Mezcla: Θ(n log n), estable con desempate adecuado. Quicksort: media Θ(n log n), peor Θ(n²).",
               "Heapsort: O(n log n) en peor caso."
@@ -1277,6 +1374,7 @@
           {
             "title": "Diseño y comprobación",
             "lines": [
+              "Las técnicas de **diseño** de algoritmos guían cómo descomponer un problema antes de verificar la solución.",
               "Recursión: caso base y avance hacia él. Divide y vencerás: dividir, resolver, combinar.",
               "Voraz: decisión local, sin garantía general de óptimo. Dinámica: reutiliza subproblemas.",
               "Probar vacío, extremos y duplicados."
@@ -1285,6 +1383,7 @@
           {
             "title": "Organización de ficheros",
             "lines": [
+              "El modo de **organización** de un fichero determina cómo se localizan sus registros en disco.",
               "Secuencial: recorrer; directa: buscar por dirección/clave; indexada: usar el índice.",
               "Sin metadatos ni registros partidos: ⌊bloque/registro⌋ registros por bloque.",
               "4096 B/120 B → 34 por bloque. Para 1000 se necesitan 30 bloques."
@@ -1293,6 +1392,7 @@
           {
             "title": "Texto y datos",
             "lines": [
+              "Los formatos de **intercambio de datos** definen cómo estructurar texto para que distintos sistemas lo interpreten igual.",
               "CSV serializa filas y campos; las comillas protegen delimitadores internos. JSON distingue objetos y arrays.",
               "XML: bien formado no implica válido frente a un esquema.",
               "Extensión y MIME no garantizan formato real."
@@ -1301,6 +1401,7 @@
           {
             "title": "Medios y compresión",
             "lines": [
+              "Formatos y **compresión** equilibran calidad y tamaño según el tipo de medio y el uso previsto.",
               "PNG sin pérdida; JPEG habitual con pérdida; GIF indexa colores; SVG es vectorial.",
               "Códec codifica; contenedor agrupa pistas. MP4 no es códec, H.264 sí.",
               "ZIP empaqueta y puede comprimir; TAR agrupa y se puede combinar con gzip."
@@ -1322,6 +1423,7 @@
           {
             "title": "Qué administra el SO",
             "lines": [
+              "El **sistema operativo** intermedia entre aplicaciones y hardware mediante abstracciones de procesos, memoria y archivos.",
               "Gestiona CPU, memoria, dispositivos, archivos, usuarios y permisos.",
               "Una llamada al sistema cruza la frontera hacia el núcleo; la shell interpreta comandos.",
               "Monolítico: más servicios en el núcleo; micronúcleo: desplaza servicios a usuario."
@@ -1330,6 +1432,7 @@
           {
             "title": "Proceso, hilo y estados",
             "lines": [
+              "El proceso es la unidad que el SO planifica y aísla; el hilo permite concurrencia dentro de un mismo proceso.",
               "Hilos de un proceso comparten memoria y archivos, no pila ni registros.",
               "Listo espera CPU; bloqueado espera un evento. Finalizar E/S no implica ejecutar inmediatamente.",
               "Un cambio de contexto guarda y restaura el estado."
@@ -1338,6 +1441,7 @@
           {
             "title": "Planificación",
             "lines": [
+              "El planificador decide qué proceso ocupa la CPU para repartir el tiempo de ejecución según distintos criterios.",
               "FCFS: llegada; SJF: trabajo más corto; SRTF: versión apropiativa por tiempo restante.",
               "Round Robin reparte turnos; un quantum pequeño aumenta conmutaciones.",
               "Tiempo real duro: incumplir un plazo es un fallo."
@@ -1346,6 +1450,7 @@
           {
             "title": "IPC e interbloqueo",
             "lines": [
+              "Los mecanismos de sincronización coordinan procesos concurrentes y previenen bloqueos permanentes por recursos compartidos.",
               "Mutex protege la sección crítica. Semáforo controla permisos; tuberías, colas y memoria compartida permiten IPC.",
               "Interbloqueo: exclusión mutua, retención y espera, no expropiación y espera circular.",
               "Inanición: uno espera indefinidamente mientras otros progresan."
@@ -1354,6 +1459,7 @@
           {
             "title": "Memoria virtual",
             "lines": [
+              "Permite a cada proceso usar más memoria de la física disponible y aísla su espacio de direcciones del resto.",
               "Páginas y marcos de tamaño fijo. Tabla traduce; TLB guarda traducciones.",
               "Fallo de página no equivale a fallo de TLB. FIFO expulsa la más antigua; LRU, la menos recientemente usada.",
               "Paginación: posible fragmentación interna; segmentación variable: externa."
@@ -1362,6 +1468,7 @@
           {
             "title": "Archivos y E/S",
             "lines": [
+              "El sistema de archivos organiza los datos persistentes y la E/S coordina dispositivos y controladores con la CPU.",
               "Enlace duro: nombre del mismo objeto. Simbólico: referencia por ruta.",
               "Búfer regula ritmos; caché evita lecturas; spool encola trabajos.",
               "Journaling ayuda a recuperar coherencia, no sustituye un backup."
@@ -1375,6 +1482,7 @@
           {
             "title": "Windows",
             "lines": [
+              "Windows es el SO de escritorio más extendido; su sistema de archivos y su Registro definen seguridad y configuración.",
               "NTFS: ACL, journaling y compresión. exFAT favorece intercambio. El Registro de Windows guarda configuración.",
               "En Windows x64, System32 contiene binarios nativos; SysWOW64, componentes de 32 bits.",
               "Los servicios los administra el SCM."
@@ -1383,6 +1491,7 @@
           {
             "title": "Consolas y administración",
             "lines": [
+              "Las consolas de Windows permiten administrar el sistema mediante comandos en lugar de la interfaz gráfica.",
               "CMD trabaja principalmente con texto; PowerShell canaliza objetos entre cmdlets.",
               "Get-Process: procesos; Get-Service: servicios; Get-ChildItem: archivos y directorios.",
               "UAC facilita elevar privilegios, no sustituye las ACL de NTFS."
@@ -1391,6 +1500,7 @@
           {
             "title": "Unix y Linux",
             "lines": [
+              "Unix y Linux organizan el sistema en capas y gestionan el arranque hasta llegar al primer proceso de usuario.",
               "Kernel, shell y utilidades son capas distintas; Linux usa un núcleo monolítico modular.",
               "UEFI/BIOS → cargador → kernel y entorno inicial → proceso PID 1 (p. ej., systemd).",
               "systemctl gestiona unidades; journalctl consulta registros."
@@ -1399,6 +1509,7 @@
           {
             "title": "Rutas, sistemas y permisos",
             "lines": [
+              "La jerarquía de directorios y los permisos definen dónde está cada recurso y quién puede acceder a él.",
               "/etc: configuración; /var: datos variables; /dev: dispositivos; /proc: información virtual.",
               "ext4, XFS y Btrfs son sistemas de archivos. Montar enlaza uno con un punto del árbol.",
               "r=4, w=2, x=1; 750 = rwx/r-x/---. En directorios, x permite recorrerlos."
@@ -1407,6 +1518,7 @@
           {
             "title": "Herramientas Linux",
             "lines": [
+              "Son los comandos básicos para monitorizar procesos, discos y dispositivos desde la línea de comandos.",
               "ps/top: procesos; df: uso por sistema de archivos; du: espacio ocupado por archivos y directorios.",
               "lsblk: dispositivos de bloque; mount: montar; chown: propietario; chmod: modo.",
               "Una tubería conecta salida y entrada estándar; > trunca y >> añade."
@@ -1415,6 +1527,7 @@
           {
             "title": "Móviles",
             "lines": [
+              "Los sistemas operativos móviles adaptan el aislamiento de apps y la gestión de permisos a dispositivos y empresas.",
               "Android: núcleo Linux y runtime ART; aísla apps y controla permisos.",
               "iOS/iPadOS: núcleo XNU y APFS; sandbox, permisos y firma de código.",
               "MDM administra dispositivos y políticas."
@@ -1436,7 +1549,7 @@
           {
             "title": "Tres niveles",
             "lines": [
-              "Externo: vistas; conceptual: esquema lógico global; interno: almacenamiento físico.",
+              "Externo: vistas; conceptual: esquema lógico global; interno: almacenamiento físico (arquitectura ANSI/SPARC, para la independencia de datos).",
               "Independencia física: cambiar índices sin cambiar esquema lógico. La lógica protege vistas frente a cambios conceptuales compatibles.",
               "El SGBD gestiona seguridad, integridad, concurrencia y recuperación."
             ]
@@ -1444,7 +1557,7 @@
           {
             "title": "Consulta y persistencia",
             "lines": [
-              "Analizador valida; optimizador elige un plan; ejecutor aplica operadores.",
+              "Analizador valida; optimizador elige un plan eficiente; ejecutor aplica operadores.",
               "Almacenamiento y búfer gestionan páginas; catálogo conserva metadatos.",
               "Índice B+ favorece rangos; hash, igualdad. El índice tiene coste en escrituras."
             ]
@@ -1452,7 +1565,7 @@
           {
             "title": "Relación y restricciones",
             "lines": [
-              "Fila/tupla; columna/atributo; grado = atributos; cardinalidad = tuplas.",
+              "Fila/tupla; columna/atributo; grado = atributos; cardinalidad = tuplas (el modelo relacional organiza los datos en tablas).",
               "Candidata: superclave mínima; primaria: candidata elegida; foránea: referencia con integridad.",
               "Vista ordinaria: consulta guardada. Materializada: conserva resultado según su refresco."
             ]
@@ -1460,6 +1573,7 @@
           {
             "title": "Transacciones y registro",
             "lines": [
+              "Las transacciones agrupan operaciones que deben ejecutarse de forma fiable, y el registro permite recuperarlas tras un fallo.",
               "ACID: atomicidad, consistencia, aislamiento, durabilidad. La transferencia no puede quedar aplicada a medias.",
               "WAL: el registro se asegura antes de persistir las páginas afectadas.",
               "Redo reaplica; undo deshace cuando lo exige el mecanismo de recuperación."
@@ -1468,6 +1582,7 @@
           {
             "title": "Anomalías y aislamiento",
             "lines": [
+              "El nivel de aislamiento elegido determina qué anomalías de concurrencia pueden aparecer entre transacciones simultáneas.",
               "Sucia: leer sin confirmar; no repetible: releer fila modificada; fantasma: cambia el conjunto que satisface la condición.",
               "Serializable equivale a algún orden serial de las transacciones confirmadas; puede exigir reintentos.",
               "PostgreSQL: Read Uncommitted equivale a Read Committed; Repeatable Read evita fantasmas, no todas las anomalías."
@@ -1476,6 +1591,7 @@
           {
             "title": "Concurrencia",
             "lines": [
+              "El control de concurrencia evita que transacciones simultáneas interfieran entre sí o se bloqueen mutuamente.",
               "Bloqueos regulan acceso; MVCC mantiene versiones para que las lecturas tengan una instantánea.",
               "Interbloqueo: transacciones se esperan circularmente.",
               "Optimista valida al escribir o confirmar; pesimista reserva acceso con bloqueos."
@@ -1489,7 +1605,7 @@
           {
             "title": "Objetos y mapeo",
             "lines": [
-              "SGBD de objetos: identidad, clases, persistencia, relaciones y navegación.",
+              "SGBD de objetos: identidad, clases, persistencia, relaciones y navegación (más cercano a la programación).",
               "Objeto-relacional: conserva base relacional y amplía tipos/capacidades.",
               "ORM traduce entre objetos y tablas; no convierte el motor en orientado a objetos."
             ]
@@ -1505,6 +1621,7 @@
           {
             "title": "Columnas anchas y grafos",
             "lines": [
+              "Los modelos de columnas anchas y de grafos optimizan, respectivamente, grandes volúmenes distribuidos y relaciones complejas.",
               "Cassandra usa la clave de partición para agrupar filas y las columnas de clustering para ordenarlas dentro de la partición.",
               "Columnas anchas no son almacenamiento columnar analítico.",
               "Neo4j: nodos, relaciones y propiedades."
@@ -1513,6 +1630,7 @@
           {
             "title": "Partición y replicación",
             "lines": [
+              "Partición y replicación son las técnicas básicas para escalar y dar disponibilidad a un sistema distribuido.",
               "Partición reparte subconjuntos; replicación mantiene varias copias. Se pueden combinar.",
               "Líder-seguidores centraliza escrituras en el líder; varios líderes exigen resolver conflictos.",
               "Replicar no sustituye una copia recuperable."
@@ -1521,6 +1639,7 @@
           {
             "title": "CAP y cuórum",
             "lines": [
+              "El teorema CAP y las técnicas de cuórum explican los compromisos entre consistencia y disponibilidad en sistemas distribuidos.",
               "Ante partición de red, no se puede garantizar simultáneamente consistencia fuerte y disponibilidad según CAP.",
               "Consistencia eventual: sin nuevas escrituras, las réplicas convergen con el tiempo.",
               "R + W > N garantiza solapamiento con N réplicas fijas; no garantiza por sí solo linealizabilidad."
@@ -1529,6 +1648,7 @@
           {
             "title": "Elegir según el problema",
             "lines": [
+              "La elección del modelo de base de datos depende del tipo de consulta, relación y estructura que requiera el problema.",
               "Relacional: restricciones, transacciones y consultas cruzadas. Documental: datos agregados con estructura variable.",
               "Grafo: relaciones y recorridos. Clave-valor: accesos directos.",
               "2PC coordina confirmación distribuida; no es una política de backup."
@@ -1552,13 +1672,13 @@
             "lines": [
               "Supervisado: ejemplos etiquetados. Clasificación predice clases; regresión, valores.",
               "No supervisado: descubre estructura; autosupervisado: objetivos obtenidos de los datos.",
-              "Refuerzo: acciones guiadas por recompensas."
+              "Refuerzo: acciones guiadas por recompensas (clasificación según tipo de datos y señal disponible)."
             ]
           },
           {
             "title": "Entrenar y evaluar",
             "lines": [
-              "Entrenamiento ajusta parámetros; validación orienta la configuración; prueba estima generalización.",
+              "Entrenamiento ajusta parámetros; validación orienta la configuración; prueba estima generalización (evita contaminar la evaluación).",
               "Fuga de datos: uso de información que no estaría disponible en el uso real. Sobreajuste: aprender ruido o detalles del entrenamiento.",
               "Lote reúne ejemplos; época = pasada por el conjunto; inferencia aplica el modelo entrenado."
             ]
@@ -1566,6 +1686,7 @@
           {
             "title": "Métricas",
             "lines": [
+              "Distintas métricas valoran el acierto de un clasificador; elegir la métrica adecuada evita conclusiones engañosas.",
               "Exactitud: aciertos sobre el total. Precisión: aciertos entre los positivos predichos. Sensibilidad: positivos detectados entre los reales.",
               "F1 es la media armónica de precisión y sensibilidad.",
               "Con clase positiva rara, alta exactitud puede ocultar un mal detector."
@@ -1574,6 +1695,7 @@
           {
             "title": "Redes y Transformers",
             "lines": [
+              "Las **redes neuronales** son la base de los modelos actuales de IA, incluidos los Transformers que sustentan los modelos de lenguaje.",
               "Neurona: combina entradas y pesos, añade sesgo y aplica activación. La retropropagación calcula gradientes; el optimizador ajusta pesos.",
               "CNN: patrones locales; RNN: recurrencia; Transformer: atención.",
               "Atención pondera relaciones; no equivale a memoria persistente."
@@ -1582,6 +1704,7 @@
           {
             "title": "Tokens y generación",
             "lines": [
+              "Los modelos de lenguaje no manejan palabras directamente, sino tokens que generan de forma secuencial.",
               "Token no siempre es palabra. Los modelos autorregresivos predicen el siguiente token según el contexto.",
               "Greedy elige el más probable; muestreo introduce variabilidad.",
               "Cuantizar reduce precisión numérica y memoria; no garantiza la misma calidad."
@@ -1590,6 +1713,7 @@
           {
             "title": "Adaptación y herramientas",
             "lines": [
+              "Existen varias formas de especializar un modelo preentrenado para una tarea concreta sin reentrenarlo desde cero.",
               "Las instrucciones cambian el contexto; ajuste fino modifica parámetros; RAG añade información recuperada al contexto.",
               "Un agente usa herramientas y selecciona pasos; necesita permisos, límites y verificación.",
               "Recuperar fuentes no elimina los errores."
@@ -1603,6 +1727,7 @@
           {
             "title": "Riesgos y controles",
             "lines": [
+              "Un uso responsable de la IA exige identificar sus riesgos típicos y aplicar controles antes de automatizar decisiones.",
               "Sesgo, alucinaciones, fuga de datos, deriva y respuestas inseguras.",
               "Validar con datos representativos, vigilar deriva y revisar decisiones sensibles.",
               "Minimizar datos y permisos; un texto recuperado no autoriza acciones."
@@ -1611,6 +1736,7 @@
           {
             "title": "Arquitectura de BI",
             "lines": [
+              "La **inteligencia de negocio** organiza el flujo de datos desde las fuentes originales hasta los informes finales.",
               "Fuentes → integración y calidad → almacén → modelo analítico → cuadros de mando.",
               "ETL transforma antes de cargar; ELT, después.",
               "Data warehouse integra históricos; data mart focaliza un área."
@@ -1619,6 +1745,7 @@
           {
             "title": "Modelo dimensional",
             "lines": [
+              "Los almacenes de datos suelen organizarse con un **modelo dimensional** que facilita el análisis y las consultas agregadas.",
               "Hechos contienen medidas al grano definido; dimensiones dan contexto.",
               "Estrella conecta hechos con dimensiones; copo de nieve normaliza parte de ellas.",
               "Un porcentaje global se recalcula sobre los totales."
@@ -1627,6 +1754,7 @@
           {
             "title": "Indicadores",
             "lines": [
+              "Los **KPI** y su correcta visualización permiten seguir objetivos de negocio y evitar lecturas erróneas de los datos.",
               "KPI: medida ligada a objetivo; documenta fórmula, objetivo, responsable y periodicidad.",
               "90/100 y 60/200 → total 150/300 = 50 %, no 60 %.",
               "Líneas: evolución; barras: comparaciones; tablas: detalle."
@@ -1635,6 +1763,7 @@
           {
             "title": "OLTP frente a OLAP",
             "lines": [
+              "Son dos enfoques complementarios de procesamiento de datos, según se prioricen las transacciones o el análisis histórico.",
               "OLTP: operaciones breves y concurrentes; OLAP: consultas y agregaciones históricas.",
               "Roll-up agrega; drill-down baja al detalle. Slice fija un valor; dice toma un subconjunto.",
               "ROLAP: relacional; MOLAP: multidimensional; HOLAP: híbrido."
@@ -1643,6 +1772,7 @@
           {
             "title": "Procesamiento de datos",
             "lines": [
+              "Cuando el volumen de datos crece, el modo de procesarlos condiciona la latencia y las garantías de entrega.",
               "Batch procesa lotes; streaming, eventos conforme llegan, según las garantías del sistema.",
               "MapReduce transforma en pares, agrupa por clave y aplica reducción.",
               "Big Data no implica elegir NoSQL por defecto."
@@ -1773,6 +1903,7 @@
           {
             "title": "Algoritmo y programa",
             "lines": [
+              "Distinguir ambos conceptos evita confundir el diseño de la solución con su codificación en un lenguaje concreto.",
               "Un algoritmo es un procedimiento definido y finito; el programa lo expresa en un lenguaje y un entorno concretos.",
               "Compilación, interpretación y JIT son estrategias de implementación, no categorías excluyentes de lenguajes."
             ]
@@ -1780,6 +1911,7 @@
           {
             "title": "Tipos y representación",
             "lines": [
+              "La representación interna de cada tipo determina su rango, su precisión y los errores posibles al operar con él.",
               "Entero con signo de n bits en complemento a dos: de −2ⁿ⁻¹ a 2ⁿ⁻¹−1.",
               "Los reales de coma flotante pueden introducir redondeo; no se presupone que una igualdad decimal sea exacta.",
               "Un carácter, un punto de código y un byte no son lo mismo."
@@ -1788,6 +1920,7 @@
           {
             "title": "Operadores y expresiones",
             "lines": [
+              "Conocer precedencia, asociatividad y cortocircuito evita errores sutiles al leer o escribir expresiones compuestas.",
               "Precedencia agrupa operadores; asociatividad desambigua operadores del mismo nivel; no equivalen al orden de evaluación.",
               "En cortocircuito AND no evalúa el segundo operando si el primero es falso; OR no lo evalúa si el primero es verdadero.",
               "Paréntesis cuando la agrupación no sea evidente."
@@ -1796,6 +1929,7 @@
           {
             "title": "Selección y bucles",
             "lines": [
+              "Cada estructura de control decide cuándo y cuántas veces se ejecuta un bloque, clave para trazar el flujo del programa.",
               "if/else decide entre caminos; switch analiza alternativas según el lenguaje.",
               "Mientras: prueba previa, puede ejecutar 0 veces. Repetir: prueba posterior, ejecuta al menos una vez.",
               "Para: recorrido controlado. Revisa inicio, condición y actualización."
@@ -1804,6 +1938,7 @@
           {
             "title": "Parámetros y alcance",
             "lines": [
+              "El mecanismo de paso de parámetros explica por qué unas modificaciones persisten tras la llamada y otras no.",
               "Por valor: se copia el valor; en Java se copia también el valor de una referencia, no el objeto.",
               "Reasignar esa copia no cambia la variable original, pero modificar el objeto compartido sí puede verse fuera.",
               "Alcance: dónde es visible el nombre. Vida: cuánto existe su almacenamiento."
@@ -1812,6 +1947,7 @@
           {
             "title": "Recursión",
             "lines": [
+              "Una función recursiva resuelve el problema delegando en una versión más pequeña de sí misma hasta llegar al caso base.",
               "Define caso base y un paso que se acerque a él. Las llamadas pendientes suelen ocupar pila.",
               "Factorial: 0! = 1; n! = n × (n−1)!, para n≥1. Iterar puede evitar la pila de llamadas."
             ]
@@ -1824,6 +1960,7 @@
           {
             "title": "Arrays y registros",
             "lines": [
+              "Elegir array o registro depende de si los datos son homogéneos e indexables o heterogéneos y nombrados por campo.",
               "Un array agrupa elementos indexados; un registro combina campos, que pueden ser de tipos distintos.",
               "Con índice inicial 0, un array con n posiciones abarca 0..n−1.",
               "Inserción o borrado intermedio en un array compacto suele desplazar elementos."
@@ -1832,6 +1969,7 @@
           {
             "title": "Recorridos y costes",
             "lines": [
+              "Contar cuántas veces se ejecuta cada instrucción permite estimar el coste de un recorrido antes de programarlo.",
               "Busca invariantes: qué es cierto antes y después de cada iteración.",
               "Dos bucles completos anidados de n pasos → Θ(n²); dos recorridos consecutivos de n pasos → Θ(n).",
               "En matrices, distingue filas y columnas y sus respectivos límites."
@@ -1840,6 +1978,7 @@
           {
             "title": "Búsqueda",
             "lines": [
+              "El orden previo de los datos es la condición que permite aplicar búsqueda binaria en lugar de lineal.",
               "Lineal: no exige ordenar; peor caso Θ(n). Binaria: exige orden, y reduce a la mitad el tramo activo.",
               "Con accesos por índice de coste constante, la binaria tiene peor caso Θ(log n)."
             ]
@@ -1847,6 +1986,7 @@
           {
             "title": "Ordenación",
             "lines": [
+              "No existe un único algoritmo óptimo: la elección depende del tamaño de los datos, su orden previo y los recursos disponibles.",
               "Estable: conserva el orden relativo entre elementos con clave igual. En el sitio: poca memoria auxiliar.",
               "Inserción directa aprovecha entradas casi ordenadas; mezcla combina sublistas ordenadas.",
               "Evalúa tiempo, memoria y estabilidad por separado."
@@ -1855,6 +1995,7 @@
           {
             "title": "Estructuras frecuentes",
             "lines": [
+              "Elegir la estructura adecuada (pila, cola, hash o árbol) condiciona directamente el coste de las operaciones del algoritmo.",
               "Pila LIFO: último en entrar, primero en salir. Cola FIFO: respeta llegadas.",
               "Hash: asigna cubeta y resuelve colisiones. Árbol: organiza jerárquicamente.",
               "BFS usa cola; DFS usa pila o recursión."
@@ -1863,6 +2004,7 @@
           {
             "title": "De enunciado a programa",
             "lines": [
+              "Analizar el enunciado antes de codificar evita errores de interpretación y facilita detectar los casos límite.",
               "Define entradas, salidas, precondiciones y postcondiciones; separa validación, cálculo y presentación.",
               "Prueba el vacío, el mínimo, el máximo y los índices de frontera.",
               "Dibuja una tabla de variables si la pregunta pide la traza."
@@ -1884,6 +2026,7 @@
           {
             "title": "Orden lógico de SELECT",
             "lines": [
+              "El orden lógico explica por qué un alias de SELECT no puede usarse en WHERE pero sí en ORDER BY.",
               "FROM/JOIN → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.",
               "WHERE filtra filas; HAVING filtra grupos.",
               "Sin ORDER BY no hay orden de salida garantizado."
@@ -1892,6 +2035,7 @@
           {
             "title": "JOIN",
             "lines": [
+              "El tipo de **JOIN** elegido decide si las filas sin pareja aparecen o se pierden en el resultado.",
               "INNER conserva coincidencias; LEFT conserva todas las filas izquierdas y rellena con NULL las columnas derechas sin pareja.",
               "En un LEFT JOIN, mover un filtro de ON a WHERE puede eliminar las filas sin pareja.",
               "CROSS produce todas las parejas. FULL OUTER conserva coincidencias y también las filas no emparejadas de ambos lados."
@@ -1900,6 +2044,7 @@
           {
             "title": "NULL y agregación",
             "lines": [
+              "**NULL** representa ausencia de valor y altera la lógica de comparación y el conteo de filas.",
               "NULL no se prueba con = NULL: usa IS NULL. WHERE solo acepta TRUE, no UNKNOWN.",
               "COUNT(*) cuenta filas; COUNT(columna) solo cuenta valores no nulos.",
               "En un LEFT JOIN, cuenta una columna derecha no nula en origen para obtener cero sin coincidencias."
@@ -1908,6 +2053,7 @@
           {
             "title": "Subconsultas y conjuntos",
             "lines": [
+              "Las subconsultas combinan resultados de varias consultas y los operadores de conjuntos deciden qué filas sobreviven.",
               "EXISTS comprueba si hay alguna fila. NOT IN con NULL puede producir UNKNOWN y dejar fuera filas que esperabas.",
               "UNION elimina duplicados; UNION ALL los conserva. INTERSECT conserva coincidencias; EXCEPT/MINUS obtiene diferencia según dialecto."
             ]
@@ -1915,6 +2061,7 @@
           {
             "title": "Ventanas",
             "lines": [
+              "Las funciones de ventana calculan valores por fila relativos a un grupo, sin colapsar el resultado como GROUP BY.",
               "GROUP BY reduce a filas por grupo; OVER calcula sobre una ventana sin eliminar filas del resultado base.",
               "ROW_NUMBER numera; RANK comparte puesto con saltos; DENSE_RANK comparte puesto sin saltos.",
               "Si necesitas desempatar ROW_NUMBER, haz determinista su ORDER BY."
@@ -1923,6 +2070,7 @@
           {
             "title": "DDL y restricciones",
             "lines": [
+              "**DDL** define la estructura y **DML** opera sobre los datos; las restricciones garantizan la integridad de esa estructura.",
               "CREATE/ALTER/DROP definen objetos. INSERT/UPDATE/DELETE modifican filas.",
               "PK identifica; FK mantiene referencias; UNIQUE controla duplicados; NOT NULL impide nulos.",
               "El comportamiento de TRUNCATE y del DDL transaccional depende del SGBD."
@@ -1936,6 +2084,7 @@
           {
             "title": "Transacciones",
             "lines": [
+              "Una transacción agrupa operaciones para que se apliquen todas o ninguna, garantizando la integridad frente a fallos o concurrencia.",
               "ACID: atomicidad, consistencia, aislamiento, durabilidad.",
               "COMMIT confirma; ROLLBACK revierte. SAVEPOINT marca un punto; ROLLBACK TO SAVEPOINT vuelve a él.",
               "El aislamiento limita anomalías entre sesiones; comprueba el motor y el nivel."
@@ -1944,6 +2093,7 @@
           {
             "title": "Vistas, índices y permisos",
             "lines": [
+              "Estos objetos facilitan el acceso, el rendimiento y la seguridad de la base de datos sin tocar los datos base.",
               "Vista ordinaria: consulta guardada; materializada: resultado almacenado que requiere refresco.",
               "Un índice acelera ciertos accesos a cambio de espacio y mantenimiento.",
               "Aplica privilegio mínimo y enlaza parámetros en vez de concatenar datos."
@@ -1952,6 +2102,7 @@
           {
             "title": "Procedimientos y funciones",
             "lines": [
+              "Son código almacenado en el SGBD que encapsula lógica reutilizable y reduce el tráfico cliente-servidor.",
               "Procedimiento: ejecuta una operación; puede comunicar resultados con parámetros OUT.",
               "Función: devuelve un valor; el uso desde SQL depende del motor y sus restricciones.",
               "En PL/SQL: bloque con declaraciones opcionales, BEGIN…END y sección EXCEPTION opcional."
@@ -1960,6 +2111,7 @@
           {
             "title": "Cursores y excepciones",
             "lines": [
+              "Permiten procesar resultados fila a fila dentro de PL/SQL y controlar errores sin abortar todo el bloque.",
               "Un cursor recorre resultados de una consulta. En PL/SQL, un bucle FOR de cursor gestiona apertura, lectura y cierre.",
               "SELECT INTO de PL/SQL espera una única fila: ninguna y varias se tratan como excepciones distintas."
             ]
@@ -1967,6 +2119,7 @@
           {
             "title": "Disparadores",
             "lines": [
+              "Un **trigger** automatiza reacciones a cambios de datos, útil para auditoría o validación sin intervención del cliente.",
               "Un trigger se activa por un evento, no por una llamada manual. BEFORE y AFTER marcan el momento; INSTEAD OF sustituye la operación cuando se admite.",
               "Distingue trigger por sentencia de trigger por fila. En Oracle, :OLD y :NEW se usan en disparadores por fila cuando procede."
             ]
@@ -1974,6 +2127,7 @@
           {
             "title": "Eventos programados",
             "lines": [
+              "Automatizan tareas de mantenimiento o negocio que deben ejecutarse periódicamente sin intervención manual.",
               "Una tarea programada se lanza por tiempo o calendario; un trigger se activa por un evento del SGBD.",
               "Oracle: DBMS_SCHEDULER. MySQL: Event Scheduler.",
               "Diseña tareas repetibles y registra su resultado."
@@ -1995,6 +2149,7 @@
           {
             "title": "Cuatro ideas de POO",
             "lines": [
+              "Son los cuatro pilares que sustentan todo diseño orientado a objetos y justifican el resto de conceptos del tema.",
               "Abstracción: qué interesa representar. Encapsulación: proteger estado e invariantes.",
               "Herencia: especialización de tipos. Polimorfismo: distintas implementaciones bajo un contrato común."
             ]
@@ -2002,6 +2157,7 @@
           {
             "title": "Clase, objeto y referencia",
             "lines": [
+              "Distinguir estos tres términos evita confundir el tipo, la instancia concreta y el modo de acceder a ella.",
               "Clase: tipo o molde. Objeto: instancia con identidad y estado. Referencia: permite acceder al objeto.",
               "Copiar una referencia no crea una nueva instancia. Un miembro estático pertenece a la clase."
             ]
@@ -2009,6 +2165,7 @@
           {
             "title": "Sobrecarga frente a sobrescritura",
             "lines": [
+              "Son dos mecanismos distintos para variar el comportamiento de un método, fuente habitual de confusión en examen.",
               "Sobrecarga: mismo nombre, distinta lista de parámetros; la firma aplicable se selecciona según el lenguaje.",
               "Sobrescritura: una subclase da otra implementación a un método heredado; despacho dinámico para métodos de instancia que lo admiten.",
               "Ocultar un miembro estático no es sobrescribirlo."
@@ -2017,6 +2174,7 @@
           {
             "title": "Relaciones UML",
             "lines": [
+              "El diagrama de clases expresa cada vínculo entre tipos con una notación gráfica propia que hay que reconocer.",
               "Generalización: línea continua y triángulo hueco hacia el tipo general.",
               "Realización: línea discontinua y triángulo hueco hacia la interfaz.",
               "Dependencia: flecha discontinua hacia el proveedor. Asociación: línea entre los tipos."
@@ -2025,6 +2183,7 @@
           {
             "title": "Multiplicidad y rombos",
             "lines": [
+              "Precisa la asociación indicando cuántas instancias participan y si la parte puede existir sin el todo.",
               "El extremo junto a B dice cuántas B se asocian a una A. Se leen ambos extremos.",
               "Agregación: rombo hueco en el todo. Composición: rombo lleno en el todo, con pertenencia fuerte de la parte."
             ]
@@ -2032,6 +2191,7 @@
           {
             "title": "Diseño de clases",
             "lines": [
+              "Son los criterios prácticos para estructurar clases antes de aplicar SOLID o un patrón concreto.",
               "Alta cohesión y bajo acoplamiento. Composición y delegación ayudan cuando no hay un «es un» sustituible.",
               "Programar contra una interfaz e inyectar dependencias separa contrato y construcción."
             ]
@@ -2044,6 +2204,7 @@
           {
             "title": "SOLID",
             "lines": [
+              "Conjunto de cinco principios de diseño orientado a objetos para lograr código mantenible y extensible.",
               "S: una razón principal de cambio. O: abierto a extensión, cerrado a modificación.",
               "L: sustituye subtipos sin romper el contrato. I: interfaces ajustadas al cliente.",
               "D: depende de abstracciones, no de detalles concretos."
@@ -2052,6 +2213,7 @@
           {
             "title": "Diagramas estructurales",
             "lines": [
+              "Representan la organización estática del sistema, en contraste con los diagramas de comportamiento.",
               "Clases: tipos y relaciones; objetos: instancias y vínculos en un momento.",
               "Paquetes: organización. Componentes: módulos e interfaces. Despliegue: nodos y artefactos desplegados."
             ]
@@ -2059,6 +2221,7 @@
           {
             "title": "Diagramas de comportamiento",
             "lines": [
+              "Modelan la dinámica del sistema: qué hacen los actores y cómo interactúan los objetos en el tiempo.",
               "Caso de uso: actor y objetivo. Actividad: flujo y decisiones. Estado: estados, eventos y transiciones.",
               "Secuencia: mensajes en orden temporal y líneas de vida; alt para alternativas y loop para repetición."
             ]
@@ -2066,6 +2229,7 @@
           {
             "title": "Creacionales",
             "lines": [
+              "Patrones de diseño (Gang of Four) que abstraen el proceso de instanciación de objetos.",
               "Factory Method delega la creación en subclases; Abstract Factory crea familias compatibles.",
               "Builder construye paso a paso; Prototype copia un prototipo; Singleton controla una instancia."
             ]
@@ -2073,6 +2237,7 @@
           {
             "title": "Estructurales",
             "lines": [
+              "Patrones GoF que combinan clases y objetos para formar estructuras más flexibles.",
               "Adapter traduce interfaces. Facade simplifica un subsistema. Decorator añade conducta envolviendo el objeto.",
               "Proxy controla acceso. Composite trata partes y conjuntos mediante una interfaz común."
             ]
@@ -2080,6 +2245,7 @@
           {
             "title": "Comportamiento",
             "lines": [
+              "Patrones GoF centrados en cómo se comunican y reparten responsabilidades los objetos en tiempo de ejecución.",
               "Strategy intercambia algoritmos. State cambia la conducta según el estado. Observer notifica suscriptores.",
               "Command encapsula una petición. Memento conserva un estado recuperable.",
               "En examen, identifica la intención, no solo el parecido del diagrama."
@@ -2101,6 +2267,7 @@
           {
             "title": "Java y Jakarta EE",
             "lines": [
+              "Java combina lenguaje y plataforma de ejecución; Jakarta EE es la continuación de Java EE para aplicaciones empresariales.",
               "JDK: desarrollo; JVM: ejecución de bytecode. Java SE aporta lenguaje y bibliotecas de base; Jakarta EE añade especificaciones empresariales.",
               "Desde Jakarta EE 9, las API de la plataforma usan jakarta.* en lugar de javax.*; no todo javax.* pertenece a Jakarta EE."
             ]
@@ -2108,6 +2275,7 @@
           {
             "title": "Contenedores e inyección",
             "lines": [
+              "El contenedor de aplicaciones aporta infraestructura común para que los componentes empresariales no la implementen cada uno.",
               "El contenedor gestiona ciclo de vida, seguridad, inyección y transacciones según el componente.",
               "CDI: beans, ámbitos y calificadores. EJB: componentes con servicios empresariales; no equivale a un JavaBean."
             ]
@@ -2115,6 +2283,7 @@
           {
             "title": "Web e interfaces",
             "lines": [
+              "Cada tecnología cubre una capa distinta de la aplicación web, desde la petición HTTP hasta la interfaz de usuario.",
               "Servlet atiende peticiones; filtro intercepta la cadena; JSP genera vistas; Faces ofrece componentes de interfaz.",
               "Jakarta REST publica recursos HTTP; JavaFX y Swing se usan para escritorio."
             ]
@@ -2122,6 +2291,7 @@
           {
             "title": "Acceso a datos",
             "lines": [
+              "Java ofrece acceso directo mediante JDBC y acceso orientado a objetos mediante Jakarta Persistence sobre esa misma base.",
               "JDBC usa conexiones y sentencias SQL; PreparedStatement parametriza valores.",
               "Jakarta Persistence mapea entidades y relaciones. Hibernate ORM es una implementación, no la especificación.",
               "JPQL consulta sobre entidades y atributos, no sobre nombres de tablas como SQL."
@@ -2130,6 +2300,7 @@
           {
             "title": "Estado y transacciones",
             "lines": [
+              "El ciclo de vida de una entidad y la demarcación transaccional determinan cuándo se sincronizan los cambios con la base de datos.",
               "Una entidad puede ser nueva, gestionada, separada o eliminada. merge devuelve una instancia gestionada; no vuelve gestionado el objeto separado original.",
               "REQUIRED participa en una transacción existente o inicia una; REQUIRES_NEW suspende la existente si la hay."
             ]
@@ -2137,6 +2308,7 @@
           {
             "title": "Relaciones, seguridad y mensajes",
             "lines": [
+              "Jakarta EE añade anotaciones para modelar relaciones entre entidades, controlar el acceso por roles y comunicar componentes de forma asíncrona.",
               "@ManyToOne identifica el lado de muchos a uno; mappedBy señala el lado inverso en una relación bidireccional.",
               "@Version facilita el bloqueo optimista. @RolesAllowed controla roles.",
               "Jakarta Messaging distingue cola punto a punto y tema de publicación/suscripción."
@@ -2150,6 +2322,7 @@
           {
             "title": "Plataforma",
             "lines": [
+              "El CLR es el equivalente funcional de la JVM en .NET: ejecuta código gestionado compilado a lenguaje intermedio.",
               "CLR ejecuta código gestionado; el compilador puede generar CIL en ensamblados.",
               ".NET SDK: herramientas; NuGet: paquetes; MSBuild: construcción.",
               "Distingue .NET moderno de .NET Framework y sus tecnologías históricas."
@@ -2158,6 +2331,7 @@
           {
             "title": "Servidor e interfaces",
             "lines": [
+              "ASP.NET Core es el marco web de .NET y admite varios estilos de interfaz según el tipo de aplicación.",
               "ASP.NET Core usa una canalización de middleware y admite MVC, Razor Pages, Web API y Minimal APIs.",
               "Blazor crea interfaces web con componentes; Windows Forms y WPF son de escritorio; .NET MAUI es multiplataforma."
             ]
@@ -2165,6 +2339,7 @@
           {
             "title": "Inyección y ámbitos",
             "lines": [
+              "El contenedor de inyección de dependencias de .NET gestiona el tiempo de vida de los servicios según su ámbito declarado.",
               "Transient: nueva instancia por resolución; scoped: por ámbito, normalmente petición; singleton: compartida.",
               "No captures un scoped directamente en un singleton.",
               "No ejecutes operaciones simultáneas sobre el mismo DbContext."
@@ -2173,6 +2348,7 @@
           {
             "title": "Acceso a datos",
             "lines": [
+              ".NET ofrece acceso directo mediante ADO.NET y acceso orientado a objetos mediante EF Core sobre esa misma base.",
               "ADO.NET permite acceso directo con conexión, comando, lector o adaptador.",
               "EF Core añade ORM, mapeo, seguimiento y migraciones; LINQ se traduce cuando lo admite el proveedor."
             ]
@@ -2180,6 +2356,7 @@
           {
             "title": "Seguimiento y concurrencia",
             "lines": [
+              "EF Core controla qué entidades sigue y detecta conflictos de concurrencia antes de persistir los cambios.",
               "AsNoTracking evita el seguimiento ordinario de las entidades devueltas por esa consulta.",
               "SaveChanges persiste cambios detectados; un conflicto al comparar un token de concurrencia puede causar DbUpdateConcurrencyException."
             ]
@@ -2187,6 +2364,7 @@
           {
             "title": "Correspondencias útiles",
             "lines": [
+              "Comparar Java EE y .NET por analogía ayuda a situar cada pieza, sin asumir que las API sean intercambiables.",
               "JVM ↔ CLR; JDBC ↔ ADO.NET; EntityManager ↔ DbContext: son analogías de función, no equivalencias de API.",
               "JPA es una especificación; EF Core es un ORM concreto.",
               "Autenticación comprueba la identidad; autorización comprueba permisos."
@@ -2208,7 +2386,7 @@
           {
             "title": "Cliente-servidor y capas",
             "lines": [
-              "Cliente solicita; servidor ofrece recursos o procesos.",
+              "Cliente solicita; servidor ofrece recursos o procesos (separa quién pide de quién ofrece).",
               "Capa: responsabilidad lógica. Nivel: unidad de despliegue. Tres capas típicas: presentación, negocio y datos.",
               "Un cliente ligero deja más trabajo al servidor; uno rico asume más lógica local."
             ]
@@ -2216,7 +2394,7 @@
           {
             "title": "Middleware y distribución",
             "lines": [
-              "RPC invoca operaciones remotas; mensajería desacopla productores y consumidores.",
+              "RPC invoca operaciones remotas; mensajería desacopla productores y consumidores (el middleware define cómo se comunican).",
               "Síncrono: se espera la respuesta. Asíncrono: la interacción no exige esperar en ese punto.",
               "Orquestación: coordinación central. Coreografía: reacción distribuida a eventos."
             ]
@@ -2224,6 +2402,7 @@
           {
             "title": "SOA, microservicios y resiliencia",
             "lines": [
+              "Estilos de descomposición de sistemas en servicios, con mecanismos para tolerar fallos entre ellos.",
               "SOA organiza capacidades bajo contratos. Microservicios favorecen despliegues independientes por capacidad.",
               "Gateway: punto de entrada; service mesh: comunicación entre servicios.",
               "Reintentos limitados, timeout y circuit breaker reducen fallos en cascada."
@@ -2232,6 +2411,7 @@
           {
             "title": "Métodos HTTP",
             "lines": [
+              "Cada verbo define la semántica de la operación que el cliente pide realizar sobre un recurso.",
               "GET y HEAD son seguros e idempotentes. PUT y DELETE son idempotentes pero no seguros.",
               "POST y PATCH no son idempotentes por definición general; el contrato puede ofrecer garantías.",
               "Idempotencia: mismo efecto pretendido, no necesariamente mismo código ni cuerpo."
@@ -2240,6 +2420,7 @@
           {
             "title": "Respuestas",
             "lines": [
+              "Los códigos de estado indican al cliente el resultado real de su petición HTTP.",
               "200 éxito; 201 recurso creado; 202 aceptado, aún no completado; 204 sin contenido.",
               "401 faltan credenciales válidas; 403 acceso denegado; 404 recurso no encontrado.",
               "409 conflicto; 412 precondición fallida; 415 tipo de contenido no admitido."
@@ -2248,6 +2429,7 @@
           {
             "title": "Negociación, caché y concurrencia",
             "lines": [
+              "Cabeceras HTTP que ajustan el formato intercambiado, evitan tráfico redundante y controlan ediciones simultáneas.",
               "Content-Type describe el cuerpo enviado; Accept expresa qué respuesta acepta el cliente.",
               "ETag valida una representación. If-None-Match puede dar 304 en GET; If-Match usa comparación fuerte y, si falla, normalmente da 412.",
               "Cache-Control gobierna la caché; Location comunica una URI en contextos como 201 o redirecciones."
@@ -2261,6 +2443,7 @@
           {
             "title": "SOAP",
             "lines": [
+              "Protocolo de intercambio de mensajes estructurados en XML entre servicios web.",
               "Mensaje XML con Envelope, Header opcional y Body obligatorio. Fault describe errores dentro del Body.",
               "SOAP es protocolo de mensajes; HTTP es un transporte habitual, no su única posibilidad."
             ]
@@ -2268,6 +2451,7 @@
           {
             "title": "WSDL, UDDI y WS-*",
             "lines": [
+              "Estándares complementarios a SOAP para describir, registrar y asegurar servicios web.",
               "WSDL describe operaciones, mensajes, vinculación y punto de acceso. UDDI es un mecanismo histórico de registro y descubrimiento.",
               "WS-Security protege mensajes; HTTPS protege el canal. No son equivalentes."
             ]
@@ -2275,6 +2459,7 @@
           {
             "title": "REST",
             "lines": [
+              "Estilo dominante para APIs web modernas, alternativo y más ligero que SOAP.",
               "Estilo arquitectónico: cliente-servidor, sin estado de sesión en el servidor entre peticiones, caché, interfaz uniforme y capas.",
               "Recurso identificado por URI; se intercambian representaciones. JSON es frecuente, no obligatorio."
             ]
@@ -2282,6 +2467,7 @@
           {
             "title": "Contratos alternativos",
             "lines": [
+              "Otras formas de describir o estructurar servicios cuando REST o SOAP no se ajustan al caso.",
               "OpenAPI describe APIs HTTP. gRPC ofrece llamadas remotas con contratos que suelen usar Protocol Buffers.",
               "GraphQL permite pedir campos de un esquema tipado; no convierte la API en REST."
             ]
@@ -2289,6 +2475,7 @@
           {
             "title": "Conexiones continuas",
             "lines": [
+              "Mecanismos para enviar datos en tiempo real cuando el ciclo petición-respuesta de HTTP no basta.",
               "WebSocket: comunicación bidireccional persistente. SSE: eventos del servidor al navegador.",
               "Polling: consultas repetidas; long polling: el servidor retrasa la respuesta hasta disponer de datos o agotar el plazo."
             ]
@@ -2296,6 +2483,7 @@
           {
             "title": "Identidad y operación",
             "lines": [
+              "Aspectos transversales de seguridad y operación que deben cubrirse en cualquier servicio web expuesto.",
               "TLS protege el canal. OAuth 2.0 delega autorización; OpenID Connect añade identidad.",
               "JWT firmado protege integridad, no oculta por sí solo sus datos.",
               "Observabilidad: logs, métricas y trazas; evita registrar credenciales."
@@ -2317,6 +2505,7 @@
           {
             "title": "Cada tecnología tiene su función",
             "lines": [
+              "Una aplicación web combina marcado, estilo y comportamiento, con modelos distintos de generar las páginas.",
               "HTML estructura y semántica; CSS presentación; JavaScript comportamiento.",
               "SSR genera HTML en servidor; CSR construye interfaz en cliente; SSG genera antes de servir."
             ]
@@ -2324,6 +2513,7 @@
           {
             "title": "Semántica y formularios",
             "lines": [
+              "El uso correcto de elementos semánticos y formularios condiciona accesibilidad y envío correcto de datos.",
               "Usa elementos según su función: button para acciones, a para enlaces, label para identificar campos.",
               "Los controles admitidos se envían según name; id no lo sustituye.",
               "GET suele transmitir parámetros en la URL; POST puede llevar datos en el cuerpo. Valida en servidor."
@@ -2332,6 +2522,7 @@
           {
             "title": "Selector y cascada",
             "lines": [
+              "CSS decide qué regla se aplica mediante selectores, pseudoclases/pseudoelementos y el orden de la cascada.",
               "Pseudoclase: condición o estado, como :focus. Pseudoelemento: parte generada o seleccionada, como ::before.",
               "La cascada considera origen e importancia, capas y especificidad, entre otros factores; no gana siempre la última regla."
             ]
@@ -2339,6 +2530,7 @@
           {
             "title": "Caja y posición",
             "lines": [
+              "El modelo de caja y las propiedades de posicionamiento determinan tamaño y ubicación de cada elemento.",
               "Contenido + padding + borde + margen. content-box aplica width al contenido; border-box incluye relleno y borde.",
               "relative conserva sitio en el flujo; absolute se posiciona respecto a su bloque contenedor; fixed suele usar la ventana."
             ]
@@ -2346,6 +2538,7 @@
           {
             "title": "Flexbox, Grid y responsive",
             "lines": [
+              "Estos mecanismos de CSS permiten distribuir el contenido y adaptarlo a distintos tamaños de pantalla.",
               "Flexbox es principalmente unidimensional; Grid coordina filas y columnas.",
               "Usa media queries y unidades flexibles; comprueba el reflujo y no dependas solo de tamaños fijos."
             ]
@@ -2353,6 +2546,7 @@
           {
             "title": "Navegador e interacción",
             "lines": [
+              "El navegador representa el documento como DOM y gestiona el flujo de eventos que dispara la interacción del usuario.",
               "DOM: árbol de nodos del documento. Los eventos pasan por captura, objetivo y, cuando procede, propagación ascendente.",
               "preventDefault cancela la acción predeterminada si el evento es cancelable y el listener no es pasivo. stopPropagation frena la propagación."
             ]
@@ -2365,6 +2559,7 @@
           {
             "title": "XML y espacios de nombres",
             "lines": [
+              "XML es la base de numerosos formatos de intercambio de datos, con reglas de corrección y de nombrado propias.",
               "Bien formado: una raíz, etiquetas correctamente anidadas y atributos entrecomillados. Válido: además satisface el esquema aplicable.",
               "El namespace por defecto afecta a elementos sin prefijo, no a atributos sin prefijo."
             ]
@@ -2372,6 +2567,7 @@
           {
             "title": "DTD frente a XSD",
             "lines": [
+              "DTD y XSD son dos mecanismos alternativos para definir el esquema que valida un documento XML.",
               "DTD declara estructura y entidades; XSD expresa tipos, restricciones, cardinalidad y namespaces.",
               "XSD usa sintaxis XML; válida no significa necesariamente bien diseñada o segura para uso externo."
             ]
@@ -2379,6 +2575,7 @@
           {
             "title": "XPath, XSLT y XQuery",
             "lines": [
+              "Estas tecnologías asociadas a XML permiten localizar, transformar y consultar contenido de documentos XML.",
               "XPath localiza nodos o calcula valores; XSLT transforma mediante plantillas; XQuery consulta y genera resultados XML.",
               "/ inicia una ruta absoluta; // busca descendencia según el contexto. En XPath 1.0, las posiciones se cuentan desde 1."
             ]
@@ -2386,6 +2583,7 @@
           {
             "title": "JavaScript esencial",
             "lines": [
+              "JavaScript aporta el comportamiento del cliente y conviene conocer su declaración de variables, comparación y arrays.",
               "let y const tienen alcance de bloque; const impide reasignar, no vuelve inmutable el objeto.",
               "=== compara sin conversión implícita de tipo. map transforma; filter selecciona; reduce acumula."
             ]
@@ -2393,6 +2591,7 @@
           {
             "title": "Asincronía y red",
             "lines": [
+              "El cliente se comunica con el servidor sin recargar la página mediante mecanismos asíncronos como Fetch y AJAX.",
               "Promise representa un resultado futuro; async/await simplifica su consumo.",
               "Fetch normalmente no rechaza la promesa por un 404: comprueba response.ok o status.",
               "AJAX no exige XML ni recargar toda la página."
@@ -2401,6 +2600,7 @@
           {
             "title": "Servidor y acceso a datos",
             "lines": [
+              "El servidor es responsable último de la seguridad y la persistencia, pues el cliente no es de confianza.",
               "El servidor aplica acceso, validación y persistencia. PHP puede acceder a bases de datos mediante PDO y consultas parametrizadas.",
               "Serializa formatos según contrato y escapa la salida según el contexto.",
               "Las comprobaciones del navegador mejoran la experiencia, no sustituyen controles del servidor."
@@ -2423,6 +2623,7 @@
           {
             "title": "Conceptos que no son sinónimos",
             "lines": [
+              "Distinguir estos términos evita confundir obligaciones legales de accesibilidad con buenas prácticas de usabilidad.",
               "Accesibilidad: reducir barreras de uso. Usabilidad: lograr objetivos con eficacia, eficiencia y satisfacción.",
               "Diseño universal: diseñar desde el principio para el máximo número de personas, sin excluir productos de apoyo."
             ]
@@ -2430,6 +2631,7 @@
           {
             "title": "Normativa y estándar",
             "lines": [
+              "El marco legal fija obligaciones del sector público, mientras el estándar técnico define cómo cumplirlas.",
               "RD 1112/2018: accesibilidad de sitios web y apps móviles del sector público, con ámbito y excepciones propios.",
               "EN 301 549 incluye requisitos TIC adicionales a WCAG. Una versión técnica nueva no sustituye automáticamente la referencia armonizada."
             ]
@@ -2437,6 +2639,7 @@
           {
             "title": "Obligaciones y evaluación",
             "lines": [
+              "El RD 1112/2018 exige publicar y mantener una declaración de accesibilidad verificable mediante evaluación periódica.",
               "Declara el grado de conformidad, los contenidos no accesibles y el mecanismo de comunicación según el régimen aplicable.",
               "Combina herramientas automáticas con comprobación manual de teclado, foco, ampliación y tecnologías de apoyo."
             ]
@@ -2444,6 +2647,7 @@
           {
             "title": "WCAG: POUR",
             "lines": [
+              "WCAG organiza sus criterios de éxito en cuatro principios que estructuran toda evaluación de accesibilidad web.",
               "Perceptible, Operable, Comprensible, Robusto. Los niveles A, AA y AAA son acumulativos.",
               "A/AA cubren medidas como texto alternativo, navegación por teclado e identificación de errores, según el criterio."
             ]
@@ -2451,6 +2655,7 @@
           {
             "title": "HTML semántico y ARIA",
             "lines": [
+              "La implementación técnica concreta aplica los principios POUR mediante marcado correcto en el código fuente.",
               "Prefiere controles nativos; ARIA comunica nombre, rol o estado cuando hace falta, no implementa por sí sola el comportamiento.",
               "Etiqueta campos. No uses solo color para comunicar errores. Mantén orden y foco visibles."
             ]
@@ -2458,6 +2663,7 @@
           {
             "title": "Usabilidad práctica",
             "lines": [
+              "Aplica heurísticas de usabilidad que complementan la accesibilidad técnica para que el sistema sea realmente utilizable.",
               "Visibilidad del estado, lenguaje familiar, consistencia y prevención de errores.",
               "Invisibilidad del foco o navegación rota no se resuelven cambiando colores.",
               "Evalúa con tareas reales y usuarios, además de revisión heurística."
@@ -2471,6 +2677,7 @@
           {
             "title": "Confidencialidad, integridad y disponibilidad",
             "lines": [
+              "Estas tres propiedades forman la base de cualquier política de seguridad de la información aplicada al puesto y al desarrollo.",
               "Confidencialidad: acceso solo autorizado. Integridad: cambios autorizados y datos correctos. Disponibilidad: servicio accesible cuando se necesita.",
               "Cifrado protege datos; una copia probada ayuda a recuperarlos. Un control no sustituye al otro."
             ]
@@ -2478,6 +2685,7 @@
           {
             "title": "Puesto de usuario",
             "lines": [
+              "El puesto final es el perímetro más expuesto: su configuración segura reduce el impacto de incidentes en toda la organización.",
               "Parches, protección del endpoint, bloqueo de sesión y privilegio mínimo.",
               "MFA combina factores distintos; dos contraseñas siguen siendo el mismo tipo de factor.",
               "Copias y pruebas de restauración reducen el impacto de incidentes."
@@ -2486,6 +2694,7 @@
           {
             "title": "Diseño seguro",
             "lines": [
+              "La seguridad debe incorporarse desde las fases iniciales del desarrollo, no añadirse al final como un parche.",
               "Introduce requisitos de seguridad desde el análisis: activos, amenazas y controles.",
               "Defiende por capas y trata la entrada externa como no confiable.",
               "ENS: integra requisitos y evaluación según el sistema y sus riesgos."
@@ -2494,6 +2703,7 @@
           {
             "title": "Datos y autorización",
             "lines": [
+              "El manejo de datos y el control de acceso son los puntos donde más vulnerabilidades surgen si no se validan en el servidor.",
               "Parametriza consultas; codifica salidas según el contexto.",
               "Autenticar la identidad no autoriza el acceso a todos los recursos: comprueba permisos en el servidor para cada operación.",
               "Protege secretos y evita información sensible en registros."
@@ -2502,6 +2712,7 @@
           {
             "title": "Sesiones y dependencias",
             "lines": [
+              "La gestión de sesiones y de librerías de terceros amplía la superficie de ataque más allá del propio código.",
               "Usa cookies con atributos adecuados y protege operaciones con estado frente a solicitudes cruzadas.",
               "Inventaría, actualiza y verifica dependencias; retira las que no sean necesarias."
             ]
@@ -2509,6 +2720,7 @@
           {
             "title": "Pruebas complementarias",
             "lines": [
+              "Combinar distintas técnicas de prueba cubre fases y ángulos que una sola herramienta no detecta por sí sola.",
               "SAST analiza el código sin ejecutar la aplicación; DAST observa la aplicación en ejecución; SCA revisa componentes de terceros.",
               "Los hallazgos necesitan interpretación y corrección: pasar una herramienta no demuestra ausencia de fallos."
             ]
@@ -2530,6 +2742,7 @@
           {
             "title": "Qué guarda cada repositorio",
             "lines": [
+              "El **repositorio** organiza elementos del proyecto; el control de versiones añade historial e identificación de cambios.",
               "Código fuente: historial de cambios. Artefactos: binarios y paquetes construidos. Documentación: guías y referencias.",
               "Control de configuración: identifica elementos y versiones, y registra los cambios aprobados."
             ]
@@ -2537,6 +2750,7 @@
           {
             "title": "Construcción y documentación",
             "lines": [
+              "La generación de código y la construcción (build) automatizan tareas repetitivas antes de documentar el resultado.",
               "Una construcción reproducible fija versiones y declara dependencias.",
               "Herramientas CASE apoyan el modelado y el desarrollo; el código generado debe revisarse.",
               "Documentación de API, manual de uso y guía operativa sirven a lectores distintos."
@@ -2545,6 +2759,7 @@
           {
             "title": "Modelos de ciclo de vida",
             "lines": [
+              "Un **modelo** organiza las actividades del desarrollo clásico, frente a metodología (procedimientos) y framework (estructura adaptable).",
               "Cascada: fases secuenciales; modelo V: relaciona especificaciones con niveles de prueba.",
               "Incremental entrega por partes; iterativo revisa lo hecho; espiral se organiza alrededor del riesgo."
             ]
@@ -2552,6 +2767,7 @@
           {
             "title": "MÉTRICA y proceso unificado",
             "lines": [
+              "Son marcos de referencia clásicos para estructurar el ciclo de vida completo de un proyecto de desarrollo.",
               "MÉTRICA v3 cubre planificación, desarrollo y mantenimiento; desarrollo incluye viabilidad, análisis, diseño, construcción e implantación.",
               "El proceso unificado es iterativo; fases: inicio, elaboración, construcción y transición."
             ]
@@ -2559,6 +2775,7 @@
           {
             "title": "Scrum",
             "lines": [
+              "**Scrum** es el marco ágil más extendido, basado en roles, eventos e incrementos cortos y comprobables.",
               "Product Owner, Scrum Master y Developers. Sprint: un mes o menos, con Planificación, Daily, Revisión y Retrospectiva.",
               "Compromisos: Objetivo del Producto, Objetivo del Sprint y Definición de Terminado. El trabajo que no cumple esta última no forma parte del Incremento."
             ]
@@ -2566,6 +2783,7 @@
           {
             "title": "Kanban y XP",
             "lines": [
+              "Otros enfoques ágiles complementan a Scrum: uno centrado en el flujo de trabajo, otro en prácticas técnicas de ingeniería.",
               "Kanban visualiza el flujo, limita trabajo en curso y gestiona el avance.",
               "XP favorece prácticas técnicas como TDD, integración continua y programación en pareja.",
               "No confundas método de gestión con herramienta."
@@ -2579,7 +2797,7 @@
           {
             "title": "CI, entrega y despliegue",
             "lines": [
-              "Integración continua: integrar a menudo y validar automáticamente.",
+              "Integración continua: integrar a menudo y validar automáticamente (forman un continuo con automatización creciente).",
               "Entrega continua: versión desplegable; pasar a producción puede requerir decisión manual.",
               "Despliegue continuo: promoción a producción automatizada si supera controles."
             ]
@@ -2587,6 +2805,7 @@
           {
             "title": "Niveles y técnicas",
             "lines": [
+              "Las pruebas se organizan en niveles según el alcance verificado y en técnicas según la visibilidad del código.",
               "Unidad: pieza; integración: colaboración; sistema: producto; aceptación: necesidades.",
               "Caja negra: comportamiento externo, particiones de equivalencia y valores límite. Caja blanca: estructura interna y cobertura.",
               "Regresión busca efectos no deseados sobre lo que antes funcionaba."
@@ -2595,6 +2814,7 @@
           {
             "title": "Pruebas y automatización",
             "lines": [
+              "Automatizar pruebas sostiene la integración continua, aunque cada tipo de prueba mide un objetivo distinto de calidad.",
               "TDD: prueba que falla → cambio mínimo para que pase → refactorización.",
               "Rendimiento, carga, estrés, accesibilidad y seguridad son objetivos distintos.",
               "La cobertura cuantifica lo ejercitado, no asegura que las aserciones sean buenas."
@@ -2603,6 +2823,7 @@
           {
             "title": "Las tres áreas de Git",
             "lines": [
+              "**Git** es el sistema de control de versiones distribuido de referencia; su flujo básico mueve cambios por tres áreas.",
               "Directorio de trabajo → git add → índice → git commit → repositorio local.",
               "git diff: trabajo respecto al índice. git diff --staged: índice respecto al commit actual.",
               "push publica referencias; fetch trae datos sin integrar."
@@ -2611,6 +2832,7 @@
           {
             "title": "Integrar y corregir",
             "lines": [
+              "Git ofrece varias formas de combinar o deshacer cambios; elegir mal puede alterar un historial ya compartido.",
               "merge integra historias; rebase reaplica commits y cambia sus identificadores.",
               "revert crea un commit que invierte cambios; reset puede mover la referencia y modificar índice o trabajo según opción.",
               "Evita reescribir historial ya compartido."
@@ -2619,6 +2841,7 @@
           {
             "title": "Forjas y colaboración",
             "lines": [
+              "Las plataformas de desarrollo colaborativo añaden a Git un flujo de trabajo en equipo con revisión y trazabilidad.",
               "GitHub, GitLab y otras forjas añaden revisión, incidencias y automatización a Git.",
               "Rama → cambios → solicitud de integración → revisión y CI → fusión según política del equipo.",
               "Una etiqueta marca un punto; una release puede asociar notas y artefactos."
@@ -2730,6 +2953,7 @@
           {
             "title": "RPO y RTO",
             "lines": [
+              "Son los dos objetivos que fijan la política de copias: cuánto dato se admite perder y cuánto tiempo tardar en recuperarlo.",
               "RPO: antigüedad máxima admisible de los datos recuperados.",
               "RTO: tiempo objetivo para recuperar el servicio.",
               "Copiar cada hora puede ayudar al RPO: no implica restaurar en una hora."
@@ -2738,6 +2962,7 @@
           {
             "title": "Tipos de copia",
             "lines": [
+              "El tipo de copia elegido condiciona el espacio ocupado y la complejidad de la restauración.",
               "Completa: todos los datos seleccionados.",
               "Incremental: cambios desde la última copia de referencia; se restaura con la cadena necesaria.",
               "Diferencial: cambios desde la última completa; se recupera con esta y la diferencial elegida."
@@ -2746,6 +2971,7 @@
           {
             "title": "Restauración y continuidad",
             "lines": [
+              "Una copia solo tiene valor si su restauración se verifica y la política sigue una regla de redundancia.",
               "3-2-1: tres copias, dos soportes, una fuera de la ubicación principal.",
               "Prueba restauraciones; protege e inventaría las copias.",
               "Snapshot, RAID y replicación no sustituyen por sí solos a una copia independiente."
@@ -2754,6 +2980,7 @@
           {
             "title": "PostgreSQL y Oracle",
             "lines": [
+              "Cada motor ofrece mecanismos propios de copia física o lógica y de recuperación hasta un punto concreto.",
               "PostgreSQL: pg_dump es copia lógica; pg_basebackup es física.",
               "PITR con copia base y WAL archivado; permite elegir un punto de recuperación.",
               "Oracle: RMAN gestiona copias físicas; DBWn escribe bloques modificados y LGWR escribe redo."
@@ -2762,6 +2989,7 @@
           {
             "title": "Otros motores",
             "lines": [
+              "Completan el panorama de copias por motor y recuerdan verificar la copia antes de darla por buena.",
               "SQL Server: copias completas, diferenciales y de log según modelo de recuperación.",
               "MySQL: una copia base y binlog permiten recuperar hasta un punto compatible.",
               "Comprueba coherencia, dependencias y retención antes de dar una copia por válida."
@@ -2770,6 +2998,7 @@
           {
             "title": "Administración y rendimiento",
             "lines": [
+              "El rendimiento se optimiza equilibrando índices, planes de consulta y control de privilegios administrativos.",
               "Índices ayudan a ciertas consultas, pero añaden coste de escritura.",
               "Los planes de ejecución permiten localizar operaciones de mayor coste.",
               "Separar usuarios y funciones limita privilegios administrativos."
@@ -2783,6 +3012,7 @@
           {
             "title": "Bloques, archivos y objetos",
             "lines": [
+              "El modo de acceso al dato (bloque, archivo u objeto) define la arquitectura de almacenamiento elegida.",
               "DAS: conectado directamente; NAS: acceso a archivos (SMB, NFS).",
               "SAN: acceso a almacenamiento de bloques (Fibre Channel, iSCSI).",
               "Objetos: API, identificadores y metadatos; no equivale a un disco local."
@@ -2791,6 +3021,7 @@
           {
             "title": "Virtualización del almacenamiento",
             "lines": [
+              "Abstrae los dispositivos físicos para optimizar el uso del espacio y reducir la capacidad realmente consumida.",
               "Agrupa capacidad física y la presenta como recursos lógicos.",
               "Thin provisioning: asignación física a medida que se utiliza; vigila la capacidad real.",
               "Deduplicación evita bloques repetidos; compresión reduce su representación."
@@ -2799,6 +3030,7 @@
           {
             "title": "Máquinas virtuales",
             "lines": [
+              "Permiten ejecutar varios sistemas independientes sobre un mismo equipo físico mediante un hipervisor.",
               "Hipervisor tipo 1: se ejecuta sobre el equipo; tipo 2: sobre un SO anfitrión.",
               "Una VM dispone de CPU, RAM, red y disco virtuales y arranca su propio núcleo.",
               "La virtualización separa recursos; no elimina la dependencia del anfitrión."
@@ -2807,6 +3039,7 @@
           {
             "title": "Copias físicas y virtuales",
             "lines": [
+              "Respaldar un sistema físico o una VM exige coordinar el estado de la aplicación y conservar sus dependencias.",
               "Una copia coherente con la aplicación coordina su estado antes de capturarlo.",
               "VSS permite coordinar aplicaciones compatibles en Windows.",
               "Para recuperar una VM, conserva también discos, configuración y dependencias."
@@ -2815,6 +3048,7 @@
           {
             "title": "Clúster y movilidad",
             "lines": [
+              "La movilidad de las VM entre anfitriones sostiene la alta disponibilidad y el mantenimiento sin corte de servicio.",
               "Migración en vivo traslada una VM en ejecución entre anfitriones compatibles.",
               "Alta disponibilidad permite recuperar servicio ante fallos; no sustituye un plan de desastre.",
               "Una conmutación por error no es lo mismo que una migración planificada."
@@ -2823,6 +3057,7 @@
           {
             "title": "Virtualización de puestos",
             "lines": [
+              "Centraliza el puesto de usuario en el servidor, facilitando la gestión y el acceso desde cualquier cliente.",
               "VDI: un escritorio se ejecuta en una VM; la pantalla llega al cliente por red.",
               "RDS: varios usuarios pueden compartir un servidor mediante sesiones aisladas.",
               "Escritorio persistente conserva personalizaciones; no persistente parte de una imagen."
@@ -2844,6 +3079,7 @@
           {
             "title": "Recorrido del mensaje",
             "lines": [
+              "Un correo atraviesa varios roles especializados antes de llegar al buzón del destinatario.",
               "MUA: cliente; MSA: recibe el envío del usuario; MTA: transfiere entre servidores.",
               "MDA: entrega al buzón; IMAP y POP3 ofrecen acceso desde el cliente.",
               "El registro MX ayuda a localizar el servidor receptor del dominio."
@@ -2852,6 +3088,7 @@
           {
             "title": "SMTP y formato",
             "lines": [
+              "SMTP transporta el mensaje; el puerto usado distingue si es envío de cliente o transferencia entre servidores.",
               "TCP 25: transferencia entre servidores; 587: submission, habitualmente STARTTLS; 465: submission con TLS implícito.",
               "El sobre SMTP dirige la entrega; las cabeceras describen el mensaje.",
               "MIME permite adjuntos, distintas codificaciones y contenido multiparte."
@@ -2860,6 +3097,7 @@
           {
             "title": "Acceso al buzón",
             "lines": [
+              "IMAP y POP3 son los dos protocolos de recuperación, con filosofías de sincronización distintas.",
               "IMAP sincroniza carpetas y estado: 143, o 993 con TLS implícito.",
               "POP3 recupera mensajes: 110, o 995 con TLS implícito.",
               "POP3 no obliga a borrar del servidor tras descargar; depende de la operación y la configuración."
@@ -2868,6 +3106,7 @@
           {
             "title": "Autenticación de dominio",
             "lines": [
+              "Verifican que el remitente de un correo sea quien dice ser, combatiendo la suplantación de dominio.",
               "SPF autoriza orígenes para la identidad del sobre; DKIM firma campos y contenido seleccionados.",
               "DMARC comprueba que al menos SPF o DKIM valide con alineación respecto al dominio de From.",
               "Estas medidas reducen suplantación; no son cifrado extremo a extremo."
@@ -2876,6 +3115,7 @@
           {
             "title": "Imagen frente a contenedor",
             "lines": [
+              "La virtualización de aplicaciones aísla procesos sin virtualizar hardware, compartiendo el núcleo del anfitrión.",
               "Imagen: plantilla de capas; contenedor: instancia aislada que comparte el núcleo del anfitrión.",
               "Namespaces aíslan vistas de recursos; cgroups limitan y contabilizan su consumo.",
               "Registro: almacena y distribuye imágenes; OCI define especificaciones."
@@ -2884,6 +3124,7 @@
           {
             "title": "Construcción y persistencia",
             "lines": [
+              "Un Dockerfile define cómo se construye la imagen; los volúmenes resuelven que el contenedor es efímero.",
               "Dockerfile: FROM indica imagen base; RUN ejecuta durante la construcción.",
               "ENTRYPOINT fija el ejecutable por defecto; CMD aporta comando o argumentos por defecto.",
               "Usa volúmenes para persistir datos más allá del ciclo de vida del contenedor."
@@ -2897,6 +3138,7 @@
           {
             "title": "Objetos de Kubernetes",
             "lines": [
+              "Kubernetes orquesta contenedores mediante objetos especializados según el patrón de carga a gestionar.",
               "Pod: unidad mínima desplegable; Deployment gestiona réplicas y actualizaciones.",
               "StatefulSet: identidad estable; DaemonSet: pods en nodos seleccionados.",
               "Job ejecuta hasta completar; CronJob programa Jobs."
@@ -2905,6 +3147,7 @@
           {
             "title": "Acceso y salud",
             "lines": [
+              "Exponen los pods de forma estable y comprueban que siguen sanos para seguir recibiendo tráfico.",
               "Service proporciona acceso estable a un conjunto de pods; Ingress dirige tráfico HTTP(S) con controlador.",
               "Si falla readiness, el pod deja de recibir tráfico del servicio. Si falla liveness repetidamente, el kubelet detiene el contenedor y aplica su política de reinicio.",
               "ConfigMap: configuración; Secret: datos sensibles que también necesitan controles de protección."
@@ -2913,6 +3156,7 @@
           {
             "title": "Microservicios",
             "lines": [
+              "Descomponer una aplicación en servicios independientes exige piezas que gestionen su tráfico y visibilidad.",
               "API Gateway: punto de entrada y encaminamiento para clientes.",
               "Service mesh: gestiona comunicaciones entre servicios.",
               "La observabilidad combina métricas, registros y trazas."
@@ -2921,6 +3165,7 @@
           {
             "title": "Datos distribuidos",
             "lines": [
+              "Sin una única base compartida, los microservicios necesitan patrones propios de consistencia entre datos.",
               "Saga: varias transacciones locales, con compensaciones cuando procede.",
               "Outbox: guarda cambio y evento en la misma transacción; su publicación ocurre después.",
               "Un consumidor idempotente evita repetir el efecto ante reentregas."
@@ -2929,6 +3174,7 @@
           {
             "title": "Resiliencia",
             "lines": [
+              "Patrones que evitan que el fallo de un servicio se propague en cascada al resto del sistema.",
               "Timeout limita la espera; reintentos controlados pueden resolver fallos transitorios.",
               "Circuit breaker interrumpe temporalmente llamadas ante fallos repetidos.",
               "La redundancia mejora disponibilidad, pero requiere comprobar recuperación."
@@ -2937,6 +3183,7 @@
           {
             "title": "Nube y responsabilidad",
             "lines": [
+              "El modelo de servicio determina qué capa gestiona el proveedor y cuál queda a cargo del cliente.",
               "IaaS: infraestructura; PaaS: plataforma de ejecución; SaaS: aplicación.",
               "Pública, privada e híbrida describen el despliegue, no el modelo de servicio.",
               "Autoservicio, acceso por red, recursos compartidos, elasticidad y medición caracterizan la nube."
@@ -2958,6 +3205,7 @@
           {
             "title": "Configurar la red",
             "lines": [
+              "El equipo obtiene de forma automática la configuración de red necesaria para comunicarse sin ajustes manuales.",
               "DHCPv4: Discover → Offer → Request → ACK; servidor UDP 67 y cliente UDP 68.",
               "Relay permite alcanzar al servidor desde otra red.",
               "DNS resuelve nombres; el gateway permite salir de la subred."
@@ -2966,6 +3214,7 @@
           {
             "title": "DNS y tiempo",
             "lines": [
+              "DNS traduce nombres a direcciones; mantener la hora sincronizada es clave para validar certificados y registros.",
               "A/AAAA: IPv4/IPv6; CNAME: alias; PTR: resolución inversa; MX: servidor de correo.",
               "AXFR: transferencia completa de zona; IXFR: incremental.",
               "DNS usa UDP y TCP 53; NTP utiliza habitualmente UDP 123."
@@ -2974,6 +3223,7 @@
           {
             "title": "Identidad y directorio",
             "lines": [
+              "El directorio centraliza identidades y recursos de dominio, usando protocolos específicos para localizar y autenticar.",
               "AD DS organiza dominios en árboles y bosques; el bosque es frontera de seguridad.",
               "Kerberos autentica con tickets; LDAP accede al directorio; DNS localiza servicios.",
               "SSSD integra en Linux identidades de fuentes remotas; DN identifica una entrada LDAP."
@@ -2982,6 +3232,7 @@
           {
             "title": "AAA y acceso a la red",
             "lines": [
+              "El modelo AAA controla quién entra a la red y qué puede hacer, apoyándose en protocolos de autenticación de puerto.",
               "AAA: autenticación, autorización y registro de actividad.",
               "802.1X: suplicante, autenticador y servidor de autenticación; suele emplear RADIUS.",
               "TACACS+ usa normalmente TCP 49 y se emplea para administración de equipos."
@@ -2990,6 +3241,7 @@
           {
             "title": "Dispositivos y gestión",
             "lines": [
+              "Protocolos que permiten descubrir equipos vecinos y administrar la configuración de red de forma estructurada.",
               "LLDP descubre vecinos directos; las VLAN separan dominios de difusión.",
               "NETCONF y RESTCONF permiten administrar equipos mediante interfaces estructuradas."
             ]
@@ -3002,6 +3254,7 @@
           {
             "title": "SNMP y herramientas",
             "lines": [
+              "SNMP permite consultar y recibir alertas de equipos de red de forma remota y estandarizada.",
               "Gestor consulta al agente en UDP 161; recibe notificaciones habitualmente en UDP 162.",
               "MIB describe objetos gestionados; OID identifica cada objeto.",
               "SNMPv3 puede aportar autenticación y privacidad."
@@ -3010,6 +3263,7 @@
           {
             "title": "Medición y control",
             "lines": [
+              "Controlar el tráfico según prioridad evita que unos flujos degraden el servicio de otros.",
               "QoS prioriza tráfico según la política configurada.",
               "Shaping retiene tráfico para suavizar la tasa; policing limita sin ese búfer, normalmente descartando o remarcando."
             ]
@@ -3017,6 +3271,7 @@
           {
             "title": "Operaciones SNMP",
             "lines": [
+              "Comandos y versiones de **SNMP** que determinan cómo se consultan los datos y con qué seguridad.",
               "GET consulta; GETNEXT recorre sucesores; GETBULK recupera datos en lotes.",
               "SNMPv1 y v2c usan comunidades; v3 admite autenticación y privacidad."
             ]
@@ -3024,6 +3279,7 @@
           {
             "title": "Eventos, flujos y paquetes",
             "lines": [
+              "Fuentes complementarias de información para detectar y analizar incidencias en la red.",
               "Syslog recoge eventos. NetFlow e IPFIX resumen flujos. Una captura permite inspeccionar paquetes.",
               "Comprueba latencia, pérdidas y errores de interfaz antes de atribuir el fallo a una aplicación."
             ]
@@ -3031,6 +3287,7 @@
           {
             "title": "Mantenimiento y continuidad",
             "lines": [
+              "Prácticas que facilitan la recuperación ante fallos y un diagnóstico sistemático de averías.",
               "Inventario, copia de configuración y control de cambios ayudan a revertir problemas.",
               "El diagnóstico sigue el recorrido: enlace, dirección y rutas, DNS, puerto y servicio."
             ]
@@ -3059,7 +3316,7 @@
           {
             "title": "Control de accesos",
             "lines": [
-              "Autenticar: comprobar identidad; autorizar: decidir acciones permitidas; auditar: registrar.",
+              "Autenticar: comprobar identidad; autorizar: decidir acciones permitidas; auditar: registrar (tres fases que conviene distinguir).",
               "Mínimo privilegio y separación de funciones limitan el daño.",
               "MFA exige factores de categorías distintas, no dos contraseñas."
             ]
@@ -3067,6 +3324,7 @@
           {
             "title": "Criptografía simétrica y asimétrica",
             "lines": [
+              "Son los dos enfoques de cifrado, con costes y usos distintos que a menudo se combinan.",
               "Simétrica: clave secreta compartida; AES cifra datos eficientemente.",
               "Asimétrica: par pública/privada; se usa para firma, establecimiento de claves o cifrado según el esquema.",
               "Cifrado híbrido combina establecimiento de clave y cifrado simétrico de los datos."
@@ -3075,6 +3333,7 @@
           {
             "title": "Hash, MAC y contraseñas",
             "lines": [
+              "Distintas funciones resuelven necesidades diferentes: verificar integridad, autenticidad o proteger credenciales.",
               "Hash: huella sin clave; no proporciona confidencialidad ni prueba quién la creó.",
               "HMAC usa una clave compartida para autenticidad e integridad.",
               "Para contraseñas, función de derivación con sal única y coste; no basta con un hash rápido."
@@ -3083,6 +3342,7 @@
           {
             "title": "Firma y certificados",
             "lines": [
+              "La firma digital usa criptografía asimétrica para garantizar que un documento no se ha alterado y quién lo emitió.",
               "Se firma con la privada y se verifica con la pública; protege integridad y autenticidad, no confidencialidad.",
               "X.509 vincula una clave a una identidad; comprueba cadena, fechas y uso.",
               "CRL y OCSP informan de revocación; el sello de tiempo acredita una referencia temporal."
@@ -3091,6 +3351,7 @@
           {
             "title": "Amenazas y prioridades",
             "lines": [
+              "Varios catálogos ayudan a identificar y priorizar qué vulnerabilidad corregir primero.",
               "CVE identifica vulnerabilidades; CWE clasifica debilidades; CVSS puntúa gravedad.",
               "El orden de corrección también depende de exposición, explotación y valor del activo.",
               "Respaldo probado, parches y segmentación reducen impacto potencial."
@@ -3104,6 +3365,7 @@
           {
             "title": "CPD y redundancia",
             "lines": [
+              "La disponibilidad del CPD se sostiene duplicando alimentación y clasificando su nivel de tolerancia a fallos.",
               "SAI sostiene temporalmente el suministro; grupo electrógeno aporta autonomía más larga.",
               "A/B separa rutas de alimentación; N+1 añade un componente de reserva.",
               "Tier III: mantenible concurrentemente; Tier IV: tolerante a fallos según su alcance."
@@ -3112,6 +3374,7 @@
           {
             "title": "Entorno y accesos",
             "lines": [
+              "El CPD también se protege físicamente, controlando quién entra y cómo se gestiona el ambiente interior.",
               "Control de acceso físico por zonas; registra visitas y protege racks.",
               "Pasillos frío/caliente ordenan flujos de aire; controla temperatura y humedad.",
               "Detección, alarma y extinción apropiadas reducen impacto ambiental."
@@ -3120,6 +3383,7 @@
           {
             "title": "Eficiencia y continuidad",
             "lines": [
+              "PUE mide cuánta energía del CPD se destina realmente a equipos de TI frente al total consumido.",
               "PUE = energía total del CPD / energía de TI en el mismo periodo.",
               "PUE más próximo a 1 indica menor sobrecarga energética relativa.",
               "Redundancia sin pruebas ni procedimientos no garantiza continuidad."
@@ -3128,6 +3392,7 @@
           {
             "title": "Protocolos y acceso remoto",
             "lines": [
+              "Cifrar el canal de administración remota evita exponer credenciales y comandos en claro por la red.",
               "TLS protege comunicaciones en tránsito; SSH protege administración remota.",
               "RDP ofrece escritorio remoto; limita exposición y aplica MFA, control de acceso y registro.",
               "La protección del canal no valida por sí sola el estado del equipo remoto."
@@ -3136,6 +3401,7 @@
           {
             "title": "Tipos y respuesta",
             "lines": [
+              "Distinguir el tipo de evento guía qué procedimiento de gestión de incidentes se activa.",
               "Incidente: interrupción o degradación; problema: causa subyacente; petición: solicitud de servicio.",
               "Detectar y analizar → contener → erradicar → recuperar → aprender.",
               "Conserva evidencias, documenta decisiones y comunica según el procedimiento."
@@ -3144,6 +3410,7 @@
           {
             "title": "Seguridad operativa",
             "lines": [
+              "Herramientas que centralizan la detección y automatizan la respuesta ante eventos de seguridad.",
               "SIEM reúne y correlaciona eventos; SOAR coordina y automatiza respuestas.",
               "EDR aporta detección y acciones en equipos; no sustituye un procedimiento de respuesta.",
               "Protege y comprueba copias antes de una recuperación."
@@ -3165,6 +3432,7 @@
           {
             "title": "Capacidad frente a rendimiento",
             "lines": [
+              "Conviene distinguir las magnitudes que miden un enlace de las que miden el comportamiento real de la señal.",
               "Hz mide banda; baudios, símbolos/s; bit/s, bits por segundo.",
               "Con M = 2^k símbolos y k bits fijos por símbolo: bits/s = baudios × k.",
               "Latencia es retardo; jitter es variación del retardo; no son caudal."
@@ -3173,6 +3441,7 @@
           {
             "title": "Medios guiados",
             "lines": [
+              "Cada medio físico ofrece un compromiso distinto entre alcance, capacidad e inmunidad al ruido.",
               "Par trenzado: Ethernet habitual; Cat 6A soporta 10GBASE-T en canal de hasta 100 m.",
               "Coaxial: conductor central y blindaje; ejemplo, redes de cable DOCSIS.",
               "Fibra monomodo: más alcance; multimodo: enlaces cortos habituales."
@@ -3181,6 +3450,7 @@
           {
             "title": "Sentido y sincronía",
             "lines": [
+              "Determinan cómo circula la señal y cómo se combinan varias señales en un mismo medio.",
               "Símplex: un sentido; semidúplex: ambos por turnos; dúplex completo: ambos simultáneamente.",
               "PCM: muestreo → cuantificación → codificación.",
               "Multiplexar reúne señales: TDM por tiempo, FDM por frecuencia y WDM por longitud de onda."
@@ -3189,6 +3459,7 @@
           {
             "title": "Modulación y errores",
             "lines": [
+              "La modulación codifica bits en la señal; mecanismos simples ayudan a detectar errores en la recepción.",
               "FSK representa estados discretos mediante frecuencias; no es multiplexación.",
               "La paridad detecta un número impar de bits alterados."
             ]
@@ -3196,6 +3467,7 @@
           {
             "title": "Límite teórico del canal",
             "lines": [
+              "El teorema de Shannon fija la capacidad máxima teórica de un canal según su ancho de banda y el ruido presente.",
               "Shannon: C = B log₂(1 + S/N) para un canal con ruido blanco gaussiano.",
               "B: ancho de banda; S/N: relación señal/ruido en escala lineal, no en dB."
             ]
@@ -3208,6 +3480,7 @@
           {
             "title": "Equipos y conmutación",
             "lines": [
+              "Cada equipo opera a un nivel distinto, y el modo de conmutación define cómo se comparten los recursos del enlace.",
               "Repetidor regenera señal; switch reenvía tramas; router encamina paquetes.",
               "Conmutación de circuitos reserva recursos; por paquetes comparte enlaces estadísticamente.",
               "MPLS reenvía mediante etiquetas; LDP distribuye etiquetas."
@@ -3216,6 +3489,7 @@
           {
             "title": "Redes de acceso",
             "lines": [
+              "Las tecnologías de fibra actuales llevan el acceso de banda ancha hasta el propio domicilio del abonado.",
               "FTTH lleva fibra al hogar; PON comparte fibra con divisores pasivos.",
               "OLT: cabecera; ONT/ONU: extremo de abonado; XGS-PON: 10 Gbit/s simétricos nominales."
             ]
@@ -3223,6 +3497,7 @@
           {
             "title": "Acceso al abonado",
             "lines": [
+              "Recoge las tecnologías de acceso heredadas que aprovechan el cableado de cobre ya instalado en el hogar.",
               "ADSL usa par de cobre y ofrece tasas asimétricas; VDSL da más capacidad a distancias cortas.",
               "DOCSIS transmite sobre la red de cable coaxial o híbrida de fibra y coaxial."
             ]
@@ -3230,6 +3505,7 @@
           {
             "title": "Móviles",
             "lines": [
+              "Cada generación móvil cambia de núcleo de red y de acceso radio, y 5G añade perfiles de servicio diferenciados.",
               "4G: LTE con EPC. 5G SA: NR con núcleo 5GC; el NSA inicial depende de LTE/EPC.",
               "5G: eMBB capacidad, URLLC baja latencia y alta fiabilidad, mMTC conexión masiva."
             ]
@@ -3237,6 +3513,7 @@
           {
             "title": "Inalámbricas de corto alcance",
             "lines": [
+              "Tecnologías radio de proximidad para redes locales, dispositivos de bajo consumo e identificación sin contacto.",
               "Wi-Fi 6/6E: 802.11ax; Wi-Fi 7: 802.11be.",
               "BLE prioriza bajo consumo; NFC funciona a muy corta distancia."
             ]
@@ -3257,6 +3534,7 @@
           {
             "title": "Encapsulación",
             "lines": [
+              "Cada capa añade su propia cabecera, encapsulando los datos de la capa superior para transportarlos por la red.",
               "OSI: física → enlace → red → transporte → sesión → presentación → aplicación.",
               "TCP/IP: acceso a red, Internet, transporte y aplicación.",
               "Los datos de aplicación se encapsulan en segmentos o datagramas, paquetes y tramas según capa."
@@ -3265,6 +3543,7 @@
           {
             "title": "IPv4 y prefijos",
             "lines": [
+              "El prefijo determina cuántas direcciones caben en una subred y cuántas quedan disponibles para hosts.",
               "/p: quedan 32−p bits de host; 2^(32−p) direcciones totales.",
               "En subred convencional se excluyen red y difusión; /31 punto a punto y /32 son casos especiales.",
               "/26: 64 direcciones, 62 hosts convencionales; incremento de 64."
@@ -3273,6 +3552,7 @@
           {
             "title": "Rutas y NAT",
             "lines": [
+              "Encaminamiento y traducción de direcciones permiten que el tráfico llegue a destino y que varios equipos compartan una IP pública.",
               "La ruta más específica se elige por prefijo coincidente más largo.",
               "OSPF: estado de enlace interno; BGP: políticas entre sistemas autónomos.",
               "NAT traduce direcciones; PAT distingue conexiones también por puertos."
@@ -3281,6 +3561,7 @@
           {
             "title": "ARP e ICMP",
             "lines": [
+              "Dos protocolos auxiliares de la capa de red: uno resuelve direcciones, el otro informa de errores y diagnóstico.",
               "ARP resuelve una IPv4 local a MAC; la consulta no llega a redes remotas.",
               "Ping utiliza eco ICMP; traceroute suele medir saltos mediante expiración de TTL/Hop Limit.",
               "ICMP informa de errores y diagnóstico: no sustituye al protocolo de transporte."
@@ -3289,6 +3570,7 @@
           {
             "title": "MTU y fragmentación",
             "lines": [
+              "Cuando un paquete supera la MTU del enlace, IPv4 e IPv6 lo gestionan de forma distinta.",
               "IPv4: con DF desactivado, pueden fragmentar origen y routers; el destino reensambla.",
               "IPv6: solo el origen fragmenta; los routers avisan con Packet Too Big.",
               "PMTUD clásico usa ICMP; el método por sondeos de paquetización puede funcionar sin esos mensajes."
@@ -3297,6 +3579,7 @@
           {
             "title": "Direcciones IPv6",
             "lines": [
+              "El espacio de direcciones mucho más amplio de IPv6 exige una notación y unos tipos de dirección propios.",
               "128 bits, grupos hexadecimales; :: abrevia una única secuencia de grupos cero.",
               "::1 bucle local; fe80::/10 enlace local; ff00::/8 multicast. No hay broadcast.",
               "NDP usa ICMPv6 y cubre la resolución de vecinos; DAD detecta duplicados."
@@ -3310,6 +3593,7 @@
           {
             "title": "TCP y UDP",
             "lines": [
+              "Los dos protocolos de transporte ofrecen garantías muy distintas según lo que necesite la aplicación.",
               "TCP: flujo fiable y ordenado de bytes, sin conservar límites de mensajes.",
               "UDP: datagramas sin garantías propias; cabecera de 8 octetos.",
               "QUIC usa UDP, integra TLS y ofrece flujos multiplexados."
@@ -3318,6 +3602,7 @@
           {
             "title": "Ciclo TCP",
             "lines": [
+              "TCP establece y cierra la conexión mediante un intercambio de señales específico en cada extremo.",
               "Inicio: SYN → SYN/ACK → ACK. FIN cierra un sentido; RST rechaza o aborta la conexión, no la restablece.",
               "Número de ACK: siguiente número de secuencia esperado cuando ACK es válido.",
               "Ventana anunciada controla flujo; congestión limita según condiciones de red."
@@ -3326,6 +3611,7 @@
           {
             "title": "Detalles de cabecera",
             "lines": [
+              "Los campos de cabecera indican dónde empiezan los datos y qué se ha recibido realmente.",
               "TCP Data Offset: longitud de cabecera en palabras de 32 bits.",
               "UDP Length ordinario: longitud de cabecera más datos; en jumbogramas UDP que superan 65 535 octetos, vale cero.",
               "SACK informa de bloques recibidos no cubiertos por el ACK acumulativo."
@@ -3334,6 +3620,7 @@
           {
             "title": "Puertos frecuentes",
             "lines": [
+              "El puerto identifica el servicio de destino dentro de la misma dirección IP.",
               "DNS 53 UDP/TCP; DHCPv4 67/68 UDP; SSH 22 TCP; HTTP 80; HTTPS 443.",
               "HTTPS sobre HTTP/3 usa QUIC y UDP; no todo HTTPS usa TCP.",
               "SMTP 25 TCP; NTP 123 UDP; SNMP 161/162 UDP."
@@ -3342,6 +3629,7 @@
           {
             "title": "IPv6 y multicast",
             "lines": [
+              "IPv6 sustituye mecanismos de IPv4 como el broadcast por anuncios de router y gestión de membresía propios.",
               "RA anuncia prefijos y routers; SLAAC permite autoconfiguración.",
               "DHCPv6 no sustituye al RA para determinar el router por defecto.",
               "IGMP gestiona membresía multicast IPv4; MLD es el equivalente funcional en IPv6."
@@ -3350,6 +3638,7 @@
           {
             "title": "Secuencia de diagnóstico",
             "lines": [
+              "Diagnosticar de forma ordenada, capa por capa, ahorra tiempo y evita cambios innecesarios.",
               "Primero enlace y dirección; después ruta, resolución y puerto o aplicación.",
               "Una IP alcanzable con DNS fallando apunta a resolución, no necesariamente a conectividad.",
               "Compara rutas locales y estadísticas de interfaces antes de cambiar configuraciones."
@@ -3371,6 +3660,7 @@
           {
             "title": "Internet frente a Web",
             "lines": [
+              "No son sinónimos: la Web es una aplicación que funciona sobre la infraestructura global de Internet.",
               "Internet interconecta redes IP; la Web es uno de sus servicios.",
               "URI identifica; URL indica localización; URN designa por nombre durable.",
               "DNS resuelve nombres; un fragmento de URL se procesa normalmente en el cliente."
@@ -3379,6 +3669,7 @@
           {
             "title": "Métodos HTTP",
             "lines": [
+              "Cada método define una semántica de seguridad e idempotencia que condiciona cómo se puede reintentar o cachear.",
               "GET y HEAD son seguros e idempotentes; HEAD no incluye contenido de respuesta.",
               "PUT y DELETE son idempotentes en su efecto pretendido, aunque cambie la respuesta.",
               "POST no es idempotente por definición; PATCH tampoco lo garantiza."
@@ -3387,6 +3678,7 @@
           {
             "title": "Respuestas frecuentes",
             "lines": [
+              "El código de estado resume si la petición tuvo éxito, redirigió o falló, y por qué motivo.",
               "201 creado; 202 aceptado para procesamiento; 204 sin contenido.",
               "304 representación no modificada en consulta condicional; 303 dirige a recuperar otro recurso.",
               "401 requiere autenticación válida; 403 deniega; 404 no encontrado; 412 precondición fallida."
@@ -3395,6 +3687,7 @@
           {
             "title": "Negociación, estado y caché",
             "lines": [
+              "Cabeceras HTTP permiten elegir representación, validar cambios y decidir si reutilizar una respuesta guardada.",
               "Accept indica preferencia; Content-Type identifica el tipo del contenido enviado.",
               "ETag e If-None-Match validan caché; If-Match puede evitar sobrescribir cambios ajenos.",
               "no-store impide almacenar; no-cache puede almacenar, pero exige validar antes de reutilizar."
@@ -3403,6 +3696,7 @@
           {
             "title": "Versiones",
             "lines": [
+              "Las sucesivas versiones de HTTP mejoran el transporte subyacente sin cambiar su semántica básica.",
               "HTTP/1.1: formato textual y conexiones persistentes.",
               "HTTP/2: tramas binarias y multiplexación sobre TCP.",
               "HTTP/3: QUIC sobre UDP; mantiene la semántica HTTP."
@@ -3411,6 +3705,7 @@
           {
             "title": "Navegador y sesiones",
             "lines": [
+              "El navegador necesita mecanismos propios para mantener estado y comunicación en tiempo real con el servidor.",
               "Cookies pueden sostener sesiones: Secure, HttpOnly y SameSite cumplen funciones distintas.",
               "CORS regula acceso a respuestas entre orígenes; no sustituye autorización ni control CSRF.",
               "WebSocket: canal bidireccional; SSE: eventos del servidor al cliente."
@@ -3424,6 +3719,7 @@
           {
             "title": "Qué protege HTTPS",
             "lines": [
+              "HTTPS añade TLS a HTTP para proteger la comunicación, pero su garantía tiene límites concretos.",
               "HTTP sobre TLS protege confidencialidad e integridad en tránsito y autentica normalmente el servidor.",
               "Valida la identidad del servicio y la cadena; HTTPS no garantiza que el sitio sea fiable en sentido amplio.",
               "SSL está obsoleto; TLS 1.0 y 1.1 están deprecados."
@@ -3432,6 +3728,7 @@
           {
             "title": "Negociación TLS",
             "lines": [
+              "Antes de cifrar datos, cliente y servidor deben ponerse de acuerdo en versión, claves y protocolo.",
               "TLS 1.3: el cliente y el servidor negocian y derivan claves para proteger la sesión.",
               "SNI indica el nombre del servidor; ALPN negocia protocolo de aplicación como h2.",
               "0-RTT con reanudación presenta riesgo de repetición; no equivale a una petición ordinaria."
@@ -3440,6 +3737,7 @@
           {
             "title": "Certificados",
             "lines": [
+              "El certificado vincula una clave pública a una identidad; validarlo correctamente es clave de la seguridad TLS.",
               "Revisa cadena hasta una raíz de confianza, vigencia e identidad del servicio.",
               "La identidad del servidor se coteja con SAN, no con el Common Name (RFC 9525). Un certificado válido para otro host no basta.",
               "TLS mutuo añade autenticación del cliente mediante certificado."
@@ -3448,6 +3746,7 @@
           {
             "title": "Políticas de navegador",
             "lines": [
+              "Cabeceras y mecanismos que endurecen cómo el navegador trata la conexión y el contenido de una página.",
               "HSTS indica usar HTTPS en el futuro; precarga puede cubrir el primer acceso.",
               "Contenido mixto aparece al solicitar recursos inseguros desde una página segura.",
               "CSP limita fuentes y ejecución de contenido; no es una política de acceso CORS."
@@ -3456,6 +3755,7 @@
           {
             "title": "Arquitectura de servicio",
             "lines": [
+              "Distintos elementos intermedios median entre cliente y servidor para mejorar rendimiento o distribuir carga.",
               "Proxy directo actúa por el cliente; proxy inverso se sitúa delante de servidores.",
               "CDN acerca recursos a usuarios; balanceador reparte solicitudes o conexiones.",
               "Terminar TLS en un proxy cambia dónde se cifra: comprueba también el tramo interno."
@@ -3464,6 +3764,7 @@
           {
             "title": "Orden de diagnóstico",
             "lines": [
+              "Seguir el mismo orden en que se establece la conexión acota rápido dónde está el fallo web.",
               "DNS → conexión → negociación TLS → código HTTP → aplicación.",
               "Fallo de certificado no es 404; 502 suele indicar mala respuesta del servicio ascendente.",
               "No desactives la validación del certificado como solución."
@@ -3485,6 +3786,7 @@
           {
             "title": "Segmentación",
             "lines": [
+              "Dividir la red en zonas limita el alcance de un posible compromiso y aplica controles según el riesgo de cada zona.",
               "Separa usuarios, servidores, administración y servicios expuestos según riesgo.",
               "Una DMZ aloja servicios accesibles sin ubicarlos directamente en la red interna.",
               "Aplica mínimo privilegio y registra el tráfico autorizado relevante."
@@ -3493,6 +3795,7 @@
           {
             "title": "Controles de perímetro",
             "lines": [
+              "Distintos dispositivos filtran el tráfico en el borde de la red, cada uno a un nivel diferente.",
               "Cortafuegos sin estado: reglas por paquete; con estado: tiene en cuenta la conexión.",
               "WAF inspecciona tráfico de aplicaciones web; no sustituye un cortafuegos de red.",
               "Proxy directo representa al cliente; proxy inverso protege y publica servidores."
@@ -3501,6 +3804,7 @@
           {
             "title": "Detección y prevención",
             "lines": [
+              "Completan el perímetro vigilando el tráfico en busca de patrones maliciosos, con capacidad de bloqueo o solo alerta.",
               "IDS detecta y alerta; IPS puede bloquear en línea.",
               "SIEM correlaciona eventos; una captura o flujo sirve para investigar anomalías.",
               "Segmentación limita movimiento lateral; detectar no equivale a contener."
@@ -3509,6 +3813,7 @@
           {
             "title": "Acceso remoto",
             "lines": [
+              "Conectarse desde fuera de la red exige verificar identidad, dispositivo y contexto antes de conceder acceso.",
               "Verifica usuario y dispositivo; usa MFA y limita acceso a recursos autorizados.",
               "AAA separa autenticación, autorización y registro.",
               "Zero Trust no concede confianza por ubicación de red; reevalúa contexto y privilegios."
@@ -3517,6 +3822,7 @@
           {
             "title": "Protección del puesto",
             "lines": [
+              "El equipo del usuario es un punto de entrada habitual y necesita sus propios controles además de los de red.",
               "Parches, cifrado de disco, gestión de dispositivos y cuenta sin privilegios cotidianos.",
               "EDR busca señales y ayuda a aislar un equipo; conserva evidencias antes de intervenir.",
               "Una VPN no compensa un equipo comprometido ni sustituye los controles del servicio."
@@ -3525,6 +3831,7 @@
           {
             "title": "Respuesta",
             "lines": [
+              "Un incidente de seguridad se gestiona siguiendo una secuencia ordenada de fases, no de forma improvisada.",
               "Detecta y confirma → contiene → recupera y verifica → documenta.",
               "Conserva registros y sincroniza relojes para reconstruir eventos.",
               "La contención inmediata no elimina la necesidad de analizar la causa."
@@ -3538,6 +3845,7 @@
           {
             "title": "Modelos de VPN",
             "lines": [
+              "Según qué extremos conecta, la VPN adopta un modelo distinto y puede encaminar todo o parte del tráfico.",
               "Acceso remoto: equipo a red; sitio a sitio: conecta redes.",
               "Túnel completo encamina todo el tráfico previsto por la VPN; dividido, solo rutas seleccionadas.",
               "Encapsular no equivale a cifrar: GRE o L2TP por sí solos no ofrecen cifrado."
@@ -3546,6 +3854,7 @@
           {
             "title": "AH frente a ESP",
             "lines": [
+              "IPsec ofrece dos protocolos de protección con garantías distintas: uno no cifra, el otro sí.",
               "AH protege integridad y autenticidad, pero no cifra; cubre campos IP seleccionados.",
               "ESP puede cifrar y aportar integridad/autenticación; habitualmente usa cifrado autenticado.",
               "IPsec protege a nivel IP y mantiene asociaciones de seguridad unidireccionales."
@@ -3554,6 +3863,7 @@
           {
             "title": "Transporte y túnel",
             "lines": [
+              "IPsec puede proteger solo la carga o encapsular el paquete completo, según el modo elegido.",
               "En transporte se protege la carga IP según el protocolo; se conserva cabecera IP original.",
               "En túnel se encapsula el paquete original y se añade una cabecera IP exterior.",
               "El túnel es habitual para conectar redes mediante dos pasarelas."
@@ -3562,6 +3872,7 @@
           {
             "title": "IKE y NAT-T",
             "lines": [
+              "IKE negocia los parámetros de seguridad que luego usará IPsec para proteger el tráfico.",
               "IKEv2 negocia parámetros, autentica pares y establece claves.",
               "Habitualmente UDP 500; NAT Traversal usa UDP 4500.",
               "IKE no cifra por sí mismo el tráfico de usuario: negocia la protección utilizada por IPsec."
@@ -3570,6 +3881,7 @@
           {
             "title": "Otras VPN",
             "lines": [
+              "Además de IPsec existen soluciones VPN alternativas, con distinto grado de madurez y seguridad.",
               "OpenVPN utiliza TLS para el canal de control; WireGuard funciona sobre UDP.",
               "PPTP es histórico y no debe elegirse para nuevos despliegues seguros.",
               "L2TP puede combinarse con IPsec; no confundas túnel con protección criptográfica."
@@ -3578,6 +3890,7 @@
           {
             "title": "Comprobación de configuración",
             "lines": [
+              "Desplegar la VPN no basta: hay que verificar que funciona según lo previsto y se mantiene en el tiempo.",
               "Valida identidad, rutas, DNS, políticas y comportamiento ante desconexión.",
               "Comprueba que cada usuario alcanza solo los recursos autorizados.",
               "Planifica rotación de claves, revocación y seguimiento de accesos."
@@ -3599,6 +3912,7 @@
           {
             "title": "Mapa IEEE 802",
             "lines": [
+              "La familia 802 normaliza Ethernet, Wi-Fi y los mecanismos de control de acceso que las sustentan.",
               "802.3: Ethernet; 802.11: WLAN; 802.1Q: puentes y VLAN; 802.1X: acceso por puerto.",
               "MAC regula acceso/tramas; LLC ofrece una interfaz de enlace superior en el modelo 802.",
               "802.1AX regula agregación de enlaces; LACP negocia miembros compatibles."
@@ -3607,6 +3921,7 @@
           {
             "title": "Ethernet y acceso",
             "lines": [
+              "El método de acceso al medio determina cómo evitan las colisiones las redes cableadas e inalámbricas.",
               "CSMA/CD corresponde a Ethernet compartida y semidúplex; no al Ethernet conmutado full‑duplex.",
               "Wi‑Fi utiliza CSMA/CA: intenta evitar colisiones con escucha y espera.",
               "RTS/CTS ayuda frente al problema del terminal oculto; no sustituye a la planificación."
@@ -3615,6 +3930,7 @@
           {
             "title": "Trama Ethernet",
             "lines": [
+              "La trama encapsula los datos con campos que identifican origen, destino y verifican la integridad al llegar.",
               "MAC destino/origen, tipo o longitud, datos y FCS; esta última detecta errores.",
               "Ethernet sin etiqueta: 64 a 1518 octetos contando FCS, sin preámbulo ni separación entre tramas.",
               "Un switch aprende de la MAC de origen y busca la MAC de destino."
@@ -3623,6 +3939,7 @@
           {
             "title": "Dominios y reenvío",
             "lines": [
+              "Cada equipo de red delimita de forma distinta los dominios de colisión y de difusión.",
               "Hub repite señal; switch segmenta colisiones; router separa dominios de difusión.",
               "Unicast conocido sale por el puerto aprendido; desconocido se difunde dentro de la VLAN.",
               "Store-and-forward puede verificar FCS; cut-through empieza antes de recibir toda la trama."
@@ -3631,6 +3948,7 @@
           {
             "title": "Cableado y PoE",
             "lines": [
+              "El límite de distancia del cobre y la posibilidad de alimentar equipos por el propio cable condicionan el cableado LAN.",
               "Canal típico de cobre: 100 m, habitualmente 90 m de enlace permanente más latiguillos.",
               "1000BASE-T utiliza par trenzado; 10GBASE-T sobre Cat 6A admite canal de hasta 100 m.",
               "PoE alimenta por Ethernet; PSE suministra y PD recibe."
@@ -3639,6 +3957,7 @@
           {
             "title": "Topologías",
             "lines": [
+              "La disposición física de la red y su jerarquía de capas afectan a su resiliencia y escalabilidad.",
               "Estrella: nodos conectados a un punto central; malla aporta caminos alternativos.",
               "Acceso conecta equipos; distribución agrega redes; núcleo transporta entre áreas.",
               "Topología física no siempre coincide con el flujo lógico."
@@ -3652,6 +3971,7 @@
           {
             "title": "VLAN 802.1Q",
             "lines": [
+              "Las VLAN segmentan lógicamente una red física sin necesidad de cableado independiente por grupo.",
               "Una VLAN delimita un dominio de difusión lógico; enrutar entre VLAN requiere capa 3.",
               "Acceso: típicamente una VLAN sin etiqueta hacia el equipo; troncal: varias VLAN, normalmente etiquetadas.",
               "VID de 12 bits: 1–4094 para VLAN ordinarias; 0 indica prioridad sin pertenencia a VLAN y 4095 está reservado."
@@ -3660,6 +3980,7 @@
           {
             "title": "STP y redundancia",
             "lines": [
+              "Los enlaces redundantes en capa 2 pueden generar bucles; **STP** los bloquea de forma controlada.",
               "STP evita bucles de capa 2 mediante una topología activa sin ciclos.",
               "Los puentes intercambian BPDU y eligen raíz por el menor identificador de puente.",
               "RSTP converge más rápido; MSTP agrupa VLAN en instancias."
@@ -3668,6 +3989,7 @@
           {
             "title": "Agregación de enlaces",
             "lines": [
+              "Agregar varios enlaces físicos ofrece más ancho de banda y tolerancia a fallos que un único enlace.",
               "LACP negocia enlaces físicos como un enlace lógico.",
               "La capacidad agregada aumenta entre varios flujos; uno solo no suele sumar todos los miembros.",
               "No confundir agregación de enlaces con VLAN ni con prevención de bucles."
@@ -3676,6 +3998,7 @@
           {
             "title": "Wi‑Fi: arquitectura",
             "lines": [
+              "Las redes **802.11** se organizan en conjuntos de servicio que identifican el punto de acceso y la red inalámbrica.",
               "BSS: conjunto básico de servicio; BSSID identifica ese BSS; SSID es el nombre de red.",
               "ESS reúne varios BSS para ofrecer una red ampliada.",
               "El canal se planifica según interferencias, cobertura, ancho y densidad."
@@ -3684,6 +4007,7 @@
           {
             "title": "Wi‑Fi: protección",
             "lines": [
+              "La seguridad Wi‑Fi combina cifrado, autenticación y segmentación para proteger el acceso al medio inalámbrico.",
               "WPA3-Personal utiliza SAE; en entornos Enterprise se usan 802.1X y EAP según configuración.",
               "Un portal cautivo no equivale a cifrado del enlace.",
               "Una red de invitados separada limita acceso a los recursos internos."
@@ -3692,6 +4016,7 @@
           {
             "title": "Diagnóstico",
             "lines": [
+              "El diagnóstico de red sigue un orden de capas, de lo físico a lo lógico, para aislar el fallo.",
               "Enlace y velocidad → VLAN y tablas MAC → dirección, gateway y DNS.",
               "Si dos VLAN deben comunicarse, comprueba el encaminamiento y su política de acceso.",
               "Si falla solo Wi‑Fi, revisa cobertura, interferencias y autenticación por separado."

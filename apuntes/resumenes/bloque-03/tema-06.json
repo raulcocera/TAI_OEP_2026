@@ -8,8 +8,7 @@
         {
           "title": "Cliente-servidor y capas",
           "lines": [
-            "Modelo base de las arquitecturas distribuidas: separa quién pide de quién ofrece el recurso o servicio.",
-            "Cliente solicita; servidor ofrece recursos o procesos.",
+            "Cliente solicita; servidor ofrece recursos o procesos (separa quién pide de quién ofrece).",
             "Capa: responsabilidad lógica. Nivel: unidad de despliegue. Tres capas típicas: presentación, negocio y datos.",
             "Un cliente ligero deja más trabajo al servidor; uno rico asume más lógica local."
           ]
@@ -17,8 +16,7 @@
         {
           "title": "Middleware y distribución",
           "lines": [
-            "El middleware conecta componentes distribuidos y define cómo y cuándo se comunican entre sí.",
-            "RPC invoca operaciones remotas; mensajería desacopla productores y consumidores.",
+            "RPC invoca operaciones remotas; mensajería desacopla productores y consumidores (el middleware define cómo se comunican).",
             "Síncrono: se espera la respuesta. Asíncrono: la interacción no exige esperar en ese punto.",
             "Orquestación: coordinación central. Coreografía: reacción distribuida a eventos."
           ]

@@ -8,64 +8,56 @@
         {
           "title": "Cortes Generales y Congreso",
           "lines": [
-            "Las Cortes representan al pueblo y controlan al Gobierno.",
-            "Legislan, aprueban presupuestos y controlan al Gobierno; mandato de **4 años** o hasta disolución.",
+            "Las Cortes representan al pueblo, legislan y controlan al Gobierno; mandato de **4 años** o hasta disolución.",
             "Congreso · La CE prevé 300–400 diputados; LOREG fija **350** (2 por provincia, 1 en Ceuta y 1 en Melilla)."
           ]
         },
         {
           "title": "Senado y representación territorial",
           "lines": [
-            "El Senado es la cámara de representación territorial.",
-            "**209 electivos**: 4 por provincia, 3 por isla mayor, 1 por isla menor (art. 69.3) y 2 por ciudad autónoma.",
+            "Cámara de representación territorial: **209 electivos** (4 por provincia, 3 por isla mayor, 1 por isla menor –art. 69.3– y 2 por ciudad autónoma).",
             "Cada comunidad designa **1 más otro por millón** de habitantes; el Senado autoriza el art. 155 tras requerimiento desatendido."
           ]
         },
         {
           "title": "Órganos y grupos parlamentarios",
           "lines": [
-            "La Mesa dirige cada Cámara y los grupos organizan su actividad.",
-            "Mesa · **9** en el Congreso y **7** en el Senado; Diputación Permanente, al menos **21**.",
+            "Mesa · **9** en el Congreso y **7** en el Senado (dirige cada Cámara); Diputación Permanente, al menos **21**.",
             "Grupos · 15 diputados o 10 senadores; desde la XVI legislatura, alternativa de **5 escaños** y **10 %** de votos (o **3 %** nacional)."
           ]
         },
         {
           "title": "Confianza del Congreso",
           "lines": [
-            "Investidura, confianza y censura vinculan al Gobierno con el Congreso.",
-            "**Investidura** · Absoluta o simple en segunda votación (48 h). **Confianza** · Mayoría simple.",
+            "**Investidura** · Absoluta o simple en segunda votación (48 h), vincula al Gobierno con el Congreso. **Confianza** · Mayoría simple.",
             "**Censura** · 35 diputados y candidato alternativo; mayoría absoluta (176 de 350)."
           ]
         },
         {
           "title": "Veto, enmiendas y ley orgánica",
           "lines": [
-            "El Senado puede frenar un proyecto, pero el Congreso tiene la última palabra.",
-            "Senado · **2 meses** (20 días si urgente); veta por absoluta, el Congreso lo levanta por absoluta o, tras 2 meses, por simple.",
+            "Senado · **2 meses** (20 días si urgente) para frenar un proyecto; veta por absoluta, el Congreso lo levanta por absoluta o, tras 2 meses, por simple.",
             "Ley orgánica · Mayoría absoluta del Congreso en la votación final."
           ]
         },
         {
           "title": "Iniciativa y normas del Gobierno",
           "lines": [
-            "El Gobierno dispone de normas con rango de ley además del proyecto ordinario.",
-            "Proyecto de ley del Gobierno; iniciativa popular con **500.000 firmas** y materias excluidas.",
+            "Proyecto de ley del Gobierno (rango de ley); iniciativa popular con **500.000 firmas** y materias excluidas.",
             "Decreto-ley · Urgente necesidad, convalidado o derogado en **30 días**. Decreto legislativo · bases (texto articulado) u ordinaria (refundido)."
           ]
         },
         {
           "title": "Reforma ordinaria (art. 167)",
           "lines": [
-            "Procedimiento general de reforma constitucional, sin disolución de Cámaras.",
-            "**3/5 de cada Cámara**, o **2/3 del Congreso** con absoluta del Senado si hay desacuerdo tras comisión paritaria.",
+            "**3/5 de cada Cámara**, o **2/3 del Congreso** con absoluta del Senado si hay desacuerdo tras comisión paritaria; no disuelve Cámaras.",
             "Referéndum si lo pide **1/10** de alguna Cámara en **15 días**."
           ]
         },
         {
           "title": "Reforma agravada (art. 168)",
           "lines": [
-            "Procedimiento reforzado para el núcleo más sensible de la Constitución.",
-            "Revisión total o parcial de los arts. **1–9, 15–29 o 56–65**.",
+            "Revisión total o parcial de los arts. **1–9, 15–29 o 56–65** (núcleo más sensible de la Constitución).",
             "**2/3 de cada Cámara**, disolución, ratificación por las nuevas Cámaras y **2/3** de cada una; referéndum obligatorio."
           ]
         }

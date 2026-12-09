@@ -6664,7 +6664,7 @@
         "numero": 1,
         "enunciado": "¿Cuál es la naturaleza de la Carta de Derechos Digitales española de 2021?",
         "opciones": {
-          "a": "Instrumento orientativo que no crea por sí mismo nuevos derechos fundamentales mediante una ley autónoma.",
+          "a": "Marco orientativo sobre derechos en el entorno digital, sin carácter normativo.",
           "b": "Reglamento europeo de aplicación directa.",
           "c": "Ley orgánica que sustituye a la LOPDGDD.",
           "d": "Real decreto que deroga el RGPD."
@@ -6706,7 +6706,7 @@
       },
       {
         "numero": 5,
-        "enunciado": "El Reglamento europeo de inteligencia artificial (RIA) se aprobó mediante:",
+        "enunciado": "¿Qué norma establece el Reglamento europeo de inteligencia artificial (RIA)?",
         "opciones": {
           "a": "Reglamento (UE) 2024/1183.",
           "b": "Reglamento (UE) 2022/2065.",
@@ -6783,7 +6783,7 @@
       },
       {
         "numero": 12,
-        "enunciado": "Una Administración determina las finalidades y los medios del tratamiento y contrata alojamiento siguiendo sus instrucciones. ¿Qué papel desempeña la empresa de alojamiento en ese tratamiento?",
+        "enunciado": "Una Administración determina los fines y medios del tratamiento y contrata a una empresa que aloja los datos por cuenta de la Administración y sigue sus instrucciones. ¿Qué papel desempeña esa empresa?",
         "opciones": {
           "a": "Delegado de protección de datos.",
           "b": "Responsable necesariamente.",
@@ -6882,10 +6882,10 @@
       },
       {
         "numero": 21,
-        "enunciado": "Según el artículo 4 RGPD, ¿qué diferencia existe entre la seudonimización y una anonimización efectiva?",
+        "enunciado": "Una entidad sustituye los nombres por códigos y conserva por separado una tabla que permite relacionarlos con las personas. ¿Cómo afecta esta medida a la aplicación del RGPD?",
         "opciones": {
           "a": "Los datos seudonimizados quedan siempre excluidos del RGPD.",
-          "b": "Ambas técnicas son equivalentes a efectos jurídicos.",
+          "b": "La separación física de la tabla convierte por sí sola los datos en anónimos.",
           "c": "La anonimización exige conservar una tabla de correspondencias que permita identificar a todos los interesados.",
           "d": "Los datos seudonimizados siguen siendo personales cuando pueden atribuirse a una persona mediante información adicional."
         },
@@ -6952,7 +6952,7 @@
         "opciones": {
           "a": "Multa obligatoria del 4 % de su presupuesto.",
           "b": "Suspensión automática de todos sus servicios electrónicos.",
-          "c": "Resolución de apercibimiento y medidas para el cese o corrección de los efectos.",
+          "c": "Declaración de la infracción y, cuando proceda, medidas para que cese la conducta o se corrijan sus efectos.",
           "d": "Pérdida de su personalidad jurídica."
         },
         "correcta": "c"
@@ -7025,12 +7025,12 @@
       },
       {
         "numero": 34,
-        "enunciado": "Según el artículo 34 LOPDGDD, las designaciones y ceses del DPD deben comunicarse a la autoridad competente en:",
+        "enunciado": "¿En qué plazo deben comunicarse las designaciones y ceses del delegado de protección de datos, conforme al artículo 34.3 y a la disposición adicional tercera LOPDGDD?",
         "opciones": {
-          "a": "Diez días.",
+          "a": "Diez días hábiles.",
           "b": "Dos meses.",
           "c": "Un mes.",
-          "d": "Quince días."
+          "d": "Diez días naturales."
         },
         "correcta": "a"
       },
@@ -7146,7 +7146,7 @@
       },
       {
         "numero": 45,
-        "enunciado": "El artículo 27 RIA exige, para determinados despliegues de alto riesgo, la evaluación indicada en una de las opciones. Señálela.",
+        "enunciado": "Un organismo público va a desplegar un sistema de IA de alto riesgo para seleccionar personal, supuesto del anexo III. ¿Qué evaluación exige el artículo 27 RIA antes del primer uso?",
         "opciones": {
           "a": "Evaluación de impacto de protección de datos del artículo 35 RGPD exclusivamente.",
           "b": "Evaluación de impacto sobre los derechos fundamentales.",
@@ -8016,7 +8016,7 @@
         "enunciado": "Con carácter general, ¿en qué plazo se expide una copia auténtica solicitada de un documento público administrativo válidamente emitido?",
         "opciones": {
           "a": "Diez días desde la emisión del documento.",
-          "b": "Quince días desde la recepción en el registro electrónico competente.",
+          "b": "Quince días hábiles desde la recepción en el registro electrónico competente.",
           "c": "Un mes desde la emisión del documento.",
           "d": "Tres meses desde la solicitud."
         },
@@ -8244,29 +8244,29 @@
       },
       {
         "numero": 44,
-        "enunciado": "Según el artículo 40 LPAC, ¿en qué plazo debe cursarse una notificación desde que se dicta el acto?",
+        "enunciado": "Conforme a los artículos 30.2 y 40.2 LPAC, ¿en qué plazo debe cursarse la notificación de un acto?",
         "opciones": {
           "a": "Un mes.",
-          "b": "Cinco días.",
-          "c": "Diez días.",
-          "d": "Quince días."
+          "b": "Cinco días hábiles.",
+          "c": "Diez días hábiles.",
+          "d": "Diez días naturales."
         },
         "correcta": "c"
       },
       {
         "numero": 45,
-        "enunciado": "La Resolución de 22 de julio de 2021 dejó sin efecto la de SICRES 3.0 desde el 10 de agosto de 2022. Indique la versión del modelo de intercambio de asientos registrales que aprobó la primera resolución.",
+        "enunciado": "En SICRES 4.0, el registro de origen recibe un ACK de aceptación tras enviar un asiento. ¿Qué acredita ese mensaje?",
         "opciones": {
-          "a": "SICRES 3.1.",
-          "b": "SICRES 4.0.",
-          "c": "SICRES 2.0.",
-          "d": "SICRES 5.0."
+          "a": "Que el destinatario ha accedido al contenido de una notificación.",
+          "b": "Que el mensaje de datos se recibió correctamente desde el punto de vista técnico.",
+          "c": "Que el asiento ya está confirmado en firme por el registro de destino.",
+          "d": "Que el registro de destino ha rechazado el asiento."
         },
         "correcta": "b"
       },
       {
         "numero": 46,
-        "enunciado": "Si una incidencia técnica impide el funcionamiento ordinario de una aplicación, el artículo 32 LPAC permite:",
+        "enunciado": "Si una incidencia técnica impide el funcionamiento ordinario de una aplicación, el artículo 32.4 LPAC permite:",
         "opciones": {
           "a": "Declarar inhábil de forma permanente el día de la incidencia.",
           "b": "Reabrir automáticamente todos los plazos vencidos.",
@@ -8935,7 +8935,7 @@
       },
       {
         "numero": 6,
-        "enunciado": "En el ámbito estatal, la creación de la sede de un departamento ministerial se formaliza, según el artículo 10 RD 203/2021, mediante:",
+        "enunciado": "Un ministerio de la AGE va a crear una sede electrónica asociada a la sede del PAGe. ¿Con qué instrumento se formaliza su creación según el artículo 10.3 RD 203/2021?",
         "opciones": {
           "a": "Acuerdo de la Comisión Sectorial de Administración Electrónica.",
           "b": "Real decreto legislativo.",
@@ -8957,7 +8957,7 @@
       },
       {
         "numero": 8,
-        "enunciado": "¿Qué real decreto regula la organización y los instrumentos operativos para la Administración Digital de la Administración del Estado y deroga el RD 806/2014?",
+        "enunciado": "¿Qué real decreto regula la organización y los instrumentos operativos para la Administración Digital de la Administración del Estado?",
         "opciones": {
           "a": "RD 1125/2024.",
           "b": "RD 4/2010.",
@@ -9551,7 +9551,7 @@
       },
       {
         "numero": 62,
-        "enunciado": "En la modalidad reforzada tradicional de Cl@ve Permanente, además de usuario y contraseña se utiliza:",
+        "enunciado": "En la modalidad reforzada de Cl@ve Permanente, además de usuario y contraseña se utiliza:",
         "opciones": {
           "a": "Un certificado de sede del organismo destinatario como credencial personal.",
           "b": "El mismo PIN memorizado como única credencial adicional.",
@@ -9633,7 +9633,7 @@
           "a": "Comisiones Delegadas de Apoderamientos.",
           "b": "Juntas de Personal.",
           "c": "Unidades Responsables de Accesibilidad exclusivamente.",
-          "d": "Comisiones Ministeriales para la Administración Digital."
+          "d": "Comisiones Ministeriales de Administración Digital."
         },
         "correcta": "d"
       },
@@ -9870,7 +9870,7 @@
       },
       {
         "numero": 91,
-        "enunciado": "¿Cuál de estas soluciones se asocia a la digitalización y el registro en oficinas integradas, con implantación histórica anterior a GEISER en numerosos ámbitos?",
+        "enunciado": "Una oficina de registro quiere digitalizar lo presentado en ventanilla y remitir el asiento por SIR. ¿Cuál de estas soluciones proporciona esa funcionalidad?",
         "opciones": {
           "a": "Portafirmas.",
           "b": "TRAMA.",
@@ -9914,7 +9914,7 @@
       },
       {
         "numero": 95,
-        "enunciado": "Una aplicación requiere una interfaz común para integrar firma local y en servidor. Señale la solución que ofrece esa posibilidad.",
+        "enunciado": "Una aplicación requiere un componente común para integrar firma local y en la nube. ¿Qué solución le permite combinar ambas modalidades?",
         "opciones": {
           "a": "DEHú.",
           "b": "ORVE.",
