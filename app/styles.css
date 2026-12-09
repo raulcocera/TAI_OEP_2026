@@ -1,0 +1,389 @@
+:root {
+  --color-bg: #f5f6f8;
+  --color-surface: #ffffff;
+  --color-primary: #1d4ed8;
+  --color-primary-dark: #1e3a8a;
+  --color-correct: #15803d;
+  --color-incorrect: #b91c1c;
+  --color-blank: #a16207;
+  --color-border: #d1d5db;
+  --color-text: #1f2937;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+.app-header {
+  background: var(--color-primary-dark);
+  color: white;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+.app-header h1 {
+  margin: 0 0 0.25rem;
+}
+
+.subtitle {
+  margin: 0 0 1rem;
+  opacity: 0.85;
+  font-size: 0.95rem;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: white;
+}
+
+.nav-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.nav-btn.active {
+  background: white;
+  color: var(--color-primary-dark);
+  font-weight: 600;
+}
+
+main#app {
+  max-width: 900px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}
+
+.view[hidden] {
+  display: none;
+}
+
+.content-view {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.screen {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.field {
+  margin-bottom: 1.25rem;
+}
+
+.field label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+select {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+  font-size: 1rem;
+}
+
+.tema-list {
+  max-height: 260px;
+  overflow-y: auto;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 0.5rem;
+}
+
+.tema-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.35rem 0.25rem;
+}
+
+.tema-item input {
+  margin-top: 0.3rem;
+}
+
+.tema-item label {
+  font-weight: normal;
+  cursor: pointer;
+}
+
+.tema-actions {
+  margin-top: 0.5rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  padding: 0.55rem 1.1rem;
+  font-size: 0.95rem;
+}
+
+button.primary {
+  background: var(--color-primary);
+  color: white;
+}
+
+button.primary:hover {
+  background: var(--color-primary-dark);
+}
+
+button.secondary {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-text);
+}
+
+button.secondary:hover {
+  background: var(--color-bg);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.info {
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+
+.error {
+  color: var(--color-incorrect);
+  font-weight: 600;
+}
+
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.question-block .enunciado {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.question-block .meta {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+
+.option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+}
+
+.option:hover {
+  background: var(--color-bg);
+}
+
+.option.selected {
+  border-color: var(--color-primary);
+  background: #eff6ff;
+}
+
+.quiz-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.25rem;
+}
+
+.result-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.result-stat {
+  text-align: center;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+}
+
+.result-stat .value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  display: block;
+}
+
+.result-stat.score .value {
+  color: var(--color-primary-dark);
+}
+
+.result-stat.correct .value {
+  color: var(--color-correct);
+}
+
+.result-stat.incorrect .value {
+  color: var(--color-incorrect);
+}
+
+.result-stat.blank .value {
+  color: var(--color-blank);
+}
+
+.review-item {
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.review-item .enunciado {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.review-item .answer-line {
+  font-size: 0.9rem;
+}
+
+.review-item .answer-line.incorrect-mark {
+  color: var(--color-incorrect);
+}
+
+.review-item .answer-line.correct-mark {
+  color: var(--color-correct);
+}
+
+.review-item .answer-line.blank-mark {
+  color: var(--color-blank);
+}
+
+.option.option-correct {
+  border-color: var(--color-correct);
+  background: #ecfdf3;
+  font-weight: 600;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.radio-group label {
+  font-weight: normal;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.explicacion {
+  margin-top: 0.6rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--color-border);
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.explicacion a {
+  color: var(--color-primary);
+  margin-left: 0.25rem;
+}
+
+.resumen-page {
+  margin-bottom: 1.5rem;
+}
+
+.resumen-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.resumen-card {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 1rem;
+  background: var(--color-bg);
+}
+
+.resumen-card h4 {
+  margin-top: 0;
+}
+
+.resumen-card p {
+  font-size: 0.9rem;
+  margin: 0.4rem 0;
+}
+
+.markdown-body {
+  line-height: 1.6;
+}
+
+.markdown-body img {
+  max-width: 100%;
+  height: auto;
+}
+
+.markdown-body table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0;
+}
+
+.markdown-body th,
+.markdown-body td {
+  border: 1px solid var(--color-border);
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+
+.markdown-body code {
+  background: var(--color-bg);
+  padding: 0.1rem 0.3rem;
+  border-radius: 4px;
+}
+
+.markdown-body details {
+  margin-top: 1.5rem;
+}
+
+.markdown-body summary,
+details > summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.5rem 0;
+}
+
+.app-footer {
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.8rem;
+  padding: 1.5rem 1rem 2rem;
+}

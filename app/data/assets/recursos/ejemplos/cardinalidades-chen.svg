@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="es" viewBox="0 0 700 565" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif" font-size="15">
+  <title id="title">Cardinalidades y participaciones en Chen</title>
+  <desc id="desc">Tres ejemplos con cardinalidad máxima encima del rombo y participación mínimo-máximo junto a cada entidad: uno a uno, uno a muchos y muchos a muchos.</desc>
+  <rect width="700" height="565" fill="#FFFFFF"/>
+  <g transform="translate(0 5)">
+    <text x="350" y="20" fill="#174A9C" font-weight="bold" font-size="18" text-anchor="middle">1∶1 — Uno a uno</text>
+    <g fill="#FFFFFF" stroke="#000000" stroke-width="1.5">
+      <rect x="20" y="70" width="175" height="38"/>
+      <path d="M195 89 H285 M415 89 H505"/>
+      <polygon points="350,58 415,89 350,120 285,89"/>
+      <rect x="505" y="70" width="175" height="38"/>
+    </g>
+    <g text-anchor="middle" fill="#000000">
+      <text x="107.5" y="94" font-weight="bold" fill="#174A9C">PERSONA</text>
+      <text x="592.5" y="94" font-weight="bold" fill="#174A9C">TARJETA</text>
+      <text x="350" y="94">posee</text>
+      <text x="350" y="48" font-weight="bold">1∶1</text>
+      <text x="226" y="78">(0,1)</text>
+      <text x="474" y="78">(1,1)</text>
+      <text x="350" y="143">Una persona puede tener cero o una tarjeta.</text>
+      <text x="350" y="163">Cada tarjeta pertenece a exactamente una persona.</text>
+    </g>
+  </g>
+  <g transform="translate(0 190)">
+    <text x="350" y="20" fill="#174A9C" font-weight="bold" font-size="18" text-anchor="middle">1∶N — Uno a muchos</text>
+    <g fill="#FFFFFF" stroke="#000000" stroke-width="1.5">
+      <rect x="20" y="70" width="175" height="38"/>
+      <path d="M195 89 H285 M415 89 H505"/>
+      <polygon points="350,58 415,89 350,120 285,89"/>
+      <rect x="505" y="70" width="175" height="38"/>
+    </g>
+    <g text-anchor="middle" fill="#000000">
+      <text x="107.5" y="94" font-weight="bold" fill="#174A9C">DEPARTAMENTO</text>
+      <text x="592.5" y="94" font-weight="bold" fill="#174A9C">EMPLEADO</text>
+      <text x="350" y="94">agrupa</text>
+      <text x="350" y="48" font-weight="bold">1∶N</text>
+      <text x="226" y="78">(0,N)</text>
+      <text x="474" y="78">(1,1)</text>
+      <text x="350" y="143">Un departamento puede agrupar cero o muchos empleados.</text>
+      <text x="350" y="163">Cada empleado pertenece a exactamente un departamento.</text>
+    </g>
+  </g>
+  <g transform="translate(0 375)">
+    <text x="350" y="20" fill="#174A9C" font-weight="bold" font-size="18" text-anchor="middle">N∶M — Muchos a muchos</text>
+    <g fill="#FFFFFF" stroke="#000000" stroke-width="1.5">
+      <rect x="20" y="70" width="175" height="38"/>
+      <path d="M195 89 H285 M415 89 H505"/>
+      <polygon points="350,58 415,89 350,120 285,89"/>
+      <rect x="505" y="70" width="175" height="38"/>
+    </g>
+    <g text-anchor="middle" fill="#000000">
+      <text x="107.5" y="94" font-weight="bold" fill="#174A9C">ALUMNO</text>
+      <text x="592.5" y="94" font-weight="bold" fill="#174A9C">CURSO</text>
+      <text x="350" y="94">cursa</text>
+      <text x="350" y="48" font-weight="bold">N∶M</text>
+      <text x="226" y="78">(0,N)</text>
+      <text x="474" y="78">(0,M)</text>
+      <text x="350" y="143">Un alumno puede cursar cero o muchos cursos.</text>
+      <text x="350" y="163">Un curso puede tener cero o muchos alumnos.</text>
+    </g>
+  </g>
+</svg>

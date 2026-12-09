@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 625" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif" font-size="15">
+  <title id="title">Cuatro tipos de especialización del modelo EER</title>
+  <desc id="desc">Cuatro jerarquías con triángulo invertido y conexiones simples. Total exclusiva: círculo superior y arco inferior. Parcial exclusiva: solo arco. Total solapada: solo círculo. Parcial solapada: ni círculo ni arco.</desc>
+  <rect width="710" height="625" fill="#FFFFFF"/>
+  <text x="355" y="23" text-anchor="middle" font-weight="bold" fill="#C00000" font-size="19">Tipos de especialización EER</text>
+  <g transform="translate(10 40)">
+    <text x="165" y="19" text-anchor="middle" fill="#174A9C" font-weight="bold" font-size="18">Total y exclusiva</text>
+    <g fill="#FFFFFF" stroke="#000000" stroke-width="1.5">
+      <rect x="95" y="34" width="140" height="33"/>
+      <path d="M165 67 V76 M165 92 V104"/><circle cx="165" cy="84" r="8"/>
+      <polygon points="130,104 200,104 165,140"/>
+      <path d="M165 140 L80 190 M165 140 L250 190"/>
+      <path d="M122.5 165 Q165 193 207.5 165" fill="none" stroke-width="1.8"/>
+      <rect x="5" y="190" width="150" height="34"/>
+      <rect x="175" y="190" width="150" height="34"/>
+    </g>
+    <g text-anchor="middle" fill="#000000">
+      <text x="165" y="55" font-weight="bold">PERSONA</text>
+      <text x="165" y="117" font-size="12">ES-UN</text>
+      <text x="80" y="211" font-weight="bold">FÍSICA</text>
+      <text x="250" y="211" font-weight="bold">JURÍDICA</text>
+      <text x="165" y="243" font-weight="bold">(1,1)</text>
+      <text x="165" y="260" font-size="14">Exactamente un subtipo.</text>
+    </g>
+  </g>
+  <g transform="translate(360 40)">
+    <text x="165" y="19" text-anchor="middle" fill="#174A9C" font-weight="bold" font-size="18">Parcial y exclusiva</text>
+    <g fill="#FFFFFF" stroke="#000000" stroke-width="1.5">
+      <rect x="95" y="34" width="140" height="33"/>
+      <path d="M165 67 V104"/>
+      <polygon points="130,104 200,104 165,140"/>
+      <path d="M165 140 L80 190 M165 140 L250 190"/>
+      <path d="M122.5 165 Q165 193 207.5 165" fill="none" stroke-width="1.8"/>
+      <rect x="5" y="190" width="150" height="34"/>
+      <rect x="175" y="190" width="150" height="34"/>
+    </g>
+    <g text-anchor="middle" fill="#000000">
+      <text x="165" y="55" font-weight="bold">VEHÍCULO</text>
+      <text x="165" y="117" font-size="12">ES-UN</text>
+      <text x="80" y="211" font-weight="bold">TURISMO</text>
+      <text x="250" y="211" font-weight="bold">CAMIÓN</text>
+      <text x="165" y="243" font-weight="bold">(0,1)</text>
+      <text x="165" y="260" font-size="14">Cero o un subtipo.</text>
+    </g>
+  </g>
+  <g transform="translate(10 310)">
+    <text x="165" y="19" text-anchor="middle" fill="#174A9C" font-weight="bold" font-size="18">Total y solapada</text>
+    <g fill="#FFFFFF" stroke="#000000" stroke-width="1.5">
+      <rect x="95" y="34" width="140" height="33"/>
+      <path d="M165 67 V76 M165 92 V104"/><circle cx="165" cy="84" r="8"/>
+      <polygon points="130,104 200,104 165,140"/>
+      <path d="M165 140 L80 190 M165 140 L250 190"/>
+      
+      <rect x="5" y="190" width="150" height="34"/>
+      <rect x="175" y="190" width="150" height="34"/>
+    </g>
+    <g text-anchor="middle" fill="#000000">
+      <text x="165" y="55" font-weight="bold">CONTACTO</text>
+      <text x="165" y="117" font-size="12">ES-UN</text>
+      <text x="80" y="211" font-weight="bold">CLIENTE</text>
+      <text x="250" y="211" font-weight="bold">PROVEEDOR</text>
+      <text x="165" y="243" font-weight="bold">(1,N)</text>
+      <text x="165" y="260" font-size="14">Uno o varios subtipos.</text>
+    </g>
+  </g>
+  <g transform="translate(360 310)">
+    <text x="165" y="19" text-anchor="middle" fill="#174A9C" font-weight="bold" font-size="18">Parcial y solapada</text>
+    <g fill="#FFFFFF" stroke="#000000" stroke-width="1.5">
+      <rect x="95" y="34" width="140" height="33"/>
+      <path d="M165 67 V104"/>
+      <polygon points="130,104 200,104 165,140"/>
+      <path d="M165 140 L80 190 M165 140 L250 190"/>
+      
+      <rect x="5" y="190" width="150" height="34"/>
+      <rect x="175" y="190" width="150" height="34"/>
+    </g>
+    <g text-anchor="middle" fill="#000000">
+      <text x="165" y="55" font-weight="bold">EMPLEADO</text>
+      <text x="165" y="117" font-size="12">ES-UN</text>
+      <text x="80" y="211" font-weight="bold">DOCENTE</text>
+      <text x="250" y="211" font-weight="bold">INVESTIGADOR</text>
+      <text x="165" y="243" font-weight="bold">(0,N)</text>
+      <text x="165" y="260" font-size="14">Cero, uno o varios subtipos.</text>
+    </g>
+  </g>
+  <text x="355" y="602" text-anchor="middle" fill="#000000" font-size="15">Círculo superior = totalidad; arco inferior = exclusividad.</text>
+  <text x="355" y="619" text-anchor="middle" fill="#000000" font-size="14">Todas las conexiones son líneas simples.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="370" viewBox="0 0 640 370" role="img" aria-labelledby="titulo detalle">
+  <title id="titulo">Modelo entidad-relación de pedidos</title>
+  <desc id="detalle">Cada pedido corresponde a una unidad. Cada línea corresponde a un pedido y un producto. Una unidad puede no tener pedidos, y un pedido o un producto pueden no tener líneas. La clave primaria de línea es el par pedido_id y producto_id.</desc>
+  <style>
+    .entidad { fill: white; stroke: #000000; stroke-width: 1.4; }
+    .cabecera { fill: #FFFFFF; }
+    .nombre { font: bold 20px Arial, sans-serif; fill: #000000; }
+    .atributo, .clave, .cardinalidad { font: 17px Arial, sans-serif; fill: #000000; }
+    .clave { fill: #000000; font-weight: bold; }
+    .arista { stroke: #000000; stroke-width: 1.4; }
+  </style>
+  <path class="arista" d="M244 77 H396 M509 138 V213 M244 275 H396" fill="none"/>
+  <g class="cardinalidad">
+    <text x="255" y="68">1</text><text x="352" y="68">0..*</text>
+    <text x="520" y="159">1</text><text x="520" y="201">0..*</text>
+    <text x="255" y="266">1</text><text x="352" y="266">0..*</text>
+  </g>
+  <g transform="translate(18 16)">
+    <rect class="entidad" width="226" height="96"/>
+    <path class="cabecera" d="M1 1H225V35H1Z"/>
+    <path class="arista" d="M0 35H226"/>
+    <text class="nombre" x="13" y="25">UNIDAD</text>
+    <text class="atributo" x="13" y="59">id</text><text class="atributo" x="125" y="59">int</text><text class="clave" x="213" y="59" text-anchor="end">PK</text>
+    <text class="atributo" x="13" y="85">nombre</text><text class="atributo" x="125" y="85">text</text>
+  </g>
+  <g transform="translate(396 16)">
+    <rect class="entidad" width="226" height="122"/>
+    <path class="cabecera" d="M1 1H225V35H1Z"/>
+    <path class="arista" d="M0 35H226"/>
+    <text class="nombre" x="13" y="25">PEDIDO</text>
+    <text class="atributo" x="13" y="59">id</text><text class="atributo" x="125" y="59">int</text><text class="clave" x="213" y="59" text-anchor="end">PK</text>
+    <text class="atributo" x="13" y="85">unidad_id</text><text class="atributo" x="125" y="85">int</text><text class="clave" x="213" y="85" text-anchor="end">FK</text>
+    <text class="atributo" x="13" y="111">estado</text><text class="atributo" x="125" y="111">text</text>
+  </g>
+  <g transform="translate(18 213)">
+    <rect class="entidad" width="226" height="148"/>
+    <path class="cabecera" d="M1 1H225V35H1Z"/>
+    <path class="arista" d="M0 35H226"/>
+    <text class="nombre" x="13" y="25">PRODUCTO</text>
+    <text class="atributo" x="13" y="59">id</text><text class="atributo" x="125" y="59">int</text><text class="clave" x="213" y="59" text-anchor="end">PK</text>
+    <text class="atributo" x="13" y="85">nombre</text><text class="atributo" x="125" y="85">text</text>
+    <text class="atributo" x="13" y="111">precio</text><text class="atributo" x="125" y="111">int</text>
+    <text class="atributo" x="13" y="137">stock</text><text class="atributo" x="125" y="137">int</text>
+  </g>
+  <g transform="translate(396 213)">
+    <rect class="entidad" width="226" height="122"/>
+    <path class="cabecera" d="M1 1H225V35H1Z"/>
+    <path class="arista" d="M0 35H226"/>
+    <text class="nombre" x="13" y="25">LINEA</text>
+    <text class="atributo" x="13" y="59">pedido_id</text><text class="atributo" x="125" y="59">int</text><text class="clave" x="213" y="59" text-anchor="end">PK, FK</text>
+    <text class="atributo" x="13" y="85">producto_id</text><text class="atributo" x="125" y="85">int</text><text class="clave" x="213" y="85" text-anchor="end">PK, FK</text>
+    <text class="atributo" x="13" y="111">cantidad</text><text class="atributo" x="125" y="111">int</text>
+  </g>
+</svg>

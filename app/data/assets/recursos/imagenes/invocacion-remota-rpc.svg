@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="372" viewBox="0 0 680 372" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Invocación remota RPC</title>
+<desc id="descripcion">El cliente invoca una operación en el proxy, este serializa los argumentos y envía la solicitud al servidor. El servidor deserializa, ejecuta y devuelve el resultado serializado. El proxy deserializa el resultado y lo devuelve al cliente.</desc>
+<defs>
+  <marker id="llamada" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#000000"/></marker>
+  <marker id="retorno" markerWidth="10" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1 L9 6 L0 11" fill="none" stroke="#000000" stroke-width="1.3"/></marker>
+</defs>
+<style>
+text{font-family:Arial,sans-serif;fill:#000000;font-size:15px;text-anchor:middle}
+.participante{font-weight:bold;fill:#174A9C}
+.vida{stroke:#000000;stroke-width:1.2;stroke-dasharray:6 5}
+.mensaje{fill:none;stroke:#000000;stroke-width:1.4;marker-end:url(#llamada)}
+.respuesta{fill:none;stroke:#000000;stroke-width:1.4;stroke-dasharray:6 4;marker-end:url(#retorno)}
+</style>
+<rect width="680" height="372" fill="#FFFFFF"/>
+<g fill="#FFFFFF" stroke="#000000" stroke-width="1.2">
+  <rect x="28" y="12" width="150" height="38"/>
+  <rect x="265" y="12" width="150" height="38"/>
+  <rect x="502" y="12" width="150" height="38"/>
+</g>
+<text x="103" y="36" class="participante">Cliente</text>
+<text x="340" y="36" class="participante">Proxy cliente</text>
+<text x="577" y="36" class="participante">Servidor</text>
+<line x1="103" y1="50" x2="103" y2="344" class="vida"/>
+<line x1="340" y1="50" x2="340" y2="344" class="vida"/>
+<line x1="577" y1="50" x2="577" y2="344" class="vida"/>
+<text x="221.5" y="88">Invocar operación</text>
+<path d="M103 101 H340" class="mensaje"/>
+<text x="458.5" y="132">Serializar argumentos</text>
+<text x="458.5" y="150">y enviar solicitud RPC</text>
+<path d="M340 163 H577" class="mensaje"/>
+<rect x="393" y="181" width="165" height="44" fill="#FFFFFF" stroke="#000000" stroke-width="0.9"/>
+<text x="475.5" y="198">Deserializar</text>
+<text x="475.5" y="216">y ejecutar</text>
+<line x1="558" y1="203" x2="577" y2="203" stroke="#000000" stroke-width="1"/>
+<text x="458.5" y="249">Resultado serializado</text>
+<path d="M577 262 H340" class="respuesta"/>
+<text x="221.5" y="295">Resultado deserializado</text>
+<path d="M340 308 H103" class="respuesta"/>
+</svg>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Autoevaluación TAI</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="app-header">
+  <h1>Autoevaluación TAI</h1>
+  <p class="subtitle">Tests de la oposición al Cuerpo de Técnicos Auxiliares de Informática (TAI)</p>
+  <nav class="main-nav">
+    <button type="button" class="nav-btn active" data-view="view-test">Test</button>
+    <button type="button" class="nav-btn" data-view="view-resumenes">Resúmenes</button>
+    <button type="button" class="nav-btn" data-view="view-supuestos">Supuestos prácticos</button>
+    <button type="button" class="nav-btn" data-view="view-apuntes">Apuntes</button>
+  </nav>
+</header>
+
+<main id="app">
+
+<section id="view-test" class="view">
+
+  <section id="setup-screen" class="screen">
+    <h2>Configura tu test</h2>
+
+    <div class="field">
+      <label for="bloque-select">Bloque</label>
+      <select id="bloque-select">
+        <option value="">Todos los bloques</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>Temas</label>
+      <div id="tema-list" class="tema-list"></div>
+      <div class="tema-actions">
+        <button type="button" id="select-all-temas">Seleccionar todos</button>
+        <button type="button" id="select-none-temas">Ninguno</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="num-preguntas">Número de preguntas</label>
+      <select id="num-preguntas">
+        <option value="10">10</option>
+        <option value="25">25</option>
+        <option value="50" selected>50</option>
+        <option value="100">100</option>
+        <option value="all">Todas las disponibles</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>Modo</label>
+      <div class="radio-group">
+        <label><input type="radio" name="modo-test" value="examen" checked /> Examen (preguntas en blanco)</label>
+        <label><input type="radio" name="modo-test" value="resuelto" /> Repaso resuelto (ver respuestas y explicación)</label>
+      </div>
+    </div>
+
+    <p id="setup-info" class="info"></p>
+    <p id="setup-error" class="error" hidden></p>
+
+    <button type="button" id="start-btn" class="primary">Comenzar</button>
+  </section>
+
+  <section id="quiz-screen" class="screen" hidden>
+    <div class="quiz-header">
+      <span id="quiz-progress"></span>
+      <button type="button" id="finish-early-btn" class="secondary">Terminar ahora</button>
+    </div>
+    <div id="question-container"></div>
+    <div class="quiz-nav">
+      <button type="button" id="prev-btn" class="secondary">Anterior</button>
+      <button type="button" id="next-btn" class="primary">Siguiente</button>
+    </div>
+  </section>
+
+  <section id="result-screen" class="screen" hidden>
+    <h2>Resultado</h2>
+    <div id="result-summary" class="result-summary"></div>
+    <h3>Repaso de fallos y preguntas en blanco</h3>
+    <div id="review-list"></div>
+    <button type="button" id="restart-btn" class="primary">Hacer otro test</button>
+  </section>
+
+  <section id="resuelto-screen" class="screen" hidden>
+    <div class="quiz-header">
+      <h2>Repaso resuelto</h2>
+      <button type="button" id="resuelto-back-btn" class="secondary">Volver</button>
+    </div>
+    <div id="resuelto-list"></div>
+  </section>
+
+</section>
+
+<section id="view-resumenes" class="view" hidden>
+  <div class="field">
+    <label for="resumenes-bloque-select">Bloque</label>
+    <select id="resumenes-bloque-select">
+      <option value="">Todos los bloques</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="resumenes-tema-select">Tema</label>
+    <select id="resumenes-tema-select"></select>
+  </div>
+  <div id="resumenes-content" class="content-view"></div>
+</section>
+
+<section id="view-supuestos" class="view" hidden>
+  <div class="field">
+    <label for="supuestos-select">Supuesto práctico</label>
+    <select id="supuestos-select"></select>
+  </div>
+  <div id="supuestos-content" class="content-view"></div>
+</section>
+
+<section id="view-apuntes" class="view" hidden>
+  <div class="field">
+    <label for="apuntes-bloque-select">Bloque</label>
+    <select id="apuntes-bloque-select">
+      <option value="">Todos los bloques</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="apuntes-tema-select">Tema</label>
+    <select id="apuntes-tema-select"></select>
+  </div>
+  <div id="apuntes-content" class="content-view"></div>
+</section>
+
+</main>
+
+<footer class="app-footer">
+  <p>Datos generados a partir de <code>apuntes/</code>. Esta app no modifica el material original.</p>
+</footer>
+
+<script src="vendor/marked.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

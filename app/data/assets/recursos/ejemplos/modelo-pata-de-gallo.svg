@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="es" viewBox="0 0 740 790" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif" font-size="15">
+  <title id="title">Pata de gallo: cuatro terminadores y diez combinaciones de extremos</title>
+  <desc id="desc">Círculo y barra: cero o uno. Dos barras: exactamente uno. Círculo y pata de gallo: cero o muchos. Barra y pata de gallo: uno o muchos. Se muestran las diez parejas distintas sin contar la inversión de entidades.</desc>
+  <rect width="740" height="790" fill="#FFFFFF"/>
+  <text x="370" y="25" fill="#C00000" text-anchor="middle" font-size="19" font-weight="bold">Notación de pata de gallo (Crow's Foot)</text>
+  <text x="370" y="52" fill="#174A9C" text-anchor="middle" font-size="17" font-weight="bold">Cuatro terminadores</text>
+  <g transform="translate(20 85)" fill="none" stroke="#000000" stroke-width="1.5">
+    <path d="M0 0 H112"/><circle cx="84" cy="0" r="5" fill="#FFFFFF"/><path d="M100 -9 V9"/><rect x="112" y="-16" width="52" height="32" fill="#FFFFFF"/><text x="138" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">B</text>
+    <text x="178" y="-4" fill="#174A9C" stroke="none" font-weight="bold">0..1</text>
+    <text x="178" y="14" fill="#000000" stroke="none">Cero o uno</text>
+  </g>
+  <g transform="translate(385 85)" fill="none" stroke="#000000" stroke-width="1.5">
+    <path d="M0 0 H112"/><path d="M84 -9 V9"/><path d="M100 -9 V9"/><rect x="112" y="-16" width="52" height="32" fill="#FFFFFF"/><text x="138" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">B</text>
+    <text x="178" y="-4" fill="#174A9C" stroke="none" font-weight="bold">1..1</text>
+    <text x="178" y="14" fill="#000000" stroke="none">Exactamente uno</text>
+  </g>
+  <g transform="translate(20 145)" fill="none" stroke="#000000" stroke-width="1.5">
+    <path d="M0 0 H112"/><circle cx="84" cy="0" r="5" fill="#FFFFFF"/><path d="M112 -10 L100 0 L112 10"/><rect x="112" y="-16" width="52" height="32" fill="#FFFFFF"/><text x="138" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">B</text>
+    <text x="178" y="-4" fill="#174A9C" stroke="none" font-weight="bold">0..N</text>
+    <text x="178" y="14" fill="#000000" stroke="none">Cero o muchos</text>
+  </g>
+  <g transform="translate(385 145)" fill="none" stroke="#000000" stroke-width="1.5">
+    <path d="M0 0 H112"/><path d="M84 -9 V9"/><path d="M112 -10 L100 0 L112 10"/><rect x="112" y="-16" width="52" height="32" fill="#FFFFFF"/><text x="138" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">B</text>
+    <text x="178" y="-4" fill="#174A9C" stroke="none" font-weight="bold">1..N</text>
+    <text x="178" y="14" fill="#000000" stroke="none">Uno o muchos</text>
+  </g>
+  <text x="370" y="180" fill="#000000" text-anchor="middle" font-size="14">Círculo = mínimo 0; barra interior = mínimo 1.</text>
+  <text x="370" y="201" fill="#000000" text-anchor="middle" font-size="14">Barra junto a entidad = máximo 1; pata de gallo = máximo N.</text>
+  <text x="370" y="235" fill="#174A9C" text-anchor="middle" font-size="17" font-weight="bold">Diez combinaciones sin invertir los extremos</text>
+  <g transform="translate(15 282)" fill="none" stroke="#000000" stroke-width="1.5">
+    <text x="175" y="-23" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">0..1 — 0..1 (1∶1)</text>
+    <path d="M55 0 H295"/><circle cx="83" cy="0" r="5" fill="#FFFFFF"/><path d="M67 -9 V9"/><circle cx="267" cy="0" r="5" fill="#FFFFFF"/><path d="M283 -9 V9"/><rect x="0" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="27.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">A</text><rect x="295" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="322.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">B</text>
+    <text x="175" y="-6" fill="#000000" stroke="none" text-anchor="middle" font-size="13">relación</text>
+    <text x="175" y="32" fill="#000000" stroke="none" text-anchor="middle" font-size="13">Por B: 0..1 A · por A: 0..1 B</text>
+  </g>
+  <g transform="translate(380 282)" fill="none" stroke="#000000" stroke-width="1.5">
+    <text x="175" y="-23" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">0..1 — 1..1 (1∶1)</text>
+    <path d="M55 0 H295"/><circle cx="83" cy="0" r="5" fill="#FFFFFF"/><path d="M67 -9 V9"/><path d="M267 -9 V9"/><path d="M283 -9 V9"/><rect x="0" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="27.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">A</text><rect x="295" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="322.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">B</text>
+    <text x="175" y="-6" fill="#000000" stroke="none" text-anchor="middle" font-size="13">relación</text>
+    <text x="175" y="32" fill="#000000" stroke="none" text-anchor="middle" font-size="13">Por B: 0..1 A · por A: 1..1 B</text>
+  </g>
+  <g transform="translate(15 380)" fill="none" stroke="#000000" stroke-width="1.5">
+    <text x="175" y="-23" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">0..1 — 0..N (1∶N)</text>
+    <path d="M55 0 H295"/><circle cx="83" cy="0" r="5" fill="#FFFFFF"/><path d="M67 -9 V9"/><circle cx="267" cy="0" r="5" fill="#FFFFFF"/><path d="M295 -10 L283 0 L295 10"/><rect x="0" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="27.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">A</text><rect x="295" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="322.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">B</text>
+    <text x="175" y="-6" fill="#000000" stroke="none" text-anchor="middle" font-size="13">relación</text>
+    <text x="175" y="32" fill="#000000" stroke="none" text-anchor="middle" font-size="13">Por B: 0..1 A · por A: 0..N B</text>
+  </g>
+  <g transform="translate(380 380)" fill="none" stroke="#000000" stroke-width="1.5">
+    <text x="175" y="-23" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">0..1 — 1..N (1∶N)</text>
+    <path d="M55 0 H295"/><circle cx="83" cy="0" r="5" fill="#FFFFFF"/><path d="M67 -9 V9"/><path d="M267 -9 V9"/><path d="M295 -10 L283 0 L295 10"/><rect x="0" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="27.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">A</text><rect x="295" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="322.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">B</text>
+    <text x="175" y="-6" fill="#000000" stroke="none" text-anchor="middle" font-size="13">relación</text>
+    <text x="175" y="32" fill="#000000" stroke="none" text-anchor="middle" font-size="13">Por B: 0..1 A · por A: 1..N B</text>
+  </g>
+  <g transform="translate(15 478)" fill="none" stroke="#000000" stroke-width="1.5">
+    <text x="175" y="-23" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">1..1 — 1..1 (1∶1)</text>
+    <path d="M55 0 H295"/><path d="M83 -9 V9"/><path d="M67 -9 V9"/><path d="M267 -9 V9"/><path d="M283 -9 V9"/><rect x="0" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="27.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">A</text><rect x="295" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="322.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">B</text>
+    <text x="175" y="-6" fill="#000000" stroke="none" text-anchor="middle" font-size="13">relación</text>
+    <text x="175" y="32" fill="#000000" stroke="none" text-anchor="middle" font-size="13">Por B: 1..1 A · por A: 1..1 B</text>
+  </g>
+  <g transform="translate(380 478)" fill="none" stroke="#000000" stroke-width="1.5">
+    <text x="175" y="-23" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">1..1 — 0..N (1∶N)</text>
+    <path d="M55 0 H295"/><path d="M83 -9 V9"/><path d="M67 -9 V9"/><circle cx="267" cy="0" r="5" fill="#FFFFFF"/><path d="M295 -10 L283 0 L295 10"/><rect x="0" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="27.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">A</text><rect x="295" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="322.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">B</text>
+    <text x="175" y="-6" fill="#000000" stroke="none" text-anchor="middle" font-size="13">relación</text>
+    <text x="175" y="32" fill="#000000" stroke="none" text-anchor="middle" font-size="13">Por B: 1..1 A · por A: 0..N B</text>
+  </g>
+  <g transform="translate(15 576)" fill="none" stroke="#000000" stroke-width="1.5">
+    <text x="175" y="-23" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">1..1 — 1..N (1∶N)</text>
+    <path d="M55 0 H295"/><path d="M83 -9 V9"/><path d="M67 -9 V9"/><path d="M267 -9 V9"/><path d="M295 -10 L283 0 L295 10"/><rect x="0" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="27.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">A</text><rect x="295" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="322.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">B</text>
+    <text x="175" y="-6" fill="#000000" stroke="none" text-anchor="middle" font-size="13">relación</text>
+    <text x="175" y="32" fill="#000000" stroke="none" text-anchor="middle" font-size="13">Por B: 1..1 A · por A: 1..N B</text>
+  </g>
+  <g transform="translate(380 576)" fill="none" stroke="#000000" stroke-width="1.5">
+    <text x="175" y="-23" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">0..N — 0..N (N∶M)</text>
+    <path d="M55 0 H295"/><circle cx="83" cy="0" r="5" fill="#FFFFFF"/><path d="M55 -10 L67 0 L55 10"/><circle cx="267" cy="0" r="5" fill="#FFFFFF"/><path d="M295 -10 L283 0 L295 10"/><rect x="0" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="27.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">A</text><rect x="295" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="322.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">B</text>
+    <text x="175" y="-6" fill="#000000" stroke="none" text-anchor="middle" font-size="13">relación</text>
+    <text x="175" y="32" fill="#000000" stroke="none" text-anchor="middle" font-size="13">Por B: 0..N A · por A: 0..N B</text>
+  </g>
+  <g transform="translate(15 674)" fill="none" stroke="#000000" stroke-width="1.5">
+    <text x="175" y="-23" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">0..N — 1..N (N∶M)</text>
+    <path d="M55 0 H295"/><circle cx="83" cy="0" r="5" fill="#FFFFFF"/><path d="M55 -10 L67 0 L55 10"/><path d="M267 -9 V9"/><path d="M295 -10 L283 0 L295 10"/><rect x="0" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="27.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">A</text><rect x="295" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="322.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">B</text>
+    <text x="175" y="-6" fill="#000000" stroke="none" text-anchor="middle" font-size="13">relación</text>
+    <text x="175" y="32" fill="#000000" stroke="none" text-anchor="middle" font-size="13">Por B: 0..N A · por A: 1..N B</text>
+  </g>
+  <g transform="translate(380 674)" fill="none" stroke="#000000" stroke-width="1.5">
+    <text x="175" y="-23" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">1..N — 1..N (N∶M)</text>
+    <path d="M55 0 H295"/><path d="M83 -9 V9"/><path d="M55 -10 L67 0 L55 10"/><path d="M267 -9 V9"/><path d="M295 -10 L283 0 L295 10"/><rect x="0" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="27.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">A</text><rect x="295" y="-16" width="55" height="32" fill="#FFFFFF"/><text x="322.5" y="5" fill="#174A9C" stroke="none" font-weight="bold" text-anchor="middle">B</text>
+    <text x="175" y="-6" fill="#000000" stroke="none" text-anchor="middle" font-size="13">relación</text>
+    <text x="175" y="32" fill="#000000" stroke="none" text-anchor="middle" font-size="13">Por B: 1..N A · por A: 1..N B</text>
+  </g>
+  <text x="370" y="778" fill="#000000" text-anchor="middle" font-size="13">El terminador se lee contando las ocurrencias de la entidad junto a la que aparece.</text>
+</svg>
