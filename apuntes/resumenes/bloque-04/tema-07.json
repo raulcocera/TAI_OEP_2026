@@ -8,6 +8,7 @@
         {
           "title": "Encapsulación",
           "lines": [
+            "Cada capa añade su propia cabecera, encapsulando los datos de la capa superior para transportarlos por la red.",
             "OSI: física → enlace → red → transporte → sesión → presentación → aplicación.",
             "TCP/IP: acceso a red, Internet, transporte y aplicación.",
             "Los datos de aplicación se encapsulan en segmentos o datagramas, paquetes y tramas según capa."
@@ -16,6 +17,7 @@
         {
           "title": "IPv4 y prefijos",
           "lines": [
+            "El prefijo determina cuántas direcciones caben en una subred y cuántas quedan disponibles para hosts.",
             "/p: quedan 32−p bits de host; 2^(32−p) direcciones totales.",
             "En subred convencional se excluyen red y difusión; /31 punto a punto y /32 son casos especiales.",
             "/26: 64 direcciones, 62 hosts convencionales; incremento de 64."
@@ -24,6 +26,7 @@
         {
           "title": "Rutas y NAT",
           "lines": [
+            "Encaminamiento y traducción de direcciones permiten que el tráfico llegue a destino y que varios equipos compartan una IP pública.",
             "La ruta más específica se elige por prefijo coincidente más largo.",
             "OSPF: estado de enlace interno; BGP: políticas entre sistemas autónomos.",
             "NAT traduce direcciones; PAT distingue conexiones también por puertos."
@@ -32,6 +35,7 @@
         {
           "title": "ARP e ICMP",
           "lines": [
+            "Dos protocolos auxiliares de la capa de red: uno resuelve direcciones, el otro informa de errores y diagnóstico.",
             "ARP resuelve una IPv4 local a MAC; la consulta no llega a redes remotas.",
             "Ping utiliza eco ICMP; traceroute suele medir saltos mediante expiración de TTL/Hop Limit.",
             "ICMP informa de errores y diagnóstico: no sustituye al protocolo de transporte."
@@ -40,6 +44,7 @@
         {
           "title": "MTU y fragmentación",
           "lines": [
+            "Cuando un paquete supera la MTU del enlace, IPv4 e IPv6 lo gestionan de forma distinta.",
             "IPv4: con DF desactivado, pueden fragmentar origen y routers; el destino reensambla.",
             "IPv6: solo el origen fragmenta; los routers avisan con Packet Too Big.",
             "PMTUD clásico usa ICMP; el método por sondeos de paquetización puede funcionar sin esos mensajes."
@@ -48,6 +53,7 @@
         {
           "title": "Direcciones IPv6",
           "lines": [
+            "El espacio de direcciones mucho más amplio de IPv6 exige una notación y unos tipos de dirección propios.",
             "128 bits, grupos hexadecimales; :: abrevia una única secuencia de grupos cero.",
             "::1 bucle local; fe80::/10 enlace local; ff00::/8 multicast. No hay broadcast.",
             "NDP usa ICMPv6 y cubre la resolución de vecinos; DAD detecta duplicados."
@@ -61,6 +67,7 @@
         {
           "title": "TCP y UDP",
           "lines": [
+            "Los dos protocolos de transporte ofrecen garantías muy distintas según lo que necesite la aplicación.",
             "TCP: flujo fiable y ordenado de bytes, sin conservar límites de mensajes.",
             "UDP: datagramas sin garantías propias; cabecera de 8 octetos.",
             "QUIC usa UDP, integra TLS y ofrece flujos multiplexados."
@@ -69,6 +76,7 @@
         {
           "title": "Ciclo TCP",
           "lines": [
+            "TCP establece y cierra la conexión mediante un intercambio de señales específico en cada extremo.",
             "Inicio: SYN → SYN/ACK → ACK. FIN cierra un sentido; RST rechaza o aborta la conexión, no la restablece.",
             "Número de ACK: siguiente número de secuencia esperado cuando ACK es válido.",
             "Ventana anunciada controla flujo; congestión limita según condiciones de red."
@@ -77,6 +85,7 @@
         {
           "title": "Detalles de cabecera",
           "lines": [
+            "Los campos de cabecera indican dónde empiezan los datos y qué se ha recibido realmente.",
             "TCP Data Offset: longitud de cabecera en palabras de 32 bits.",
             "UDP Length ordinario: longitud de cabecera más datos; en jumbogramas UDP que superan 65 535 octetos, vale cero.",
             "SACK informa de bloques recibidos no cubiertos por el ACK acumulativo."
@@ -85,6 +94,7 @@
         {
           "title": "Puertos frecuentes",
           "lines": [
+            "El puerto identifica el servicio de destino dentro de la misma dirección IP.",
             "DNS 53 UDP/TCP; DHCPv4 67/68 UDP; SSH 22 TCP; HTTP 80; HTTPS 443.",
             "HTTPS sobre HTTP/3 usa QUIC y UDP; no todo HTTPS usa TCP.",
             "SMTP 25 TCP; NTP 123 UDP; SNMP 161/162 UDP."
@@ -93,6 +103,7 @@
         {
           "title": "IPv6 y multicast",
           "lines": [
+            "IPv6 sustituye mecanismos de IPv4 como el broadcast por anuncios de router y gestión de membresía propios.",
             "RA anuncia prefijos y routers; SLAAC permite autoconfiguración.",
             "DHCPv6 no sustituye al RA para determinar el router por defecto.",
             "IGMP gestiona membresía multicast IPv4; MLD es el equivalente funcional en IPv6."
@@ -101,6 +112,7 @@
         {
           "title": "Secuencia de diagnóstico",
           "lines": [
+            "Diagnosticar de forma ordenada, capa por capa, ahorra tiempo y evita cambios innecesarios.",
             "Primero enlace y dirección; después ruta, resolución y puerto o aplicación.",
             "Una IP alcanzable con DNS fallando apunta a resolución, no necesariamente a conectividad.",
             "Compara rutas locales y estadísticas de interfaces antes de cambiar configuraciones."

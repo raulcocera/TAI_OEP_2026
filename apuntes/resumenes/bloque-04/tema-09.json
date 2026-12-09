@@ -8,6 +8,7 @@
         {
           "title": "Segmentación",
           "lines": [
+            "Dividir la red en zonas limita el alcance de un posible compromiso y aplica controles según el riesgo de cada zona.",
             "Separa usuarios, servidores, administración y servicios expuestos según riesgo.",
             "Una DMZ aloja servicios accesibles sin ubicarlos directamente en la red interna.",
             "Aplica mínimo privilegio y registra el tráfico autorizado relevante."
@@ -16,6 +17,7 @@
         {
           "title": "Controles de perímetro",
           "lines": [
+            "Distintos dispositivos filtran el tráfico en el borde de la red, cada uno a un nivel diferente.",
             "Cortafuegos sin estado: reglas por paquete; con estado: tiene en cuenta la conexión.",
             "WAF inspecciona tráfico de aplicaciones web; no sustituye un cortafuegos de red.",
             "Proxy directo representa al cliente; proxy inverso protege y publica servidores."
@@ -24,6 +26,7 @@
         {
           "title": "Detección y prevención",
           "lines": [
+            "Completan el perímetro vigilando el tráfico en busca de patrones maliciosos, con capacidad de bloqueo o solo alerta.",
             "IDS detecta y alerta; IPS puede bloquear en línea.",
             "SIEM correlaciona eventos; una captura o flujo sirve para investigar anomalías.",
             "Segmentación limita movimiento lateral; detectar no equivale a contener."
@@ -32,6 +35,7 @@
         {
           "title": "Acceso remoto",
           "lines": [
+            "Conectarse desde fuera de la red exige verificar identidad, dispositivo y contexto antes de conceder acceso.",
             "Verifica usuario y dispositivo; usa MFA y limita acceso a recursos autorizados.",
             "AAA separa autenticación, autorización y registro.",
             "Zero Trust no concede confianza por ubicación de red; reevalúa contexto y privilegios."
@@ -40,6 +44,7 @@
         {
           "title": "Protección del puesto",
           "lines": [
+            "El equipo del usuario es un punto de entrada habitual y necesita sus propios controles además de los de red.",
             "Parches, cifrado de disco, gestión de dispositivos y cuenta sin privilegios cotidianos.",
             "EDR busca señales y ayuda a aislar un equipo; conserva evidencias antes de intervenir.",
             "Una VPN no compensa un equipo comprometido ni sustituye los controles del servicio."
@@ -48,6 +53,7 @@
         {
           "title": "Respuesta",
           "lines": [
+            "Un incidente de seguridad se gestiona siguiendo una secuencia ordenada de fases, no de forma improvisada.",
             "Detecta y confirma → contiene → recupera y verifica → documenta.",
             "Conserva registros y sincroniza relojes para reconstruir eventos.",
             "La contención inmediata no elimina la necesidad de analizar la causa."
@@ -61,6 +67,7 @@
         {
           "title": "Modelos de VPN",
           "lines": [
+            "Según qué extremos conecta, la VPN adopta un modelo distinto y puede encaminar todo o parte del tráfico.",
             "Acceso remoto: equipo a red; sitio a sitio: conecta redes.",
             "Túnel completo encamina todo el tráfico previsto por la VPN; dividido, solo rutas seleccionadas.",
             "Encapsular no equivale a cifrar: GRE o L2TP por sí solos no ofrecen cifrado."
@@ -69,6 +76,7 @@
         {
           "title": "AH frente a ESP",
           "lines": [
+            "IPsec ofrece dos protocolos de protección con garantías distintas: uno no cifra, el otro sí.",
             "AH protege integridad y autenticidad, pero no cifra; cubre campos IP seleccionados.",
             "ESP puede cifrar y aportar integridad/autenticación; habitualmente usa cifrado autenticado.",
             "IPsec protege a nivel IP y mantiene asociaciones de seguridad unidireccionales."
@@ -77,6 +85,7 @@
         {
           "title": "Transporte y túnel",
           "lines": [
+            "IPsec puede proteger solo la carga o encapsular el paquete completo, según el modo elegido.",
             "En transporte se protege la carga IP según el protocolo; se conserva cabecera IP original.",
             "En túnel se encapsula el paquete original y se añade una cabecera IP exterior.",
             "El túnel es habitual para conectar redes mediante dos pasarelas."
@@ -85,6 +94,7 @@
         {
           "title": "IKE y NAT-T",
           "lines": [
+            "IKE negocia los parámetros de seguridad que luego usará IPsec para proteger el tráfico.",
             "IKEv2 negocia parámetros, autentica pares y establece claves.",
             "Habitualmente UDP 500; NAT Traversal usa UDP 4500.",
             "IKE no cifra por sí mismo el tráfico de usuario: negocia la protección utilizada por IPsec."
@@ -93,6 +103,7 @@
         {
           "title": "Otras VPN",
           "lines": [
+            "Además de IPsec existen soluciones VPN alternativas, con distinto grado de madurez y seguridad.",
             "OpenVPN utiliza TLS para el canal de control; WireGuard funciona sobre UDP.",
             "PPTP es histórico y no debe elegirse para nuevos despliegues seguros.",
             "L2TP puede combinarse con IPsec; no confundas túnel con protección criptográfica."
@@ -101,6 +112,7 @@
         {
           "title": "Comprobación de configuración",
           "lines": [
+            "Desplegar la VPN no basta: hay que verificar que funciona según lo previsto y se mantiene en el tiempo.",
             "Valida identidad, rutas, DNS, políticas y comportamiento ante desconexión.",
             "Comprueba que cada usuario alcanza solo los recursos autorizados.",
             "Planifica rotación de claves, revocación y seguimiento de accesos."

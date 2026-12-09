@@ -8,6 +8,7 @@
         {
           "title": "Unidades y bases",
           "lines": [
+            "Las bases indican cuántos símbolos usa cada sistema de numeración; el ordenador trabaja de forma nativa en binario.",
             "1 B = 8 bits. 1 kB = 1 000 B; 1 KiB = 1 024 B.",
             "Cada posición pesa la base elevada a su exponente. Agrupa 3 bits para octal, 4 para hexadecimal.",
             "Ejemplo: 101101₂ = 45₁₀ = 2D₁₆."
@@ -16,6 +17,7 @@
         {
           "title": "Enteros con signo",
           "lines": [
+            "Es la forma estándar de representar negativos en hardware: permite sumar un negativo como si fuera positivo.",
             "Complemento a dos de n bits: −2^(n−1) a 2^(n−1) − 1. Para negar, invierte y suma 1; el mínimo no tiene opuesto representable.",
             "La ampliación replica el signo. Acarreo de salida no equivale a desbordamiento con signo."
           ]
@@ -23,6 +25,7 @@
         {
           "title": "Reales y orden de bytes",
           "lines": [
+            "El estándar IEEE 754 permite representar decimales con precisión limitada; el orden de bytes define cómo se leen en memoria.",
             "IEEE 754: binary32 → 1/8/23 bits; binary64 → 1/11/52 (signo, exponente y fracción).",
             "Little-endian guarda el byte menos significativo en la dirección más baja.",
             "BCD codifica cada dígito decimal, no el número entero completo."
@@ -31,6 +34,7 @@
         {
           "title": "Texto, imagen y audio",
           "lines": [
+            "Son las codificaciones básicas para representar digitalmente texto, imágenes y sonido.",
             "Unicode asigna puntos de código; UTF-8 codifica cada valor escalar en 1 a 4 bytes.",
             "Imagen sin relleno: ancho × alto × bits por píxel ÷ 8.",
             "PCM: muestras/s × bits/muestra × canales da bit/s."
@@ -39,6 +43,7 @@
         {
           "title": "Transmisión y errores",
           "lines": [
+            "Definen cómo viajan los datos por un canal y cómo se detectan o corrigen los fallos durante el envío.",
             "Simplex: un sentido; semidúplex: ambos por turnos; dúplex completo: ambos a la vez.",
             "Baudio = símbolos/s, no necesariamente bit/s.",
             "Paridad y CRC detectan; Hamming puede corregir un error simple."
@@ -47,6 +52,7 @@
         {
           "title": "Datos y lógica",
           "lines": [
+            "La lógica booleana es la base de todas las operaciones que realiza internamente un procesador.",
             "Datos interpretados en contexto → información. Un SI integra personas, procesos, datos y tecnología.",
             "Ciclo: capturar, procesar, almacenar y distribuir.",
             "XOR da 1 si las dos entradas difieren; AND exige ambas a 1."
@@ -60,6 +66,7 @@
         {
           "title": "CPU y ciclo de instrucción",
           "lines": [
+            "Describe cómo se organiza la memoria respecto al procesador y los pasos que sigue para ejecutar cada instrucción.",
             "Von Neumann comparte memoria para datos e instrucciones; Harvard las separa.",
             "CPU: control, ejecución y registros. PC localiza la siguiente instrucción; IR contiene la actual.",
             "Ciclo: buscar, decodificar y ejecutar."
@@ -68,6 +75,7 @@
         {
           "title": "Rendimiento",
           "lines": [
+            "Mide la velocidad real de ejecución más allá de la frecuencia del reloj.",
             "Tiempo CPU = instrucciones × CPI medio ÷ frecuencia.",
             "Segmentación solapa etapas; superescalar emite varias instrucciones por ciclo.",
             "SIMD aplica una instrucción a varios datos; MIMD ejecuta flujos distintos."
@@ -76,6 +84,7 @@
         {
           "title": "Memoria y direcciones",
           "lines": [
+            "La jerarquía de memoria equilibra velocidad y capacidad; el direccionamiento define cuánta memoria es accesible.",
             "Registros → caché SRAM → RAM DRAM → almacenamiento. En general aumentan capacidad y latencia.",
             "Con n bits de dirección y direccionamiento por byte caben 2ⁿ bytes.",
             "MMU traduce direcciones; TLB guarda traducciones recientes."
@@ -84,6 +93,7 @@
         {
           "title": "Caché",
           "lines": [
+            "Acelera el acceso a los datos más usados aprovechando patrones de uso habituales.",
             "Aprovecha localidad temporal y espacial. Conjuntos = capacidad de datos ÷ (tamaño de línea × vías).",
             "Write-through actualiza inmediatamente el nivel inferior; write-back difiere la escritura."
           ]
@@ -91,6 +101,7 @@
         {
           "title": "Entrada/salida y placa",
           "lines": [
+            "Son los mecanismos por los que el procesador se comunica con periféricos y almacenamiento.",
             "Sondeo: la CPU consulta. Interrupción: el dispositivo avisa. DMA mueve bloques sin intervención de CPU por dato.",
             "PCIe usa carriles; SATA es un enlace y NVMe suele usar PCIe.",
             "No confundir MHz con MT/s: DDR transfiere dos veces por ciclo."
@@ -99,6 +110,7 @@
         {
           "title": "Arranque y compatibilidad",
           "lines": [
+            "Gestionan el inicio del sistema y la seguridad del proceso de arranque.",
             "BIOS y UEFI son firmware. UEFI puede cargar un ejecutable de arranque desde la partición EFI.",
             "Secure Boot verifica firmas de la cadena de arranque; no cifra el disco.",
             "Al ampliar, comprobar zócalo, RAM, conectores, potencia y refrigeración."

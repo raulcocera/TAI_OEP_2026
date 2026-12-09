@@ -161,7 +161,7 @@
 **23.** Con carácter general, ¿en qué plazo se expide una copia auténtica solicitada de un documento público administrativo válidamente emitido?
 
 - a) Diez días desde la emisión del documento.
-- b) Quince días desde la recepción en el registro electrónico competente.
+- b) Quince días hábiles desde la recepción en el registro electrónico competente.
 - c) Un mes desde la emisión del documento.
 - d) Tres meses desde la solicitud.
 
@@ -305,21 +305,21 @@
 - c) Toda persona que haya obtenido un certificado electrónico.
 - d) Todo profesional titulado, aunque actúe en su vida privada.
 
-**44.** Según el artículo 40 LPAC, ¿en qué plazo debe cursarse una notificación desde que se dicta el acto?
+**44.** Conforme a los artículos 30.2 y 40.2 LPAC, ¿en qué plazo debe cursarse la notificación de un acto?
 
 - a) Un mes.
-- b) Cinco días.
-- c) Diez días.
-- d) Quince días.
+- b) Cinco días hábiles.
+- c) Diez días hábiles.
+- d) Diez días naturales.
 
-**45.** La Resolución de 22 de julio de 2021 dejó sin efecto la de SICRES 3.0 desde el 10 de agosto de 2022. Indique la versión del modelo de intercambio de asientos registrales que aprobó la primera resolución.
+**45.** En SICRES 4.0, el registro de origen recibe un ACK de aceptación tras enviar un asiento. ¿Qué acredita ese mensaje?
 
-- a) SICRES 3.1.
-- b) SICRES 4.0.
-- c) SICRES 2.0.
-- d) SICRES 5.0.
+- a) Que el destinatario ha accedido al contenido de una notificación.
+- b) Que el mensaje de datos se recibió correctamente desde el punto de vista técnico.
+- c) Que el asiento ya está confirmado en firme por el registro de destino.
+- d) Que el registro de destino ha rechazado el asiento.
 
-**46.** Si una incidencia técnica impide el funcionamiento ordinario de una aplicación, el artículo 32 LPAC permite:
+**46.** Si una incidencia técnica impide el funcionamiento ordinario de una aplicación, el artículo 32.4 LPAC permite:
 
 - a) Declarar inhábil de forma permanente el día de la incidencia.
 - b) Reabrir automáticamente todos los plazos vencidos.

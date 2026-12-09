@@ -8,59 +8,65 @@
         {
           "title": "Cortes Generales y Congreso",
           "lines": [
-            "Las Cortes representan al pueblo español, legislan, aprueban los presupuestos y controlan al Gobierno. El mandato de ambas Cámaras es de **4 años** o hasta su disolución.",
-            "Congreso · La CE prevé 300–400 diputados. La LOREG fija **350**, con 2 como mínimo por provincia y 1 en Ceuta y 1 en Melilla."
+            "Las Cortes representan al pueblo y controlan al Gobierno.",
+            "Legislan, aprueban presupuestos y controlan al Gobierno; mandato de **4 años** o hasta disolución.",
+            "Congreso · La CE prevé 300–400 diputados; LOREG fija **350** (2 por provincia, 1 en Ceuta y 1 en Melilla)."
           ]
         },
         {
           "title": "Senado y representación territorial",
           "lines": [
-            "**209 electivos** tras separar Ibiza y Formentera. 4 por provincia no insular, 3 por isla mayor, 1 por cada isla menor del art. 69.3 y 2 por ciudad autónoma.",
-            "Cada comunidad designa **1 más otro por cada millón** de habitantes. El Senado autoriza por mayoría absoluta las medidas del art. 155 tras un requerimiento desatendido."
+            "El Senado es la cámara de representación territorial.",
+            "**209 electivos**: 4 por provincia, 3 por isla mayor, 1 por isla menor (art. 69.3) y 2 por ciudad autónoma.",
+            "Cada comunidad designa **1 más otro por millón** de habitantes; el Senado autoriza el art. 155 tras requerimiento desatendido."
           ]
         },
         {
           "title": "Órganos y grupos parlamentarios",
           "lines": [
-            "Mesa · **9** miembros en el Congreso y **7** en el Senado. Cada Diputación Permanente tiene al menos **21** miembros.",
-            "Grupos · 15 diputados o 10 senadores como mínimos ordinarios. Desde la XVI legislatura, vía alternativa del Congreso con al menos **5 escaños** y media del **10 %** de votos válidos donde obtuvo representación o **3 %** nacional."
+            "La Mesa dirige cada Cámara y los grupos organizan su actividad.",
+            "Mesa · **9** en el Congreso y **7** en el Senado; Diputación Permanente, al menos **21**.",
+            "Grupos · 15 diputados o 10 senadores; desde la XVI legislatura, alternativa de **5 escaños** y **10 %** de votos (o **3 %** nacional)."
           ]
         },
         {
           "title": "Confianza del Congreso",
           "lines": [
-            "**Investidura** · Absoluta o simple en segunda votación, 48 h después. **Cuestión de confianza** · Mayoría simple.",
-            "**Moción de censura** · Al menos 35 diputados y candidato alternativo. Se aprueba por mayoría absoluta (176 de 350)."
+            "Investidura, confianza y censura vinculan al Gobierno con el Congreso.",
+            "**Investidura** · Absoluta o simple en segunda votación (48 h). **Confianza** · Mayoría simple.",
+            "**Censura** · 35 diputados y candidato alternativo; mayoría absoluta (176 de 350)."
           ]
         },
         {
           "title": "Veto, enmiendas y ley orgánica",
           "lines": [
-            "El Senado dispone de **2 meses** desde la recepción, o **20 días naturales** en tramitación urgente.",
-            "Veto por mayoría absoluta del Senado. El Congreso lo levanta por absoluta o, pasados 2 meses desde el veto, por simple. Decide las enmiendas por simple.",
-            "Ley orgánica · Mayoría absoluta del Congreso en la votación final del conjunto."
+            "El Senado puede frenar un proyecto, pero el Congreso tiene la última palabra.",
+            "Senado · **2 meses** (20 días si urgente); veta por absoluta, el Congreso lo levanta por absoluta o, tras 2 meses, por simple.",
+            "Ley orgánica · Mayoría absoluta del Congreso en la votación final."
           ]
         },
         {
           "title": "Iniciativa y normas del Gobierno",
           "lines": [
-            "Proyecto de ley del Gobierno. Iniciativa popular con **500.000 firmas acreditadas** y materias excluidas.",
-            "Decreto-ley · Extraordinaria y urgente necesidad. El Congreso lo convalida o deroga en **30 días** desde su promulgación.",
-            "Decreto legislativo · Delegación de las Cortes mediante ley de bases para texto articulado o ley ordinaria para texto refundido."
+            "El Gobierno dispone de normas con rango de ley además del proyecto ordinario.",
+            "Proyecto de ley del Gobierno; iniciativa popular con **500.000 firmas** y materias excluidas.",
+            "Decreto-ley · Urgente necesidad, convalidado o derogado en **30 días**. Decreto legislativo · bases (texto articulado) u ordinaria (refundido)."
           ]
         },
         {
           "title": "Reforma ordinaria (art. 167)",
           "lines": [
-            "**3/5 de cada Cámara**. Si persiste el desacuerdo tras la comisión paritaria, cabe aprobación por **2/3 del Congreso** con mayoría absoluta del Senado.",
-            "Referéndum si lo pide **1/10** de cualquier Cámara en los **15 días** siguientes a la aprobación."
+            "Procedimiento general de reforma constitucional, sin disolución de Cámaras.",
+            "**3/5 de cada Cámara**, o **2/3 del Congreso** con absoluta del Senado si hay desacuerdo tras comisión paritaria.",
+            "Referéndum si lo pide **1/10** de alguna Cámara en **15 días**."
           ]
         },
         {
           "title": "Reforma agravada (art. 168)",
           "lines": [
-            "Revisión total o reforma parcial de los arts. **1–9, 15–29 o 56–65**.",
-            "**2/3 de cada Cámara**, disolución, ratificación por las nuevas Cámaras y aprobación del texto por **2/3 de cada una**. Referéndum obligatorio."
+            "Procedimiento reforzado para el núcleo más sensible de la Constitución.",
+            "Revisión total o parcial de los arts. **1–9, 15–29 o 56–65**.",
+            "**2/3 de cada Cámara**, disolución, ratificación por las nuevas Cámaras y **2/3** de cada una; referéndum obligatorio."
           ]
         }
       ]
@@ -71,48 +77,49 @@
         {
           "title": "Tribunal Constitucional (art. 159)",
           "lines": [
-            "El Rey nombra a **12 magistrados**. Proponen 4 el Congreso y 4 el Senado, por 3/5 cada Cámara, 2 el Gobierno y 2 el CGPJ.",
-            "Juristas de reconocida competencia con **más de 15 años** de ejercicio. Mandato de **9 años** con renovación por tercios cada **3**.",
-            "Pleno de 12, dos Salas de 6 y Secciones de 3. La presidencia se elige por el Pleno y la nombra el Rey por 3 años."
+            "El TC es el intérprete supremo de la Constitución.",
+            "El Rey nombra a **12 magistrados**: 4 el Congreso y 4 el Senado (3/5 cada Cámara), 2 el Gobierno y 2 el CGPJ.",
+            "Juristas con **más de 15 años** de ejercicio; mandato de **9 años**, renovado por tercios cada **3**. Pleno de 12, dos Salas de 6 y Secciones de 3; la presidencia la nombra el Rey por 3 años."
           ]
         },
         {
           "title": "Recurso y cuestión de inconstitucionalidad",
           "lines": [
-            "Recurso directo contra norma con rango de ley. **3 meses** desde su publicación. **9 meses** para el presidente del Gobierno o el ejecutivo autonómico si se cumplen los requisitos del art. 33.2 LOTC.",
-            "Legitimados: presidente del Gobierno, Defensor, 50 diputados, 50 senadores y órganos autonómicos en los términos del art. 32 LOTC.",
-            "Cuestión planteada por un juez o tribunal si la validez de la norma aplicable determina el fallo. Se suspende el proceso de origen."
+            "Son las dos vías para controlar la constitucionalidad de una norma con rango de ley.",
+            "Recurso directo · **3 meses** desde la publicación (**9 meses** para el presidente del Gobierno o el ejecutivo autonómico, art. 33.2 LOTC).",
+            "Legitimados: presidente del Gobierno, Defensor, 50 diputados, 50 senadores y órganos autonómicos (art. 32 LOTC). Cuestión: la plantea un juez si la validez de la norma determina el fallo, y suspende el proceso."
           ]
         },
         {
           "title": "Amparo (arts. 42–44 LOTC)",
           "lines": [
+            "Protege frente a vulneraciones concretas de derechos fundamentales.",
             "Acto parlamentario sin valor de ley: **3 meses** desde su firmeza.",
-            "Actuación administrativa: **20 días**. Actuación judicial: **30 días**. Ambos desde la notificación de la resolución judicial correspondiente.",
-            "La demanda debe justificar la **especial trascendencia constitucional**."
+            "Administrativa: **20 días**. Judicial: **30 días**, ambos desde la notificación. Exige justificar la **especial trascendencia constitucional**."
           ]
         },
         {
           "title": "Controles previos y conflictos",
           "lines": [
-            "Estatutos: **3 días** desde la publicación del texto aprobado en el BOCG. El recurso suspende los trámites posteriores.",
-            "Tratados: control antes del consentimiento del Estado. Si hay contradicción con la CE, se requiere revisión constitucional.",
-            "Conflictos de competencia territoriales o de atribuciones entre órganos constitucionales. Si el Gobierno invoca el art. 161.2 CE, el TC ratifica o levanta la suspensión en **5 meses** como máximo."
+            "El TC también actúa antes de que una norma entre en vigor o ante conflictos entre órganos.",
+            "Estatutos: **3 días** desde la publicación del texto en el BOCG; el recurso suspende los trámites.",
+            "Tratados: control antes del consentimiento del Estado. Conflictos entre órganos o territorios: si el Gobierno invoca el art. 161.2 CE, el TC resuelve la suspensión en **5 meses** como máximo."
           ]
         },
         {
           "title": "Elección del Defensor del Pueblo",
           "lines": [
-            "Alto comisionado de las Cortes por **5 años**. Elección inicial por **3/5 del Congreso** y ratificación por **3/5 del Senado** en un máximo de 20 días.",
-            "En propuestas sucesivas se mantienen los 3/5 en el Congreso y basta la mayoría absoluta en el Senado. Ambos presidentes acreditan el nombramiento."
+            "El Defensor es el alto comisionado de las Cortes para la defensa de los derechos.",
+            "Elección inicial por **3/5 del Congreso** y ratificación por **3/5 del Senado**, en un máximo de 20 días (mandato de **5 años**).",
+            "En propuestas sucesivas se mantienen los 3/5 del Congreso y basta la absoluta en el Senado."
           ]
         },
         {
           "title": "Quejas, investigación y efectos",
           "lines": [
-            "Investiga de oficio o por queja. La queja es gratuita y se presenta en **1 año** desde que se conocen los hechos. La queja deja correr los plazos de recurso.",
-            "Puede recomendar y sugerir medidas sin anular actos. Las actuaciones del art. 30.1 LODP requieren respuesta escrita en **1 mes**.",
-            "Puede interponer recurso de inconstitucionalidad y de amparo."
+            "Su actuación es de supervisión: investiga y recomienda, pero no anula actos.",
+            "Investiga de oficio o por queja gratuita, presentada en **1 año** desde los hechos; no interrumpe los plazos de recurso.",
+            "Puede recomendar sin anular actos; las actuaciones del art. 30.1 LODP exigen respuesta en **1 mes**. Puede interponer recurso de inconstitucionalidad y amparo."
           ]
         }
       ]

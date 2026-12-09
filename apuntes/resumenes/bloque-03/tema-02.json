@@ -8,6 +8,7 @@
         {
           "title": "Algoritmo y programa",
           "lines": [
+            "Distinguir ambos conceptos evita confundir el diseño de la solución con su codificación en un lenguaje concreto.",
             "Un algoritmo es un procedimiento definido y finito; el programa lo expresa en un lenguaje y un entorno concretos.",
             "Compilación, interpretación y JIT son estrategias de implementación, no categorías excluyentes de lenguajes."
           ]
@@ -15,6 +16,7 @@
         {
           "title": "Tipos y representación",
           "lines": [
+            "La representación interna de cada tipo determina su rango, su precisión y los errores posibles al operar con él.",
             "Entero con signo de n bits en complemento a dos: de −2ⁿ⁻¹ a 2ⁿ⁻¹−1.",
             "Los reales de coma flotante pueden introducir redondeo; no se presupone que una igualdad decimal sea exacta.",
             "Un carácter, un punto de código y un byte no son lo mismo."
@@ -23,6 +25,7 @@
         {
           "title": "Operadores y expresiones",
           "lines": [
+            "Conocer precedencia, asociatividad y cortocircuito evita errores sutiles al leer o escribir expresiones compuestas.",
             "Precedencia agrupa operadores; asociatividad desambigua operadores del mismo nivel; no equivalen al orden de evaluación.",
             "En cortocircuito AND no evalúa el segundo operando si el primero es falso; OR no lo evalúa si el primero es verdadero.",
             "Paréntesis cuando la agrupación no sea evidente."
@@ -31,6 +34,7 @@
         {
           "title": "Selección y bucles",
           "lines": [
+            "Cada estructura de control decide cuándo y cuántas veces se ejecuta un bloque, clave para trazar el flujo del programa.",
             "if/else decide entre caminos; switch analiza alternativas según el lenguaje.",
             "Mientras: prueba previa, puede ejecutar 0 veces. Repetir: prueba posterior, ejecuta al menos una vez.",
             "Para: recorrido controlado. Revisa inicio, condición y actualización."
@@ -39,6 +43,7 @@
         {
           "title": "Parámetros y alcance",
           "lines": [
+            "El mecanismo de paso de parámetros explica por qué unas modificaciones persisten tras la llamada y otras no.",
             "Por valor: se copia el valor; en Java se copia también el valor de una referencia, no el objeto.",
             "Reasignar esa copia no cambia la variable original, pero modificar el objeto compartido sí puede verse fuera.",
             "Alcance: dónde es visible el nombre. Vida: cuánto existe su almacenamiento."
@@ -47,6 +52,7 @@
         {
           "title": "Recursión",
           "lines": [
+            "Una función recursiva resuelve el problema delegando en una versión más pequeña de sí misma hasta llegar al caso base.",
             "Define caso base y un paso que se acerque a él. Las llamadas pendientes suelen ocupar pila.",
             "Factorial: 0! = 1; n! = n × (n−1)!, para n≥1. Iterar puede evitar la pila de llamadas."
           ]
@@ -59,6 +65,7 @@
         {
           "title": "Arrays y registros",
           "lines": [
+            "Elegir array o registro depende de si los datos son homogéneos e indexables o heterogéneos y nombrados por campo.",
             "Un array agrupa elementos indexados; un registro combina campos, que pueden ser de tipos distintos.",
             "Con índice inicial 0, un array con n posiciones abarca 0..n−1.",
             "Inserción o borrado intermedio en un array compacto suele desplazar elementos."
@@ -67,6 +74,7 @@
         {
           "title": "Recorridos y costes",
           "lines": [
+            "Contar cuántas veces se ejecuta cada instrucción permite estimar el coste de un recorrido antes de programarlo.",
             "Busca invariantes: qué es cierto antes y después de cada iteración.",
             "Dos bucles completos anidados de n pasos → Θ(n²); dos recorridos consecutivos de n pasos → Θ(n).",
             "En matrices, distingue filas y columnas y sus respectivos límites."
@@ -75,6 +83,7 @@
         {
           "title": "Búsqueda",
           "lines": [
+            "El orden previo de los datos es la condición que permite aplicar búsqueda binaria en lugar de lineal.",
             "Lineal: no exige ordenar; peor caso Θ(n). Binaria: exige orden, y reduce a la mitad el tramo activo.",
             "Con accesos por índice de coste constante, la binaria tiene peor caso Θ(log n)."
           ]
@@ -82,6 +91,7 @@
         {
           "title": "Ordenación",
           "lines": [
+            "No existe un único algoritmo óptimo: la elección depende del tamaño de los datos, su orden previo y los recursos disponibles.",
             "Estable: conserva el orden relativo entre elementos con clave igual. En el sitio: poca memoria auxiliar.",
             "Inserción directa aprovecha entradas casi ordenadas; mezcla combina sublistas ordenadas.",
             "Evalúa tiempo, memoria y estabilidad por separado."
@@ -90,6 +100,7 @@
         {
           "title": "Estructuras frecuentes",
           "lines": [
+            "Elegir la estructura adecuada (pila, cola, hash o árbol) condiciona directamente el coste de las operaciones del algoritmo.",
             "Pila LIFO: último en entrar, primero en salir. Cola FIFO: respeta llegadas.",
             "Hash: asigna cubeta y resuelve colisiones. Árbol: organiza jerárquicamente.",
             "BFS usa cola; DFS usa pila o recursión."
@@ -98,6 +109,7 @@
         {
           "title": "De enunciado a programa",
           "lines": [
+            "Analizar el enunciado antes de codificar evita errores de interpretación y facilita detectar los casos límite.",
             "Define entradas, salidas, precondiciones y postcondiciones; separa validación, cálculo y presentación.",
             "Prueba el vacío, el mínimo, el máximo y los índices de frontera.",
             "Dibuja una tabla de variables si la pregunta pide la traza."

@@ -8,6 +8,7 @@
         {
           "title": "Conceptos que no son sinónimos",
           "lines": [
+            "Distinguir estos términos evita confundir obligaciones legales de accesibilidad con buenas prácticas de usabilidad.",
             "Accesibilidad: reducir barreras de uso. Usabilidad: lograr objetivos con eficacia, eficiencia y satisfacción.",
             "Diseño universal: diseñar desde el principio para el máximo número de personas, sin excluir productos de apoyo."
           ]
@@ -15,6 +16,7 @@
         {
           "title": "Normativa y estándar",
           "lines": [
+            "El marco legal fija obligaciones del sector público, mientras el estándar técnico define cómo cumplirlas.",
             "RD 1112/2018: accesibilidad de sitios web y apps móviles del sector público, con ámbito y excepciones propios.",
             "EN 301 549 incluye requisitos TIC adicionales a WCAG. Una versión técnica nueva no sustituye automáticamente la referencia armonizada."
           ]
@@ -22,6 +24,7 @@
         {
           "title": "Obligaciones y evaluación",
           "lines": [
+            "El RD 1112/2018 exige publicar y mantener una declaración de accesibilidad verificable mediante evaluación periódica.",
             "Declara el grado de conformidad, los contenidos no accesibles y el mecanismo de comunicación según el régimen aplicable.",
             "Combina herramientas automáticas con comprobación manual de teclado, foco, ampliación y tecnologías de apoyo."
           ]
@@ -29,6 +32,7 @@
         {
           "title": "WCAG: POUR",
           "lines": [
+            "WCAG organiza sus criterios de éxito en cuatro principios que estructuran toda evaluación de accesibilidad web.",
             "Perceptible, Operable, Comprensible, Robusto. Los niveles A, AA y AAA son acumulativos.",
             "A/AA cubren medidas como texto alternativo, navegación por teclado e identificación de errores, según el criterio."
           ]
@@ -36,6 +40,7 @@
         {
           "title": "HTML semántico y ARIA",
           "lines": [
+            "La implementación técnica concreta aplica los principios POUR mediante marcado correcto en el código fuente.",
             "Prefiere controles nativos; ARIA comunica nombre, rol o estado cuando hace falta, no implementa por sí sola el comportamiento.",
             "Etiqueta campos. No uses solo color para comunicar errores. Mantén orden y foco visibles."
           ]
@@ -43,6 +48,7 @@
         {
           "title": "Usabilidad práctica",
           "lines": [
+            "Aplica heurísticas de usabilidad que complementan la accesibilidad técnica para que el sistema sea realmente utilizable.",
             "Visibilidad del estado, lenguaje familiar, consistencia y prevención de errores.",
             "Invisibilidad del foco o navegación rota no se resuelven cambiando colores.",
             "Evalúa con tareas reales y usuarios, además de revisión heurística."
@@ -56,6 +62,7 @@
         {
           "title": "Confidencialidad, integridad y disponibilidad",
           "lines": [
+            "Estas tres propiedades forman la base de cualquier política de seguridad de la información aplicada al puesto y al desarrollo.",
             "Confidencialidad: acceso solo autorizado. Integridad: cambios autorizados y datos correctos. Disponibilidad: servicio accesible cuando se necesita.",
             "Cifrado protege datos; una copia probada ayuda a recuperarlos. Un control no sustituye al otro."
           ]
@@ -63,6 +70,7 @@
         {
           "title": "Puesto de usuario",
           "lines": [
+            "El puesto final es el perímetro más expuesto: su configuración segura reduce el impacto de incidentes en toda la organización.",
             "Parches, protección del endpoint, bloqueo de sesión y privilegio mínimo.",
             "MFA combina factores distintos; dos contraseñas siguen siendo el mismo tipo de factor.",
             "Copias y pruebas de restauración reducen el impacto de incidentes."
@@ -71,6 +79,7 @@
         {
           "title": "Diseño seguro",
           "lines": [
+            "La seguridad debe incorporarse desde las fases iniciales del desarrollo, no añadirse al final como un parche.",
             "Introduce requisitos de seguridad desde el análisis: activos, amenazas y controles.",
             "Defiende por capas y trata la entrada externa como no confiable.",
             "ENS: integra requisitos y evaluación según el sistema y sus riesgos."
@@ -79,6 +88,7 @@
         {
           "title": "Datos y autorización",
           "lines": [
+            "El manejo de datos y el control de acceso son los puntos donde más vulnerabilidades surgen si no se validan en el servidor.",
             "Parametriza consultas; codifica salidas según el contexto.",
             "Autenticar la identidad no autoriza el acceso a todos los recursos: comprueba permisos en el servidor para cada operación.",
             "Protege secretos y evita información sensible en registros."
@@ -87,6 +97,7 @@
         {
           "title": "Sesiones y dependencias",
           "lines": [
+            "La gestión de sesiones y de librerías de terceros amplía la superficie de ataque más allá del propio código.",
             "Usa cookies con atributos adecuados y protege operaciones con estado frente a solicitudes cruzadas.",
             "Inventaría, actualiza y verifica dependencias; retira las que no sean necesarias."
           ]
@@ -94,6 +105,7 @@
         {
           "title": "Pruebas complementarias",
           "lines": [
+            "Combinar distintas técnicas de prueba cubre fases y ángulos que una sola herramienta no detecta por sí sola.",
             "SAST analiza el código sin ejecutar la aplicación; DAST observa la aplicación en ejecución; SCA revisa componentes de terceros.",
             "Los hallazgos necesitan interpretación y corrección: pasar una herramienta no demuestra ausencia de fallos."
           ]

@@ -8,6 +8,7 @@
         {
           "title": "Configurar la red",
           "lines": [
+            "El equipo obtiene de forma automática la configuración de red necesaria para comunicarse sin ajustes manuales.",
             "DHCPv4: Discover → Offer → Request → ACK; servidor UDP 67 y cliente UDP 68.",
             "Relay permite alcanzar al servidor desde otra red.",
             "DNS resuelve nombres; el gateway permite salir de la subred."
@@ -16,6 +17,7 @@
         {
           "title": "DNS y tiempo",
           "lines": [
+            "DNS traduce nombres a direcciones; mantener la hora sincronizada es clave para validar certificados y registros.",
             "A/AAAA: IPv4/IPv6; CNAME: alias; PTR: resolución inversa; MX: servidor de correo.",
             "AXFR: transferencia completa de zona; IXFR: incremental.",
             "DNS usa UDP y TCP 53; NTP utiliza habitualmente UDP 123."
@@ -24,6 +26,7 @@
         {
           "title": "Identidad y directorio",
           "lines": [
+            "El directorio centraliza identidades y recursos de dominio, usando protocolos específicos para localizar y autenticar.",
             "AD DS organiza dominios en árboles y bosques; el bosque es frontera de seguridad.",
             "Kerberos autentica con tickets; LDAP accede al directorio; DNS localiza servicios.",
             "SSSD integra en Linux identidades de fuentes remotas; DN identifica una entrada LDAP."
@@ -32,6 +35,7 @@
         {
           "title": "AAA y acceso a la red",
           "lines": [
+            "El modelo AAA controla quién entra a la red y qué puede hacer, apoyándose en protocolos de autenticación de puerto.",
             "AAA: autenticación, autorización y registro de actividad.",
             "802.1X: suplicante, autenticador y servidor de autenticación; suele emplear RADIUS.",
             "TACACS+ usa normalmente TCP 49 y se emplea para administración de equipos."
@@ -40,6 +44,7 @@
         {
           "title": "Dispositivos y gestión",
           "lines": [
+            "Protocolos que permiten descubrir equipos vecinos y administrar la configuración de red de forma estructurada.",
             "LLDP descubre vecinos directos; las VLAN separan dominios de difusión.",
             "NETCONF y RESTCONF permiten administrar equipos mediante interfaces estructuradas."
           ]
@@ -52,6 +57,7 @@
         {
           "title": "SNMP y herramientas",
           "lines": [
+            "SNMP permite consultar y recibir alertas de equipos de red de forma remota y estandarizada.",
             "Gestor consulta al agente en UDP 161; recibe notificaciones habitualmente en UDP 162.",
             "MIB describe objetos gestionados; OID identifica cada objeto.",
             "SNMPv3 puede aportar autenticación y privacidad."
@@ -60,6 +66,7 @@
         {
           "title": "Medición y control",
           "lines": [
+            "Controlar el tráfico según prioridad evita que unos flujos degraden el servicio de otros.",
             "QoS prioriza tráfico según la política configurada.",
             "Shaping retiene tráfico para suavizar la tasa; policing limita sin ese búfer, normalmente descartando o remarcando."
           ]
@@ -67,6 +74,7 @@
         {
           "title": "Operaciones SNMP",
           "lines": [
+            "Comandos y versiones de **SNMP** que determinan cómo se consultan los datos y con qué seguridad.",
             "GET consulta; GETNEXT recorre sucesores; GETBULK recupera datos en lotes.",
             "SNMPv1 y v2c usan comunidades; v3 admite autenticación y privacidad."
           ]
@@ -74,6 +82,7 @@
         {
           "title": "Eventos, flujos y paquetes",
           "lines": [
+            "Fuentes complementarias de información para detectar y analizar incidencias en la red.",
             "Syslog recoge eventos. NetFlow e IPFIX resumen flujos. Una captura permite inspeccionar paquetes.",
             "Comprueba latencia, pérdidas y errores de interfaz antes de atribuir el fallo a una aplicación."
           ]
@@ -81,6 +90,7 @@
         {
           "title": "Mantenimiento y continuidad",
           "lines": [
+            "Prácticas que facilitan la recuperación ante fallos y un diagnóstico sistemático de averías.",
             "Inventario, copia de configuración y control de cambios ayudan a revertir problemas.",
             "El diagnóstico sigue el recorrido: enlace, dirección y rutas, DNS, puerto y servicio."
           ]

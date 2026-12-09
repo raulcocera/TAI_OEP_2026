@@ -8,6 +8,7 @@
         {
           "title": "Cuatro ideas de POO",
           "lines": [
+            "Son los cuatro pilares que sustentan todo diseño orientado a objetos y justifican el resto de conceptos del tema.",
             "Abstracción: qué interesa representar. Encapsulación: proteger estado e invariantes.",
             "Herencia: especialización de tipos. Polimorfismo: distintas implementaciones bajo un contrato común."
           ]
@@ -15,6 +16,7 @@
         {
           "title": "Clase, objeto y referencia",
           "lines": [
+            "Distinguir estos tres términos evita confundir el tipo, la instancia concreta y el modo de acceder a ella.",
             "Clase: tipo o molde. Objeto: instancia con identidad y estado. Referencia: permite acceder al objeto.",
             "Copiar una referencia no crea una nueva instancia. Un miembro estático pertenece a la clase."
           ]
@@ -22,6 +24,7 @@
         {
           "title": "Sobrecarga frente a sobrescritura",
           "lines": [
+            "Son dos mecanismos distintos para variar el comportamiento de un método, fuente habitual de confusión en examen.",
             "Sobrecarga: mismo nombre, distinta lista de parámetros; la firma aplicable se selecciona según el lenguaje.",
             "Sobrescritura: una subclase da otra implementación a un método heredado; despacho dinámico para métodos de instancia que lo admiten.",
             "Ocultar un miembro estático no es sobrescribirlo."
@@ -30,6 +33,7 @@
         {
           "title": "Relaciones UML",
           "lines": [
+            "El diagrama de clases expresa cada vínculo entre tipos con una notación gráfica propia que hay que reconocer.",
             "Generalización: línea continua y triángulo hueco hacia el tipo general.",
             "Realización: línea discontinua y triángulo hueco hacia la interfaz.",
             "Dependencia: flecha discontinua hacia el proveedor. Asociación: línea entre los tipos."
@@ -38,6 +42,7 @@
         {
           "title": "Multiplicidad y rombos",
           "lines": [
+            "Precisa la asociación indicando cuántas instancias participan y si la parte puede existir sin el todo.",
             "El extremo junto a B dice cuántas B se asocian a una A. Se leen ambos extremos.",
             "Agregación: rombo hueco en el todo. Composición: rombo lleno en el todo, con pertenencia fuerte de la parte."
           ]
@@ -45,6 +50,7 @@
         {
           "title": "Diseño de clases",
           "lines": [
+            "Son los criterios prácticos para estructurar clases antes de aplicar SOLID o un patrón concreto.",
             "Alta cohesión y bajo acoplamiento. Composición y delegación ayudan cuando no hay un «es un» sustituible.",
             "Programar contra una interfaz e inyectar dependencias separa contrato y construcción."
           ]
@@ -57,6 +63,7 @@
         {
           "title": "SOLID",
           "lines": [
+            "Conjunto de cinco principios de diseño orientado a objetos para lograr código mantenible y extensible.",
             "S: una razón principal de cambio. O: abierto a extensión, cerrado a modificación.",
             "L: sustituye subtipos sin romper el contrato. I: interfaces ajustadas al cliente.",
             "D: depende de abstracciones, no de detalles concretos."
@@ -65,6 +72,7 @@
         {
           "title": "Diagramas estructurales",
           "lines": [
+            "Representan la organización estática del sistema, en contraste con los diagramas de comportamiento.",
             "Clases: tipos y relaciones; objetos: instancias y vínculos en un momento.",
             "Paquetes: organización. Componentes: módulos e interfaces. Despliegue: nodos y artefactos desplegados."
           ]
@@ -72,6 +80,7 @@
         {
           "title": "Diagramas de comportamiento",
           "lines": [
+            "Modelan la dinámica del sistema: qué hacen los actores y cómo interactúan los objetos en el tiempo.",
             "Caso de uso: actor y objetivo. Actividad: flujo y decisiones. Estado: estados, eventos y transiciones.",
             "Secuencia: mensajes en orden temporal y líneas de vida; alt para alternativas y loop para repetición."
           ]
@@ -79,6 +88,7 @@
         {
           "title": "Creacionales",
           "lines": [
+            "Patrones de diseño (Gang of Four) que abstraen el proceso de instanciación de objetos.",
             "Factory Method delega la creación en subclases; Abstract Factory crea familias compatibles.",
             "Builder construye paso a paso; Prototype copia un prototipo; Singleton controla una instancia."
           ]
@@ -86,6 +96,7 @@
         {
           "title": "Estructurales",
           "lines": [
+            "Patrones GoF que combinan clases y objetos para formar estructuras más flexibles.",
             "Adapter traduce interfaces. Facade simplifica un subsistema. Decorator añade conducta envolviendo el objeto.",
             "Proxy controla acceso. Composite trata partes y conjuntos mediante una interfaz común."
           ]
@@ -93,6 +104,7 @@
         {
           "title": "Comportamiento",
           "lines": [
+            "Patrones GoF centrados en cómo se comunican y reparten responsabilidades los objetos en tiempo de ejecución.",
             "Strategy intercambia algoritmos. State cambia la conducta según el estado. Observer notifica suscriptores.",
             "Command encapsula una petición. Memento conserva un estado recuperable.",
             "En examen, identifica la intención, no solo el parecido del diagrama."

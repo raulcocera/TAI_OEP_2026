@@ -8,6 +8,7 @@
         {
           "title": "Java y Jakarta EE",
           "lines": [
+            "Java combina lenguaje y plataforma de ejecución; Jakarta EE es la continuación de Java EE para aplicaciones empresariales.",
             "JDK: desarrollo; JVM: ejecución de bytecode. Java SE aporta lenguaje y bibliotecas de base; Jakarta EE añade especificaciones empresariales.",
             "Desde Jakarta EE 9, las API de la plataforma usan jakarta.* en lugar de javax.*; no todo javax.* pertenece a Jakarta EE."
           ]
@@ -15,6 +16,7 @@
         {
           "title": "Contenedores e inyección",
           "lines": [
+            "El contenedor de aplicaciones aporta infraestructura común para que los componentes empresariales no la implementen cada uno.",
             "El contenedor gestiona ciclo de vida, seguridad, inyección y transacciones según el componente.",
             "CDI: beans, ámbitos y calificadores. EJB: componentes con servicios empresariales; no equivale a un JavaBean."
           ]
@@ -22,6 +24,7 @@
         {
           "title": "Web e interfaces",
           "lines": [
+            "Cada tecnología cubre una capa distinta de la aplicación web, desde la petición HTTP hasta la interfaz de usuario.",
             "Servlet atiende peticiones; filtro intercepta la cadena; JSP genera vistas; Faces ofrece componentes de interfaz.",
             "Jakarta REST publica recursos HTTP; JavaFX y Swing se usan para escritorio."
           ]
@@ -29,6 +32,7 @@
         {
           "title": "Acceso a datos",
           "lines": [
+            "Java ofrece acceso directo mediante JDBC y acceso orientado a objetos mediante Jakarta Persistence sobre esa misma base.",
             "JDBC usa conexiones y sentencias SQL; PreparedStatement parametriza valores.",
             "Jakarta Persistence mapea entidades y relaciones. Hibernate ORM es una implementación, no la especificación.",
             "JPQL consulta sobre entidades y atributos, no sobre nombres de tablas como SQL."
@@ -37,6 +41,7 @@
         {
           "title": "Estado y transacciones",
           "lines": [
+            "El ciclo de vida de una entidad y la demarcación transaccional determinan cuándo se sincronizan los cambios con la base de datos.",
             "Una entidad puede ser nueva, gestionada, separada o eliminada. merge devuelve una instancia gestionada; no vuelve gestionado el objeto separado original.",
             "REQUIRED participa en una transacción existente o inicia una; REQUIRES_NEW suspende la existente si la hay."
           ]
@@ -44,6 +49,7 @@
         {
           "title": "Relaciones, seguridad y mensajes",
           "lines": [
+            "Jakarta EE añade anotaciones para modelar relaciones entre entidades, controlar el acceso por roles y comunicar componentes de forma asíncrona.",
             "@ManyToOne identifica el lado de muchos a uno; mappedBy señala el lado inverso en una relación bidireccional.",
             "@Version facilita el bloqueo optimista. @RolesAllowed controla roles.",
             "Jakarta Messaging distingue cola punto a punto y tema de publicación/suscripción."
@@ -57,6 +63,7 @@
         {
           "title": "Plataforma",
           "lines": [
+            "El CLR es el equivalente funcional de la JVM en .NET: ejecuta código gestionado compilado a lenguaje intermedio.",
             "CLR ejecuta código gestionado; el compilador puede generar CIL en ensamblados.",
             ".NET SDK: herramientas; NuGet: paquetes; MSBuild: construcción.",
             "Distingue .NET moderno de .NET Framework y sus tecnologías históricas."
@@ -65,6 +72,7 @@
         {
           "title": "Servidor e interfaces",
           "lines": [
+            "ASP.NET Core es el marco web de .NET y admite varios estilos de interfaz según el tipo de aplicación.",
             "ASP.NET Core usa una canalización de middleware y admite MVC, Razor Pages, Web API y Minimal APIs.",
             "Blazor crea interfaces web con componentes; Windows Forms y WPF son de escritorio; .NET MAUI es multiplataforma."
           ]
@@ -72,6 +80,7 @@
         {
           "title": "Inyección y ámbitos",
           "lines": [
+            "El contenedor de inyección de dependencias de .NET gestiona el tiempo de vida de los servicios según su ámbito declarado.",
             "Transient: nueva instancia por resolución; scoped: por ámbito, normalmente petición; singleton: compartida.",
             "No captures un scoped directamente en un singleton.",
             "No ejecutes operaciones simultáneas sobre el mismo DbContext."
@@ -80,6 +89,7 @@
         {
           "title": "Acceso a datos",
           "lines": [
+            ".NET ofrece acceso directo mediante ADO.NET y acceso orientado a objetos mediante EF Core sobre esa misma base.",
             "ADO.NET permite acceso directo con conexión, comando, lector o adaptador.",
             "EF Core añade ORM, mapeo, seguimiento y migraciones; LINQ se traduce cuando lo admite el proveedor."
           ]
@@ -87,6 +97,7 @@
         {
           "title": "Seguimiento y concurrencia",
           "lines": [
+            "EF Core controla qué entidades sigue y detecta conflictos de concurrencia antes de persistir los cambios.",
             "AsNoTracking evita el seguimiento ordinario de las entidades devueltas por esa consulta.",
             "SaveChanges persiste cambios detectados; un conflicto al comparar un token de concurrencia puede causar DbUpdateConcurrencyException."
           ]
@@ -94,6 +105,7 @@
         {
           "title": "Correspondencias útiles",
           "lines": [
+            "Comparar Java EE y .NET por analogía ayuda a situar cada pieza, sin asumir que las API sean intercambiables.",
             "JVM ↔ CLR; JDBC ↔ ADO.NET; EntityManager ↔ DbContext: son analogías de función, no equivalencias de API.",
             "JPA es una especificación; EF Core es un ORM concreto.",
             "Autenticación comprueba la identidad; autorización comprueba permisos."

@@ -8,6 +8,7 @@
         {
           "title": "Riesgo y objetivos",
           "lines": [
+            "Toda medida de seguridad busca sostener estos tres pilares frente a amenazas que explotan vulnerabilidades.",
             "Confidencialidad: solo acceso autorizado; integridad: evitar alteración indebida; disponibilidad: servicio accesible.",
             "Amenaza puede aprovechar vulnerabilidad y causar impacto sobre un activo.",
             "Clasifica riesgo y aplica controles preventivos, de detección y de recuperación."
@@ -16,6 +17,7 @@
         {
           "title": "Control de accesos",
           "lines": [
+            "El acceso se gestiona en tres fases que conviene distinguir para aplicar el control correcto en cada una.",
             "Autenticar: comprobar identidad; autorizar: decidir acciones permitidas; auditar: registrar.",
             "Mínimo privilegio y separación de funciones limitan el daño.",
             "MFA exige factores de categorías distintas, no dos contraseñas."
@@ -24,6 +26,7 @@
         {
           "title": "Criptografía simétrica y asimétrica",
           "lines": [
+            "Son los dos enfoques de cifrado, con costes y usos distintos que a menudo se combinan.",
             "Simétrica: clave secreta compartida; AES cifra datos eficientemente.",
             "Asimétrica: par pública/privada; se usa para firma, establecimiento de claves o cifrado según el esquema.",
             "Cifrado híbrido combina establecimiento de clave y cifrado simétrico de los datos."
@@ -32,6 +35,7 @@
         {
           "title": "Hash, MAC y contraseñas",
           "lines": [
+            "Distintas funciones resuelven necesidades diferentes: verificar integridad, autenticidad o proteger credenciales.",
             "Hash: huella sin clave; no proporciona confidencialidad ni prueba quién la creó.",
             "HMAC usa una clave compartida para autenticidad e integridad.",
             "Para contraseñas, función de derivación con sal única y coste; no basta con un hash rápido."
@@ -40,6 +44,7 @@
         {
           "title": "Firma y certificados",
           "lines": [
+            "La firma digital usa criptografía asimétrica para garantizar que un documento no se ha alterado y quién lo emitió.",
             "Se firma con la privada y se verifica con la pública; protege integridad y autenticidad, no confidencialidad.",
             "X.509 vincula una clave a una identidad; comprueba cadena, fechas y uso.",
             "CRL y OCSP informan de revocación; el sello de tiempo acredita una referencia temporal."
@@ -48,6 +53,7 @@
         {
           "title": "Amenazas y prioridades",
           "lines": [
+            "Varios catálogos ayudan a identificar y priorizar qué vulnerabilidad corregir primero.",
             "CVE identifica vulnerabilidades; CWE clasifica debilidades; CVSS puntúa gravedad.",
             "El orden de corrección también depende de exposición, explotación y valor del activo.",
             "Respaldo probado, parches y segmentación reducen impacto potencial."
@@ -61,6 +67,7 @@
         {
           "title": "CPD y redundancia",
           "lines": [
+            "La disponibilidad del CPD se sostiene duplicando alimentación y clasificando su nivel de tolerancia a fallos.",
             "SAI sostiene temporalmente el suministro; grupo electrógeno aporta autonomía más larga.",
             "A/B separa rutas de alimentación; N+1 añade un componente de reserva.",
             "Tier III: mantenible concurrentemente; Tier IV: tolerante a fallos según su alcance."
@@ -69,6 +76,7 @@
         {
           "title": "Entorno y accesos",
           "lines": [
+            "El CPD también se protege físicamente, controlando quién entra y cómo se gestiona el ambiente interior.",
             "Control de acceso físico por zonas; registra visitas y protege racks.",
             "Pasillos frío/caliente ordenan flujos de aire; controla temperatura y humedad.",
             "Detección, alarma y extinción apropiadas reducen impacto ambiental."
@@ -77,6 +85,7 @@
         {
           "title": "Eficiencia y continuidad",
           "lines": [
+            "PUE mide cuánta energía del CPD se destina realmente a equipos de TI frente al total consumido.",
             "PUE = energía total del CPD / energía de TI en el mismo periodo.",
             "PUE más próximo a 1 indica menor sobrecarga energética relativa.",
             "Redundancia sin pruebas ni procedimientos no garantiza continuidad."
@@ -85,6 +94,7 @@
         {
           "title": "Protocolos y acceso remoto",
           "lines": [
+            "Cifrar el canal de administración remota evita exponer credenciales y comandos en claro por la red.",
             "TLS protege comunicaciones en tránsito; SSH protege administración remota.",
             "RDP ofrece escritorio remoto; limita exposición y aplica MFA, control de acceso y registro.",
             "La protección del canal no valida por sí sola el estado del equipo remoto."
@@ -93,6 +103,7 @@
         {
           "title": "Tipos y respuesta",
           "lines": [
+            "Distinguir el tipo de evento guía qué procedimiento de gestión de incidentes se activa.",
             "Incidente: interrupción o degradación; problema: causa subyacente; petición: solicitud de servicio.",
             "Detectar y analizar → contener → erradicar → recuperar → aprender.",
             "Conserva evidencias, documenta decisiones y comunica según el procedimiento."
@@ -101,6 +112,7 @@
         {
           "title": "Seguridad operativa",
           "lines": [
+            "Herramientas que centralizan la detección y automatizan la respuesta ante eventos de seguridad.",
             "SIEM reúne y correlaciona eventos; SOAR coordina y automatiza respuestas.",
             "EDR aporta detección y acciones en equipos; no sustituye un procedimiento de respuesta.",
             "Protege y comprueba copias antes de una recuperación."

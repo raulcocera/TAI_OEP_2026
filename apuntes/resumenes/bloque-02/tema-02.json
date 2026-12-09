@@ -8,6 +8,7 @@
         {
           "title": "Interfaz, conector y protocolo",
           "lines": [
+            "Distinguir estos tres niveles evita confundir un enchufe físico con las prestaciones reales que ofrece.",
             "El conector define la forma; la interfaz, el enlace; el protocolo, las reglas de intercambio.",
             "USB-C no garantiza USB4, vídeo ni una potencia concreta. Dependen de puerto, cable y equipo."
           ]
@@ -15,6 +16,7 @@
         {
           "title": "Gestión de dispositivos",
           "lines": [
+            "El sistema operativo necesita un **driver** para cada controlador y mecanismos que amortigüen diferencias de ritmo entre dispositivos.",
             "Controlador físico: electrónica. Driver: software del sistema operativo.",
             "Búfer absorbe diferencias de ritmo; caché reutiliza datos; spool encola trabajos.",
             "Plug and Play detecta y configura; puede requerir un driver compatible."
@@ -23,6 +25,7 @@
         {
           "title": "Impresión",
           "lines": [
+            "Cada tecnología de impresión sigue un proceso distinto y se mide con parámetros propios de calidad y velocidad.",
             "Láser: carga, exposición, revelado, transferencia y fijación con calor/presión.",
             "Inyección: tinta. Impacto: permite formularios multicopia.",
             "ppp mide resolución; ppm, velocidad. PCL y PostScript describen páginas; IPP permite imprimir en red."
@@ -31,6 +34,7 @@
         {
           "title": "HDD frente a SSD",
           "lines": [
+            "Comparar ambas tecnologías de almacenamiento ayuda a elegir y a diagnosticar su rendimiento y desgaste.",
             "HDD: búsqueda mecánica, latencia rotacional y transferencia; a 6 000 rpm, latencia media ideal de 5 ms.",
             "SSD: NAND, controlador y FTL; TRIM indica bloques lógicos que ya no se usan.",
             "TBW y DWPD expresan resistencia de escritura; SMART ayuda a diagnosticar."
@@ -39,6 +43,7 @@
         {
           "title": "Interfaces y organización",
           "lines": [
+            "El formato físico, la tabla de particiones y el sistema de archivos son capas independientes que organizan un disco.",
             "M.2 nombra el formato, no garantiza el protocolo; NVMe suele usar PCIe.",
             "Partición, volumen y sistema de archivos son conceptos distintos.",
             "MBR con sectores de 512 B y 32 bits direcciona hasta 2 TiB; GPT evita esa limitación clásica."
@@ -47,6 +52,7 @@
         {
           "title": "Local o compartido",
           "lines": [
+            "El almacenamiento puede conectarse directamente a un equipo o compartirse en red según el nivel de acceso requerido.",
             "DAS: conexión directa; NAS: archivos (SMB/NFS); SAN: bloques (p. ej., iSCSI).",
             "Cinta: acceso secuencial; flash y disco permiten acceso directo por bloques."
           ]
@@ -59,6 +65,7 @@
         {
           "title": "RAID de un vistazo",
           "lines": [
+            "**RAID** combina varios discos para ganar rendimiento o tolerancia a fallos a costa de capacidad útil.",
             "Con n discos equivalentes de capacidad C: RAID 0 = nC, sin tolerancia; RAID 1 (espejo completo) = C.",
             "RAID 5 = (n − 1)C, tolera 1 fallo; RAID 6 = (n − 2)C, tolera 2.",
             "RAID 10 por parejas = nC/2: admite varios fallos si no se pierde una pareja completa."
@@ -67,6 +74,7 @@
         {
           "title": "Reconstrucción",
           "lines": [
+            "Cuando falla un disco de un RAID con paridad, los datos restantes permiten recalcular lo perdido.",
             "Paridad simple: XOR. Si se pierde B y quedan A y P, B = A XOR P.",
             "Hot spare: disco de reserva; hot swap: sustitución en caliente.",
             "RAID no sustituye la copia de seguridad."
@@ -75,6 +83,7 @@
         {
           "title": "Pantallas",
           "lines": [
+            "Varias magnitudes y tecnologías determinan la calidad de imagen de una pantalla y conviene no confundirlas.",
             "Densidad (PPI) = diagonal en píxeles ÷ diagonal en pulgadas. Hz mide refresco, no tiempo de respuesta.",
             "1080p: progresivo; 1080i: entrelazado. LCD usa retroiluminación; OLED es autoemisivo.",
             "VGA es analógico; HDMI y DisplayPort, digitales."
@@ -83,6 +92,7 @@
         {
           "title": "Escaneado",
           "lines": [
+            "La resolución de escaneo fija el tamaño del archivo resultante y el detalle real que puede capturarse.",
             "Píxeles por eje = pulgadas × ppp. Tamaño sin compresión, cabeceras ni relleno = píxeles × bits/píxel ÷ 8.",
             "Duplicar los ppp en ambos ejes cuadruplica el tamaño a igual profundidad.",
             "ADF alimenta hojas; dúplex captura caras; OCR obtiene texto a partir de imagen."
@@ -91,6 +101,7 @@
         {
           "title": "Formatos y captura",
           "lines": [
+            "Elegir el formato de imagen adecuado depende de si se prioriza tamaño reducido o fidelidad sin pérdida.",
             "JPEG habitual comprime con pérdida; PNG sin pérdida; TIFF se usa en flujos de archivo.",
             "Resolución interpolada no recupera detalle óptico.",
             "Una pantalla táctil añade entrada a la visualización."
@@ -99,6 +110,7 @@
         {
           "title": "Videoconferencia",
           "lines": [
+            "La videoconferencia combina hardware de captura con protocolos de red que condicionan la calidad percibida.",
             "Cámara, micrófono, altavoces y códec. La cancelación de eco evita recapturar el audio reproducido.",
             "RTP transporta medios; RTCP informa de la sesión; WebRTC integra comunicación en tiempo real.",
             "Importan latencia, pérdidas y fluctuación del retardo."

@@ -8,6 +8,7 @@
         {
           "title": "Cada tecnología tiene su función",
           "lines": [
+            "Una aplicación web combina marcado, estilo y comportamiento, con modelos distintos de generar las páginas.",
             "HTML estructura y semántica; CSS presentación; JavaScript comportamiento.",
             "SSR genera HTML en servidor; CSR construye interfaz en cliente; SSG genera antes de servir."
           ]
@@ -15,6 +16,7 @@
         {
           "title": "Semántica y formularios",
           "lines": [
+            "El uso correcto de elementos semánticos y formularios condiciona accesibilidad y envío correcto de datos.",
             "Usa elementos según su función: button para acciones, a para enlaces, label para identificar campos.",
             "Los controles admitidos se envían según name; id no lo sustituye.",
             "GET suele transmitir parámetros en la URL; POST puede llevar datos en el cuerpo. Valida en servidor."
@@ -23,6 +25,7 @@
         {
           "title": "Selector y cascada",
           "lines": [
+            "CSS decide qué regla se aplica mediante selectores, pseudoclases/pseudoelementos y el orden de la cascada.",
             "Pseudoclase: condición o estado, como :focus. Pseudoelemento: parte generada o seleccionada, como ::before.",
             "La cascada considera origen e importancia, capas y especificidad, entre otros factores; no gana siempre la última regla."
           ]
@@ -30,6 +33,7 @@
         {
           "title": "Caja y posición",
           "lines": [
+            "El modelo de caja y las propiedades de posicionamiento determinan tamaño y ubicación de cada elemento.",
             "Contenido + padding + borde + margen. content-box aplica width al contenido; border-box incluye relleno y borde.",
             "relative conserva sitio en el flujo; absolute se posiciona respecto a su bloque contenedor; fixed suele usar la ventana."
           ]
@@ -37,6 +41,7 @@
         {
           "title": "Flexbox, Grid y responsive",
           "lines": [
+            "Estos mecanismos de CSS permiten distribuir el contenido y adaptarlo a distintos tamaños de pantalla.",
             "Flexbox es principalmente unidimensional; Grid coordina filas y columnas.",
             "Usa media queries y unidades flexibles; comprueba el reflujo y no dependas solo de tamaños fijos."
           ]
@@ -44,6 +49,7 @@
         {
           "title": "Navegador e interacción",
           "lines": [
+            "El navegador representa el documento como DOM y gestiona el flujo de eventos que dispara la interacción del usuario.",
             "DOM: árbol de nodos del documento. Los eventos pasan por captura, objetivo y, cuando procede, propagación ascendente.",
             "preventDefault cancela la acción predeterminada si el evento es cancelable y el listener no es pasivo. stopPropagation frena la propagación."
           ]
@@ -56,6 +62,7 @@
         {
           "title": "XML y espacios de nombres",
           "lines": [
+            "XML es la base de numerosos formatos de intercambio de datos, con reglas de corrección y de nombrado propias.",
             "Bien formado: una raíz, etiquetas correctamente anidadas y atributos entrecomillados. Válido: además satisface el esquema aplicable.",
             "El namespace por defecto afecta a elementos sin prefijo, no a atributos sin prefijo."
           ]
@@ -63,6 +70,7 @@
         {
           "title": "DTD frente a XSD",
           "lines": [
+            "DTD y XSD son dos mecanismos alternativos para definir el esquema que valida un documento XML.",
             "DTD declara estructura y entidades; XSD expresa tipos, restricciones, cardinalidad y namespaces.",
             "XSD usa sintaxis XML; válida no significa necesariamente bien diseñada o segura para uso externo."
           ]
@@ -70,6 +78,7 @@
         {
           "title": "XPath, XSLT y XQuery",
           "lines": [
+            "Estas tecnologías asociadas a XML permiten localizar, transformar y consultar contenido de documentos XML.",
             "XPath localiza nodos o calcula valores; XSLT transforma mediante plantillas; XQuery consulta y genera resultados XML.",
             "/ inicia una ruta absoluta; // busca descendencia según el contexto. En XPath 1.0, las posiciones se cuentan desde 1."
           ]
@@ -77,6 +86,7 @@
         {
           "title": "JavaScript esencial",
           "lines": [
+            "JavaScript aporta el comportamiento del cliente y conviene conocer su declaración de variables, comparación y arrays.",
             "let y const tienen alcance de bloque; const impide reasignar, no vuelve inmutable el objeto.",
             "=== compara sin conversión implícita de tipo. map transforma; filter selecciona; reduce acumula."
           ]
@@ -84,6 +94,7 @@
         {
           "title": "Asincronía y red",
           "lines": [
+            "El cliente se comunica con el servidor sin recargar la página mediante mecanismos asíncronos como Fetch y AJAX.",
             "Promise representa un resultado futuro; async/await simplifica su consumo.",
             "Fetch normalmente no rechaza la promesa por un 404: comprueba response.ok o status.",
             "AJAX no exige XML ni recargar toda la página."
@@ -92,6 +103,7 @@
         {
           "title": "Servidor y acceso a datos",
           "lines": [
+            "El servidor es responsable último de la seguridad y la persistencia, pues el cliente no es de confianza.",
             "El servidor aplica acceso, validación y persistencia. PHP puede acceder a bases de datos mediante PDO y consultas parametrizadas.",
             "Serializa formatos según contrato y escapa la salida según el contexto.",
             "Las comprobaciones del navegador mejoran la experiencia, no sustituyen controles del servidor."

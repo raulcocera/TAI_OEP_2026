@@ -4,8 +4,6 @@
 
 ## 1. Instrumentos de acceso electrónico
 
-Los <u>instrumentos de acceso electrónico</u> permiten a las personas obtener información, identificarse, realizar trámites y consultar sus relaciones con las Administraciones Públicas.
-
 ### 1.1. Marco normativo
 
 | Norma | Materia |
@@ -13,8 +11,7 @@ Los <u>instrumentos de acceso electrónico</u> permiten a las personas obtener i
 | Ley 39/2015 (LPAC) | Derechos, asistencia, identificación, firma, representación y registros. |
 | Ley 40/2015 (LRJSP) | Sedes y portales, identificación administrativa, actuación automatizada e intercambio electrónico. |
 | RD 203/2021 | Reglamento de actuación y funcionamiento del sector público por medios electrónicos. |
-| RD 1118/2024 | Estatuto de la Agencia Estatal de Administración Digital. |
-| RD 1125/2024 | Organización y gobernanza de la Administración digital del Estado. |
+| RD 1118/2024 y RD 1125/2024 | Estatuto de la Agencia Estatal de Administración Digital y organización de la Administración digital del Estado. |
 | RD 4/2010 y RD 311/2022 | Esquemas nacionales de Interoperabilidad (ENI) y Seguridad (ENS). |
 | RD 1112/2018 | Accesibilidad de sitios web y aplicaciones móviles del sector público. |
 | Reglamento (UE) 910/2014 (eIDAS), modificado por el Reglamento (UE) 2024/1183 | Identificación electrónica y servicios de confianza. |
@@ -29,27 +26,23 @@ Las Administraciones prestan asistencia para facilitar el acceso a los servicios
 | Presencial | Oficinas de asistencia y atención al público. |
 | Portales de internet y sedes electrónicas | Información y acceso a servicios por internet. |
 | Redes sociales | Información, orientación y comunicación institucional. |
-| Telefónico | Información y asistencia a distancia; teléfono 060 en el ámbito estatal. |
-| Correo electrónico | Consultas y orientación, sin que constituya por sí solo un registro administrativo. |
+| Telefónico | Información y asistencia a distancia. El número general de la Administración General del Estado (AGE) es el 060. |
+| Correo electrónico | Consultas y orientación. |
 | Otros canales | Los que se establezcan conforme a la normativa de asistencia electrónica. |
 
-La Red 060 articula la atención multicanal a través del teléfono 060, los servicios electrónicos de información administrativa y las oficinas de atención integradas. Su finalidad es facilitar el acceso a servicios e información de las Administraciones participantes.
-
-El canal de asistencia no modifica la obligación de relacionarse electrónicamente cuando resulte exigible.
+La atención 060 combina el teléfono, los servicios electrónicos de información y las oficinas integradas. La asistencia facilita el uso de los medios electrónicos en los supuestos del art. 12 LPAC.
 
 ### 1.3. Portales de internet (art. 39 LRJSP y arts. 5–6 RD 203/2021)
 
 Un <u>portal de internet</u> es un punto de acceso electrónico de titularidad pública que permite consultar información y, cuando exista, acceder a la sede electrónica correspondiente.
 
-En el sector público estatal, la creación y supresión de portales se formaliza por el órgano competente conforme al art. 6 del RD 203/2021. Los portales deben garantizar la accesibilidad y adoptar las medidas de seguridad correspondientes. El dominio de los portales del ámbito estatal incluirá, con las excepciones previstas en el reglamento, la terminación gob.es.
+En la AGE, el portal se crea o suprime por orden de la persona titular del ministerio o por resolución de la persona titular del órgano superior. En los organismos y entidades de derecho público estatales corresponde a su Presidencia o Dirección. El acto de creación identifica la dirección con dominio `.gob.es`, el ámbito y la finalidad. El portal debe estar referenciado en el PAGe de la AGE (art. 6 RD 203/2021).
 
 ## 2. Sedes electrónicas y puntos de acceso
 
 ### 2.1. Sede electrónica (art. 38 LRJSP y art. 9 RD 203/2021)
 
-La <u>sede electrónica</u> es la dirección electrónica de una Administración, organismo público o entidad de derecho público para el ejercicio de sus competencias. Su definición figura en el **art. 38 de la Ley 40/2015**.
-
-El portal informa y puede dirigir a la sede; la sede es la dirección en la que se ofrecen los trámites con las garantías propias de este instrumento. Por ejemplo, un portal puede explicar cómo presentar una solicitud y enlazar con el registro de la sede para presentarla. El titular responde de la integridad, veracidad y actualización de la información y los servicios de su competencia.
+La <u>sede electrónica</u> es la dirección electrónica de titularidad pública desde la que se realizan actuaciones y trámites para el ejercicio de sus competencias. Su titular responde de la integridad, veracidad y actualización de la información y los servicios de su competencia (art. 38 LRJSP y art. 12 RD 203/2021).
 
 Su establecimiento se rige por los principios de transparencia, publicidad, responsabilidad, calidad, seguridad, disponibilidad, accesibilidad, neutralidad e interoperabilidad. La sede debe utilizar certificados cualificados de autenticación de sitios web o medios equivalentes para identificarse y garantizar una comunicación segura.
 
@@ -57,11 +50,9 @@ Su establecimiento se rige por los principios de transparencia, publicidad, resp
 
 Una sede electrónica asociada se vincula a otra sede por razones técnicas u organizativas y tiene la condición de sede a todos los efectos.
 
-El acto de creación o supresión de una sede o sede asociada se publica en el diario oficial correspondiente y en el directorio del Punto de Acceso General electrónico (PAGe).
+El acto de creación o supresión se publica en el boletín oficial correspondiente y en el directorio del Punto de Acceso General electrónico (PAGe). Para las entidades locales se publica en el boletín provincial.
 
-En el ámbito estatal, su creación o supresión se realiza mediante orden del titular del departamento competente o resolución del titular de la presidencia o dirección del organismo o entidad competente, con los informes previos favorables exigidos por el reglamento.
-
-El acto de creación identifica el ámbito, las direcciones, la titularidad y los órganos gestores. Si el enlace lleva a una sede de titularidad distinta, el titular de la sede de destino responde de sus propios contenidos y servicios. El titular de la primera sede debe actuar con diligencia (art. 12).
+La creación o supresión de una sede asociada a la sede del PAGe de la AGE se formaliza mediante orden de la persona titular del departamento competente. En los organismos y entidades de derecho público estatales, se formaliza mediante resolución de su Presidencia o Dirección. Se exigen informes previos favorables en los supuestos del art. 10.3. El acto de creación identifica el ámbito, las direcciones, la titularidad y los órganos gestores. Si una sede enlaza a otra, el titular de la sede enlazada responde de sus contenidos y el de la primera debe actuar con diligencia al incorporar el enlace (art. 12).
 
 ### 2.3. Contenido y servicios mínimos (art. 11 RD 203/2021)
 
@@ -73,7 +64,7 @@ El acto de creación identifica el ámbito, las direcciones, la titularidad y lo
 - Normativa del registro, fecha y hora oficial y calendario de días inhábiles.
 - Incidencias técnicas y ampliaciones de plazo acordadas.
 - Relación actualizada de trámites, procedimientos y servicios.
-- Relación de actuaciones automatizadas, con descripción de su funcionamiento, mecanismos de transparencia y rendición de cuentas y datos utilizados.
+- Relación de actuaciones automatizadas, con su diseño y funcionamiento, mecanismos de transparencia y rendición de cuentas y datos utilizados en la configuración y el aprendizaje.
 
 #### 2.3.2. Servicios mínimos (art. 11.2)
 
@@ -87,9 +78,7 @@ La sede mantiene actualizados los códigos identificativos de sus órganos, cent
 
 ### 2.4. Punto de Acceso General electrónico (art. 7 RD 203/2021)
 
-El <u>Punto de Acceso General electrónico</u> (PAGe) facilita el acceso a la información, los servicios y trámites de los órganos y organismos de cada Administración. Cada Administración dispone de su PAGe.
-
-El PAGe cuenta con una sede electrónica. En la Administración General del Estado (AGE) facilita el acceso al Registro Electrónico General, a los servicios de representación y a la Carpeta Ciudadana.
+Cada Administración dispone de un <u>Punto de Acceso General electrónico</u> (PAGe) con sede electrónica para facilitar el acceso a sus servicios, trámites e información. La sede del PAGe de la AGE da acceso al Registro Electrónico General, a los servicios de representación y a la Carpeta Ciudadana.
 
 | Elemento estatal | Dirección |
 | --- | --- |
@@ -99,11 +88,9 @@ El PAGe cuenta con una sede electrónica. En la Administración General del Esta
 
 ### 2.5. Carpeta Ciudadana (art. 8 RD 203/2021)
 
-La <u>Carpeta Ciudadana</u> es el área personalizada de acceso a las relaciones electrónicas de la persona interesada con el sector público estatal. Mi Carpeta Ciudadana integra, además, información y servicios de Administraciones adheridas.
+La <u>Carpeta Ciudadana</u> es el área personalizada de la persona interesada en su relación con el sector público estatal. Mi Carpeta Ciudadana agrega además datos de Administraciones integradas. Permite consultar expedientes, datos personales, citas, intercambios de datos y avisos, y obtener certificaciones y justificantes según el servicio. Para comparecer a una notificación pendiente, enlaza con la Dirección Electrónica Habilitada única (DEHú).
 
-Sus funciones comprenden la consulta de expedientes, datos personales, intercambios de datos disponibles, citas, avisos y notificaciones, así como la obtención de justificantes y certificados. Se accede mediante identificación electrónica, sin alta específica adicional, por el interesado o su representante en los supuestos habilitados.
-
-La Carpeta Ciudadana reúne información de otros sistemas. No sustituye a los registros, los expedientes originales ni la Dirección Electrónica Habilitada única (DEHú).
+Se accede mediante identificación electrónica sin alta adicional en la Carpeta. El art. 8.1 permite el acceso al interesado, a su representante legal y a quien tenga inscrito un poder general para actuar ante cualquier Administración, conforme al art. 6.4.a LPAC.
 
 ### 2.6. Accesibilidad de los servicios electrónicos (RD 1112/2018)
 
@@ -123,7 +110,7 @@ Los requisitos técnicos se apoyan en las normas europeas armonizadas aplicables
 
 El Reglamento (UE) 2018/1724 establece una pasarela digital única para facilitar el acceso a información, procedimientos y servicios de asistencia en el mercado interior de la Unión Europea. Su portal de entrada es [Your Europe](https://europa.eu/youreurope/).
 
-El sistema técnico de solo una vez (OOTS, Once-Only Technical System) facilita el intercambio transfronterizo de pruebas documentales entre autoridades competentes en los procedimientos previstos por el reglamento.
+El <u>sistema técnico de solo una vez</u> (OOTS, <i>Once-Only Technical System</i>) facilita el intercambio transfronterizo de pruebas entre autoridades competentes en los procedimientos previstos. Como regla general, el usuario solicita el intercambio de forma expresa y puede revisar las pruebas antes de decidir si las utiliza (art. 14 del Reglamento y Reglamento de Ejecución (UE) 2022/1463).
 
 ## 3. Identificación, autenticación y firma
 
@@ -137,7 +124,7 @@ El sistema técnico de solo una vez (OOTS, Once-Only Technical System) facilita 
 | Firma electrónica | Acreditar la voluntad del firmante y vincularlo a los datos firmados. |
 | Sello electrónico | Acreditar el origen y la integridad de datos de una persona jurídica o entidad. |
 
-El uso de una contraseña o código temporal no equivale por sí solo a una firma cualificada.
+El art. 9.2 LPAC admite sistemas basados en certificados cualificados de firma o sello. También permite otros sistemas, como los de clave concertada, con registro previo de usuario y comunicación a la Administración estatal en los términos del precepto. El art. 11 LPAC regula cuándo basta con identificarse y cuándo se requiere firmar. El régimen de la firma se desarrolla en el [tema 6](tema-06.md).
 
 ### 3.2. Factores y niveles de autenticación
 
@@ -147,26 +134,24 @@ El uso de una contraseña o código temporal no equivale por sí solo a una firm
 | Posesión: algo que se tiene | Tarjeta criptográfica, dispositivo móvil o token. |
 | Inherencia: algo que se es | Huella dactilar u otro rasgo biométrico. |
 
-La autenticación multifactor combina factores de naturaleza diferente. Una contraseña y un segundo PIN memorizado pertenecen ambos al factor de conocimiento, por lo que su combinación no constituye por sí sola autenticación multifactor. Una contraseña y una tarjeta criptográfica cuya posesión se acredita combinan, en cambio, conocimiento y posesión.
+La <u>autenticación multifactor</u> combina factores de naturaleza distinta. Una contraseña y una tarjeta criptográfica cuya posesión se acredita combinan conocimiento y posesión. Una contraseña y un PIN memorizado son dos credenciales del mismo tipo.
 
-El marco eIDAS distingue niveles de seguridad **bajo, sustancial y alto** para los sistemas de identificación electrónica notificados. El nivel de seguridad del sistema, el método de registro de la identidad y la clase de firma electrónica son conceptos distintos.
+eIDAS distingue tres niveles de seguridad para los sistemas de identificación electrónica notificados: **bajo, sustancial y alto**. El nivel eIDAS expresa la confianza ofrecida por el medio de identificación. En Cl@ve, el nivel de registro depende de cómo se acreditó inicialmente la identidad.
 
 ### 3.3. Plataforma Cl@ve
 
-<u>Cl@ve</u> es un sistema común de identificación electrónica para acceder a servicios de las Administraciones Públicas mediante mecanismos concertados y certificados electrónicos, evitando disponer de credenciales diferentes para cada organismo.
-
-Cl@ve devuelve al servicio administrativo el resultado de autenticación; la autorización del trámite corresponde a dicho servicio.
+<u>Cl@ve</u> ofrece una pasarela común de identificación y autenticación para servicios de las Administraciones Públicas. Devuelve al servicio el resultado de la autenticación. La aplicación que gestiona el trámite comprueba si el usuario está autorizado a realizarlo.
 
 | Modalidad | Funcionamiento |
 | --- | --- |
 | Cl@ve Móvil | Confirmación de una solicitud de autenticación en la aplicación Cl@ve mediante QR o petición al teléfono; puede ofrecer PIN por SMS como alternativa. |
 | Cl@ve Permanente | Usuario y contraseña de duración limitada, destinada a accesos habituales. En modalidad reforzada añade un código de un solo uso (OTP). |
-| Certificado electrónico y DNIe | Identificación mediante certificados y claves del titular, sin depender de credenciales concertadas de Cl@ve. |
+| Certificado electrónico y DNIe | Identificación mediante los certificados y claves del titular. |
 | Nodo eIDAS | Reconocimiento de sistemas de identificación electrónica notificados por otros Estados miembros. |
 
 Autentica es el servicio de autenticación e inicio de sesión único (SSO) para aplicaciones internas de las Administraciones; Cl@ve se dirige principalmente a la ciudadanía.
 
-El nodo eIDAS español implementa el reconocimiento transfronterizo mediante intercambio de mensajes SAML 2.0 (Security Assertion Markup Language), conforme a las especificaciones técnicas europeas. Las Administraciones integran este acceso a través del sistema Cl@ve; no es un servicio de validación de firmas como @firma.
+Las Administraciones españolas pueden integrar el nodo eIDAS a través de Cl@ve. El nodo intercambia mensajes mediante SAML 2.0 (<i>Security Assertion Markup Language</i>) conforme a las especificaciones europeas.
 
 ### 3.4. Registro y Cl@ve Firma
 
@@ -179,7 +164,7 @@ El alta en Cl@ve vincula la identidad de la persona con sus datos de contacto. S
 
 El registro básico no permite acceder a **Cl@ve Firma** ni a los servicios que exigen registro avanzado.
 
-Cl@ve Firma proporciona firma electrónica centralizada mediante certificados del ciudadano y custodia remota de las claves en el sistema correspondiente. Requiere registro avanzado, activación de Cl@ve Permanente y autenticación reforzada, además de las restantes condiciones de emisión y uso. La firma no requiere instalar el certificado de firma en cada equipo del usuario.
+Cl@ve Firma utiliza un certificado centralizado del ciudadano con custodia remota de sus claves. Exige registro avanzado y autenticación reforzada. En el procedimiento con Cl@ve Permanente se usa la credencial activada y un código de un solo uso. La firma se genera en el servicio remoto en trámites que lo integran.
 
 ### 3.5. Identificación y autenticación de las Administraciones (arts. 40–45 LRJSP y arts. 15–28 RD 203/2021)
 
@@ -191,7 +176,7 @@ Cl@ve Firma proporciona firma electrónica centralizada mediante certificados de
 | Certificado de empleado público | Identificación y firma del empleado en el ejercicio de sus funciones. |
 | Entornos cerrados de comunicación | Intercambio entre participantes previamente identificados conforme a reglas establecidas. |
 
-El certificado de sede no se utiliza para firmar actos administrativos. El CSV debe ser único por documento, estar vinculado a él y permitir su cotejo durante el plazo establecido; puede complementarse con un sello electrónico para facilitar la validación independiente de la sede. En los supuestos legalmente justificados pueden utilizarse certificados de empleado público con número de identificación profesional, preservando la posibilidad de identificar al firmante por los órganos legitimados.
+El CSV debe ser único por documento y permitir comprobar su origen e integridad en sede. En el ámbito estatal, el plazo de verificación del CSV en actuaciones automatizadas es de al menos **5 años**, salvo que la normativa especial fije uno superior. Después se solicita la verificación al órgano emisor (art. 21 RD 203/2021). Un sello electrónico añadido puede facilitar la verificación fuera de la sede. Cuando la ley lo justifica, el certificado de empleado público puede incorporar un número de identificación profesional y los órganos legitimados conservan la capacidad de identificar al firmante.
 
 ### 3.6. Servicios de firma y validación
 
@@ -201,7 +186,7 @@ El certificado de sede no se utiliza para firmar actos administrativos. El CSV d
 | AutoFirma | Aplicación cliente que permite firmar documentos desde el equipo del usuario con certificados disponibles. |
 | VALIDe | Servicio web de comprobación de certificados, firmas y certificados de sede, entre otras funciones. |
 | Portafirmas | Gestión de circuitos de firma, solicitudes, revisión y firma de documentos por los destinatarios autorizados. |
-| FIRe | Servicio de integración de la firma electrónica en aplicaciones, con modalidades de firma local y en servidor cuando proceda. |
+| FIRe | Componente de integración en aplicaciones de firma local y en la nube, incluida Cl@ve Firma. |
 | TS@ | Plataforma de sellado de tiempo que permite acreditar la existencia de datos en un instante determinado. |
 | Integr@ | Componentes y bibliotecas para integrar servicios de validación y firma en aplicaciones. |
 | eVisor | Generación de representaciones PDF, copias auténticas e informes de firma según su configuración. |
@@ -210,13 +195,14 @@ El certificado de sede no se utiliza para firmar actos administrativos. El CSV d
 
 ### 4.1. Gobernanza de la Administración digital
 
-El Real Decreto 1125/2024 regula la organización y los instrumentos operativos de la Administración Digital del Estado. Sustituye al Real Decreto 806/2014. El Real Decreto 1118/2024 aprueba el Estatuto de la **Agencia Estatal de Administración Digital (AEAD)**, sucesora de la Secretaría General de Administración Digital (SGAD). El Real Decreto 466/2026 separa en su estructura las direcciones de Ciberseguridad y de Tecnologías Disruptivas e Integridad de los Datos.
+La <u>Agencia Estatal de Administración Digital</u> (AEAD) está adscrita al Ministerio para la Transformación Digital y de la Función Pública a través de la Secretaría de Estado de Función Pública. Su Estatuto se aprobó por el RD 1118/2024. La Agencia sucede a la Secretaría General de Administración Digital (SGAD). Su estructura vigente incluye las direcciones de Administración Digital, de Prestación de Infraestructuras y Operaciones, de Ciberseguridad y de Tecnologías Disruptivas e Integridad de los Datos, además de la Secretaría General (art. 15 del Estatuto, modificado por el RD 466/2026).
 
 | Órgano | Función |
 | --- | --- |
 | Comisión de Estrategia TIC (CETIC) | Coordinación estratégica de las tecnologías de la información y las comunicaciones; declaración de servicios transversales y proyectos prioritarios. |
 | AEAD | Desarrollo, implantación y gestión de medios y servicios comunes dentro de sus competencias. |
-| Comisiones Ministeriales para la Administración Digital (CMAD) | Coordinación de la transformación digital en cada departamento. |
+| Comisiones Ministeriales de Administración Digital (CMAD) | Coordinación de la transformación digital en cada departamento. |
+| Comité de Dirección de las TIC | Órgano de apoyo presidido por la persona titular de la Dirección de la AEAD, con responsables de las unidades TIC. |
 | Unidades TIC | Implantación y gestión de soluciones y servicios tecnológicos en sus ámbitos. |
 | Comisión Sectorial de Administración Electrónica (CSAE) | Cooperación técnica entre AGE, comunidades autónomas y entidades locales en administración electrónica (DA 9.ª Ley 40/2015). |
 
@@ -224,9 +210,9 @@ La Estrategia TIC se aprueba por el Gobierno a iniciativa de la CETIC y a propue
 
 ### 4.2. Medios y servicios comunes y transversales (art. 9 RD 1125/2024)
 
-Un <u>servicio común</u> ofrece funcionalidades reutilizables a varias unidades. La CETIC puede declararlo transversal, a propuesta del Consejo Rector de la AEAD, atendiendo a su utilidad estratégica y económica y a la existencia de necesidades comunes. El uso de los servicios declarados transversales es **obligatorio y sustitutivo** de los particulares en el ámbito correspondiente. Los anteriores servicios declarados compartidos pasan a denominarse transversales (DA 1.ª).
+Un <u>servicio común</u> ofrece funcionalidades que pueden compartir varias unidades. La CETIC puede declararlo <u>transversal</u> a propuesta del Consejo Rector de la AEAD, tras analizar su valor estratégico y sus efectos económicos. Su uso es **obligatorio y sustitutivo** del servicio particular en el ámbito correspondiente. La CETIC puede excepcionarlo por razones económicas, técnicas o de oportunidad, a propuesta del mismo Consejo Rector. Los servicios antes declarados compartidos pasan a denominarse transversales (disposición adicional primera RD 1125/2024).
 
-La AEAD elabora el catálogo, que incluye los servicios transversales y otros medios comunes. La provisión corresponde a la Agencia o a los organismos competentes según el art. 9. La disposición adicional 2.ª exceptúa determinados servicios propios de ámbitos como defensa, seguridad pública, sistema tributario o Seguridad Social.
+La AEAD elabora el catálogo, que incluye los medios y servicios transversales y otros comunes cuya provisión compartida permite aprovechar economías de escala. La disposición adicional segunda excluye de la propuesta de declaración como transversales determinados servicios específicos, entre otros, los de defensa, seguridad pública, sistema tributario y aduanero, Seguridad Social y Sistema Nacional de Salud.
 
 | Familia de servicios | Ejemplos |
 | --- | --- |
@@ -234,15 +220,13 @@ La AEAD elabora el catálogo, que incluye los servicios transversales y otros me
 | Servicios administrativos | Atención multicanal, registro, notificaciones, identidad, firma y gestión documental. |
 | Gestión interna | Correo y colaboración, nómina, recursos humanos y gestión económico-presupuestaria. |
 
-El intercambio de datos y la reutilización tecnológica se regulan en los arts. 155 y 157–158 LRJSP.
-
 ### 4.3. Red SARA y conectividad europea
 
 La <u>Red SARA</u> (Sistemas de Aplicaciones y Redes para las Administraciones) es la infraestructura de comunicaciones que interconecta las redes de las Administraciones españolas y facilita el acceso a servicios comunes.
 
 La interconexión se articula mediante proveedores de acceso a Red SARA (PAS), puntos de presencia (PdP) y áreas de conexión (AC). Estas últimas actúan como zonas controladas de interconexión, con mecanismos de encaminamiento, filtrado y protección de las comunicaciones. La red permite el intercambio entre niveles administrativos y el acceso a infraestructuras europeas de comunicación, como TESTA (Trans-European Services for Telematics between Administrations).
 
-SARA proporciona la conectividad segura entre Administraciones. Sobre esta infraestructura operan servicios como SIR, destinado al intercambio de asientos registrales, y la PID, destinada a consultar o verificar datos. La red transporta las comunicaciones; los servicios determinan qué información se intercambia y con qué finalidad.
+Sobre SARA operan, entre otros, el Sistema de Interconexión de Registros (SIR) y la Plataforma de Intermediación de Datos (PID).
 
 ### 4.4. Hora oficial y sincronización (art. 15 ENI)
 
@@ -262,9 +246,7 @@ Los códigos DIR3 y SIA se utilizan en los intercambios y las estructuras docume
 
 ### 5.1. Registro Electrónico General de la AGE (REG-AGE)
 
-La Orden PCM/1382/2021 regula el Registro Electrónico General de la Administración General del Estado (REG-AGE). Se configura como el conjunto de asientos producidos por las aplicaciones de registro, las aplicaciones de procedimientos específicos y el servicio de presentación accesible desde la sede del PAGe.
-
-El servicio general de presentación recibe solicitudes, escritos y comunicaciones cuando no hay un cauce específico obligatorio. Emite un justificante. El intercambio de asientos entre registros se realiza mediante SIR.
+El Registro Electrónico General de la AGE (REG-AGE), regulado por la Orden PCM/1382/2021, reúne los asientos que generan las aplicaciones registrales, las de procedimientos específicos y el servicio general de presentación. Desde la sede del PAGe se accede al servicio general para presentar escritos cuando no hay un cauce específico obligatorio y obtener justificante.
 
 ### 5.2. Interconexión de registros y aplicaciones de registro
 
@@ -272,10 +254,8 @@ El servicio general de presentación recibe solicitudes, escritos y comunicacion
 | --- | --- |
 | SIR (Sistema de Interconexión de Registros) | Intercambio electrónico de asientos registrales y documentación entre oficinas y registros integrados. |
 | SICRES 4.0 | Norma técnica que define el modelo de datos utilizado para el intercambio de asientos. |
-| GEISER (Gestión Integral de Servicios de Registro) | Aplicación de gestión de entradas, salidas, oficinas de registro y distribución de asientos. |
-| ORVE (Oficina de Registro Virtual) | Solución de registro y digitalización de documentación para oficinas integradas, de implantación anterior a GEISER en numerosos ámbitos. |
-
-El intercambio emplea códigos DIR3 y evita el traslado físico de documentos digitalizados.
+| GEISER (Gestión Integrada de Servicios de Registro) | Aplicación que gestiona los asientos de entrada y salida de las oficinas y su recepción, remisión o reenvío en las unidades tramitadoras. |
+| ORVE (Oficina de Registro Virtual) | Aplicación en la nube para gestionar el libro de registro de las oficinas, digitalizar documentación e intercambiar asientos por SIR conforme a SICRES 4.0. |
 
 ### 5.3. Asistencia presencial y habilitación
 
@@ -291,13 +271,13 @@ El Registro Electrónico de Apoderamientos de la AGE (REA-AGE), regulado por la 
 | --- | --- |
 | Apodera | Gestión y consulta de poderes inscritos en el REA. |
 | Habilit@ | Gestión y consulta de habilitaciones del RFH. |
-| Representa | Comprobación de la representación mediante fuentes habilitadas, incluidos registros de apoderamientos y servicios de consulta de poderes notariales. |
+| Representa | Verificación de la habilitación de profesionales integrados en colectivos que pueden tramitar en nombre de personas físicas o jurídicas. |
 
 ## 6. Intermediación de datos y servicios de información
 
 ### 6.1. Plataforma de Intermediación de Datos (PID)
 
-La PID permite a un organismo consultar o verificar datos custodiados por otro organismo, evitando exigir al interesado documentos que ya obren en poder de las Administraciones en los términos del art. 28 LPAC.
+La <u>Plataforma de Intermediación de Datos</u> (PID) permite sustituir la aportación de documentos por la consulta o verificación de datos de otro organismo cuando existe habilitación para obtenerlos (art. 28 LPAC y art. 155 LRJSP).
 
 | Servicio o categoría de consulta | Organismo cedente |
 | --- | --- |
@@ -306,17 +286,15 @@ La PID permite a un organismo consultar o verificar datos custodiados por otro o
 | Titulaciones oficiales | Ministerio competente en educación o universidades, según el servicio. |
 | Residencia y empadronamiento | Instituto Nacional de Estadística (INE), según el servicio disponible. |
 
-La disponibilidad y la autorización se comprueban para cada servicio de datos.
-
 | Participante | Función |
 | --- | --- |
 | Cedente | Organismo titular de los datos que autoriza y proporciona su consulta. |
 | Cesionario | Organismo que necesita los datos para ejercer una competencia o tramitar un procedimiento. |
-| Emisor | Componente u organismo que presta materialmente el servicio de datos. |
-| Requirente | Componente u organismo que formula materialmente la petición. |
+| Emisor | Presta técnicamente el servicio de datos por cuenta del cedente. |
+| Requirente | Realiza técnicamente la consulta por cuenta del cesionario. |
 | Plataforma de intermediación | Canaliza las peticiones y respuestas y facilita controles y trazabilidad. |
 
-Las consultas deben estar amparadas por una finalidad y base jurídica legítimas, restringirse a los datos necesarios y dejar constancia de su utilización. La intermediación no implica acceso indiscriminado a las bases de datos de otro organismo.
+El organismo consulta los datos necesarios para una finalidad y un procedimiento autorizados, con controles de acceso y trazabilidad. El cedente y el cesionario pueden desempeñar también las funciones técnicas de emisor y requirente, respectivamente.
 
 **Intercambio de datos mediante la PID**
 
@@ -357,30 +335,24 @@ flowchart TD
 
 ### 6.2. SCSP y servicios de verificación y consulta
 
-SCSP (Sustitución de Certificados en Soporte Papel) es el conjunto de especificaciones que normaliza el intercambio de datos entre aplicaciones administrativas. Sus mensajes estructurados incluyen información común de la transmisión y datos específicos del servicio.
-
-La PID ofrece servicios de verificación y consulta, por ejemplo, de identidad, residencia, titulaciones, datos tributarios o situaciones de Seguridad Social, siempre dentro de las condiciones de acceso de cada servicio.
+<u>SCSP</u> (Sustitución de Certificados en Soporte Papel) normaliza el intercambio de datos entre aplicaciones administrativas. Sus mensajes XML incluyen datos comunes de la transmisión y datos específicos del servicio. Los componentes SCSPv3 permiten integrar consultas por servicios web. También hay herramientas de consulta para empleados autorizados.
 
 | Modalidad | Función |
 | --- | --- |
 | Verificación | Comprueba si un dato declarado coincide con el de la fuente. |
 | Consulta | Recupera datos o información disponible en la fuente autorizada. |
 
-El portfolio SCSPv3 aporta componentes de integración para organismos solicitantes y proveedores de datos. Las consultas se realizan mediante servicios web o herramientas de acceso para empleados autorizados. Corinto permite el envío seguro de comunicaciones entre organismos, no la consulta de datos.
-
 ## 7. Notificaciones y comunicaciones electrónicas
-
-### 7.1. Gestión, entrega y acceso a notificaciones
 
 | Elemento | Función |
 | --- | --- |
 | Organismo emisor | Dicta el acto y responde de su notificación. |
-| Notific@ | Gestiona y distribuye notificaciones y comunicaciones por los canales previstos; devuelve estados y evidencias al emisor. |
+| Notifica (Notific@) | Gestiona los envíos del emisor, los distribuye por los canales configurados y devuelve su estado y resultado. En la AGE actúa como punto de concentración para DEHú. |
 | Dirección Electrónica Habilitada única (DEHú) | Punto común de acceso a notificaciones y comunicaciones para destinatarios y representantes habilitados. |
 | Sede electrónica | Canal de comparecencia electrónica, cuando proceda. |
-| SIM (Sistema Integral de Mensajería) | Integra el envío de avisos por SMS y correo electrónico. El aviso no equivale a una notificación. |
+| SIM (Sistema Integral de Mensajería) | Integra el envío de mensajes por SMS, correo electrónico y avisos en aplicaciones. |
 
-El acceso a la [DEHú](https://dehu.redsara.es/) y los efectos jurídicos de la puesta a disposición, el acceso y el rechazo se rigen por el art. 43 LPAC.
+La comparecencia en sede o en [DEHú](https://dehu.redsara.es/) produce los efectos del art. 43 LPAC. El [apartado de notificaciones del tema 8](tema-08.md#3-notificaciones-electrónicas) desarrolla el acceso, el rechazo y el aviso.
 
 **Distribución de notificaciones mediante Notific@**
 
@@ -408,8 +380,10 @@ config:
 flowchart TD
     A["Organismo emisor"] --> N["Notific@<br/>Gestión y distribución"]
     N --> D["DEHú<br/>Puesta a disposición"]
+    N --> S["Sede electrónica<br/>Si está integrada"]
     N --> P["Canal postal<br/>Si procede"]
     D --> C["Destinatario<br/>o representante"]
+    S --> C
     P --> C
     N -.-> V["Aviso informativo<br/>SMS o correo"]
     V -.-> C
@@ -418,7 +392,7 @@ flowchart TD
     classDef categoria fill:#FFFFFF,stroke:#000000,color:#174A9C,stroke-width:1px,font-weight:bold;
     classDef detalle fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1px;
     class A principal;
-    class N,D,P categoria;
+    class N,D,S,P categoria;
     class C,V,E detalle;
     linkStyle default stroke:#000000,stroke-width:1px;
 ```
@@ -441,7 +415,7 @@ El gestor de expedientes de cada organismo mantiene la lógica del procedimiento
 | --- | --- |
 | FACe (Punto General de Entrada de Facturas Electrónicas) | Recepción y distribución de facturas electrónicas de proveedores a Administraciones adheridas. |
 | Cita previa | Reserva de atención en oficinas o servicios públicos que ofrecen esta funcionalidad. |
-| ACCEDA / Acceda2 | Solución común de sede electrónica, formularios y tramitación de expedientes; se integra con servicios de registro, firma, notificaciones y otros. |
+| ACCEDA / Acceda2 | Solución común de sede electrónica, formularios y tramitación de expedientes, integrable con registro, firma y notificaciones. |
 | Pasarela de pagos (PAGOS) | Integración del pago telemático de tasas en los procedimientos. |
 | IPS (Inscripción en Pruebas Selectivas) | Presentación de solicitudes de participación en procesos selectivos y pago de tasas cuando corresponda. |
 | SCCD (Servicio de Comunicación de Cambio de Domicilio) | Comunicación de cambios de domicilio a los organismos participantes. |
@@ -455,7 +429,7 @@ FACe utiliza, entre otros datos, los códigos DIR3 de oficina contable, órgano 
 
 El Centro de Transferencia de Tecnología (CTT) facilita la localización y reutilización de aplicaciones, componentes, documentación y proyectos tecnológicos de las Administraciones Públicas. Se relaciona con el directorio general de aplicaciones reutilizables regulado por el art. 158 LRJSP.
 
-La reutilización de aplicaciones públicas no es lo mismo que la reutilización de información del sector público (RISP), regulada principalmente por la Ley 37/2007. El portal [datos.gob.es](https://datos.gob.es/) facilita la localización de conjuntos de datos abiertos y su reutilización en las condiciones aplicables.
+El portal [datos.gob.es](https://datos.gob.es/) facilita localizar datos abiertos y consultar sus condiciones de reutilización conforme a la Ley 37/2007.
 
 ### 9.2. Portales, difusión y utilidades
 
@@ -473,6 +447,7 @@ La reutilización de aplicaciones públicas no es lo mismo que la reutilización
 | Servicio | Función |
 | --- | --- |
 | Correo.gob.es | Correo y agenda electrónica corporativos. |
+| Corinto | Intercambio seguro de correspondencia entre organismos. |
 | Reúnete | Reuniones virtuales y colaboración. |
 | CIRCABC | Plataforma de código abierto de la Comisión Europea para compartir documentos, información y recursos en espacios de trabajo colaborativos. |
 | Almacén | Intercambio de ficheros de gran tamaño. |
@@ -505,9 +480,10 @@ La reutilización de aplicaciones públicas no es lo mismo que la reutilización
 - [Reglamento (UE) 910/2014, eIDAS](https://eur-lex.europa.eu/eli/reg/2014/910/oj?locale=es).
 - [Reglamento (UE) 2024/1183, marco europeo de identidad digital](https://eur-lex.europa.eu/eli/reg/2024/1183/oj?locale=es).
 - [Reglamento (UE) 2018/1724, Pasarela Digital Única](https://eur-lex.europa.eu/eli/reg/2018/1724/oj?locale=es).
+- [Reglamento de Ejecución (UE) 2022/1463, sistema técnico de solo una vez](https://www.boe.es/buscar/doc.php?id=DOUE-L-2022-81303).
+- [Resolución de 28 de junio de 2012, NTI de protocolos de intermediación de datos](https://www.boe.es/buscar/act.php?id=BOE-A-2012-10049).
 - [Ley 37/2007, reutilización de la información del sector público](https://www.boe.es/eli/es/l/2007/11/16/37/con).
 - [Ley 25/2013, impulso de la factura electrónica](https://www.boe.es/eli/es/l/2013/12/27/25/con).
-- [Portal de Administración Electrónica](https://administracionelectronica.gob.es/).
 - [CTT — directorio de soluciones](https://administracionelectronica.gob.es/ctt/solucionesTodas.htm?verTodas=true).
 - [PAe — InSide y G-InSide](https://administracionelectronica.gob.es/ctt/inside/infoadicional).
 - [PAe — Acceda2](https://administracionelectronica.gob.es/estrategias/racionaliza-comparte/kit-subsecretaria/kit-subsecretaria/acceda2).
@@ -519,7 +495,12 @@ La reutilización de aplicaciones públicas no es lo mismo que la reutilización
 - [FACe](https://face.gob.es/).
 - [Portal de datos abiertos](https://datos.gob.es/).
 - [Portal de Administración Electrónica: nodo eIDAS español](https://administracionelectronica.gob.es/ctt/eidas/infoadicional).
-- [Observatorio de Administración Electrónica — Indicadores de intermediación](https://dataobsae.administracionelectronica.gob.es/cmobsae3/panel/Panel.action?request_locale=es&selectedScope=15).
+- [CTT — Red SARA](https://administracionelectronica.gob.es/ctt/redsara).
+- [CTT — GEISER](https://administracionelectronica.gob.es/ctt/geiser).
+- [CTT — ORVE](https://administracionelectronica.gob.es/ctt/orve).
+- [CTT — Representa](https://administracionelectronica.gob.es/ctt/representa).
+- [CTT — Plataforma de Intermediación de Datos](https://administracionelectronica.gob.es/ctt/svd).
+- [CTT — Notifica, descripción funcional](https://administracionelectronica.gob.es/ctt/notifica/infoadicional).
 - [Comisión Europea — CIRCABC](https://interoperable-europe.ec.europa.eu/interoperable-europe/circabc).
 - [Portal Cl@ve: niveles y modalidades de registro](https://clave.gob.es/registro/como-puedo-registrarme).
 - [Portal de Administración Electrónica: Sistema Integral de Mensajería](https://administracionelectronica.gob.es/ctt/sim).

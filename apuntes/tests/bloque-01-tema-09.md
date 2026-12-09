@@ -39,7 +39,7 @@
 - c) El proveedor de acceso a Internet en todo caso.
 - d) Exclusivamente el titular de la sede que contiene el enlace.
 
-**6.** En el ámbito estatal, la creación de la sede de un departamento ministerial se formaliza, según el artículo 10 RD 203/2021, mediante:
+**6.** Un ministerio de la AGE va a crear una sede electrónica asociada a la sede del PAGe. ¿Con qué instrumento se formaliza su creación según el artículo 10.3 RD 203/2021?
 
 - a) Acuerdo de la Comisión Sectorial de Administración Electrónica.
 - b) Real decreto legislativo.
@@ -53,7 +53,7 @@
 - c) Es un cliente de firma electrónica de escritorio.
 - d) Sustituye a los registros de entrada y salida.
 
-**8.** ¿Qué real decreto regula la organización y los instrumentos operativos para la Administración Digital de la Administración del Estado y deroga el RD 806/2014?
+**8.** ¿Qué real decreto regula la organización y los instrumentos operativos para la Administración Digital de la Administración del Estado?
 
 - a) RD 1125/2024.
 - b) RD 4/2010.
@@ -431,7 +431,7 @@
 - c) Publicar las licitaciones de las Administraciones europeas.
 - d) Asignar identificadores DNS a las sedes nacionales.
 
-**62.** En la modalidad reforzada tradicional de Cl@ve Permanente, además de usuario y contraseña se utiliza:
+**62.** En la modalidad reforzada de Cl@ve Permanente, además de usuario y contraseña se utiliza:
 
 - a) Un certificado de sede del organismo destinatario como credencial personal.
 - b) El mismo PIN memorizado como única credencial adicional.
@@ -485,7 +485,7 @@
 - a) Comisiones Delegadas de Apoderamientos.
 - b) Juntas de Personal.
 - c) Unidades Responsables de Accesibilidad exclusivamente.
-- d) Comisiones Ministeriales para la Administración Digital.
+- d) Comisiones Ministeriales de Administración Digital.
 
 **70.** ¿A quién corresponde garantizar la integridad, veracidad y actualización de la información y servicios de una sede electrónica?
 
@@ -634,7 +634,7 @@
 - c) Your Europe.
 - d) EU Login exclusivamente.
 
-**91.** ¿Cuál de estas soluciones se asocia a la digitalización y el registro en oficinas integradas, con implantación histórica anterior a GEISER en numerosos ámbitos?
+**91.** Una oficina de registro quiere digitalizar lo presentado en ventanilla y remitir el asiento por SIR. ¿Cuál de estas soluciones proporciona esa funcionalidad?
 
 - a) Portafirmas.
 - b) TRAMA.
@@ -662,7 +662,7 @@
 - c) Notific@.
 - d) REG-AGE.
 
-**95.** Una aplicación requiere una interfaz común para integrar firma local y en servidor. Señale la solución que ofrece esa posibilidad.
+**95.** Una aplicación requiere un componente común para integrar firma local y en la nube. ¿Qué solución le permite combinar ambas modalidades?
 
 - a) DEHú.
 - b) ORVE.

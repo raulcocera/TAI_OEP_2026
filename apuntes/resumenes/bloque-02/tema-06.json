@@ -8,6 +8,7 @@
         {
           "title": "Clases de aprendizaje",
           "lines": [
+            "El **aprendizaje automático** se clasifica según el tipo de datos y de señal disponible para entrenar el modelo.",
             "Supervisado: ejemplos etiquetados. Clasificación predice clases; regresión, valores.",
             "No supervisado: descubre estructura; autosupervisado: objetivos obtenidos de los datos.",
             "Refuerzo: acciones guiadas por recompensas."
@@ -16,6 +17,7 @@
         {
           "title": "Entrenar y evaluar",
           "lines": [
+            "Un modelo se construye en fases separadas para evitar que la evaluación quede contaminada por los propios datos de entrenamiento.",
             "Entrenamiento ajusta parámetros; validación orienta la configuración; prueba estima generalización.",
             "Fuga de datos: uso de información que no estaría disponible en el uso real. Sobreajuste: aprender ruido o detalles del entrenamiento.",
             "Lote reúne ejemplos; época = pasada por el conjunto; inferencia aplica el modelo entrenado."
@@ -24,6 +26,7 @@
         {
           "title": "Métricas",
           "lines": [
+            "Distintas métricas valoran el acierto de un clasificador; elegir la métrica adecuada evita conclusiones engañosas.",
             "Exactitud: aciertos sobre el total. Precisión: aciertos entre los positivos predichos. Sensibilidad: positivos detectados entre los reales.",
             "F1 es la media armónica de precisión y sensibilidad.",
             "Con clase positiva rara, alta exactitud puede ocultar un mal detector."
@@ -32,6 +35,7 @@
         {
           "title": "Redes y Transformers",
           "lines": [
+            "Las **redes neuronales** son la base de los modelos actuales de IA, incluidos los Transformers que sustentan los modelos de lenguaje.",
             "Neurona: combina entradas y pesos, añade sesgo y aplica activación. La retropropagación calcula gradientes; el optimizador ajusta pesos.",
             "CNN: patrones locales; RNN: recurrencia; Transformer: atención.",
             "Atención pondera relaciones; no equivale a memoria persistente."
@@ -40,6 +44,7 @@
         {
           "title": "Tokens y generación",
           "lines": [
+            "Los modelos de lenguaje no manejan palabras directamente, sino tokens que generan de forma secuencial.",
             "Token no siempre es palabra. Los modelos autorregresivos predicen el siguiente token según el contexto.",
             "Greedy elige el más probable; muestreo introduce variabilidad.",
             "Cuantizar reduce precisión numérica y memoria; no garantiza la misma calidad."
@@ -48,6 +53,7 @@
         {
           "title": "Adaptación y herramientas",
           "lines": [
+            "Existen varias formas de especializar un modelo preentrenado para una tarea concreta sin reentrenarlo desde cero.",
             "Las instrucciones cambian el contexto; ajuste fino modifica parámetros; RAG añade información recuperada al contexto.",
             "Un agente usa herramientas y selecciona pasos; necesita permisos, límites y verificación.",
             "Recuperar fuentes no elimina los errores."
@@ -61,6 +67,7 @@
         {
           "title": "Riesgos y controles",
           "lines": [
+            "Un uso responsable de la IA exige identificar sus riesgos típicos y aplicar controles antes de automatizar decisiones.",
             "Sesgo, alucinaciones, fuga de datos, deriva y respuestas inseguras.",
             "Validar con datos representativos, vigilar deriva y revisar decisiones sensibles.",
             "Minimizar datos y permisos; un texto recuperado no autoriza acciones."
@@ -69,6 +76,7 @@
         {
           "title": "Arquitectura de BI",
           "lines": [
+            "La **inteligencia de negocio** organiza el flujo de datos desde las fuentes originales hasta los informes finales.",
             "Fuentes → integración y calidad → almacén → modelo analítico → cuadros de mando.",
             "ETL transforma antes de cargar; ELT, después.",
             "Data warehouse integra históricos; data mart focaliza un área."
@@ -77,6 +85,7 @@
         {
           "title": "Modelo dimensional",
           "lines": [
+            "Los almacenes de datos suelen organizarse con un **modelo dimensional** que facilita el análisis y las consultas agregadas.",
             "Hechos contienen medidas al grano definido; dimensiones dan contexto.",
             "Estrella conecta hechos con dimensiones; copo de nieve normaliza parte de ellas.",
             "Un porcentaje global se recalcula sobre los totales."
@@ -85,6 +94,7 @@
         {
           "title": "Indicadores",
           "lines": [
+            "Los **KPI** y su correcta visualización permiten seguir objetivos de negocio y evitar lecturas erróneas de los datos.",
             "KPI: medida ligada a objetivo; documenta fórmula, objetivo, responsable y periodicidad.",
             "90/100 y 60/200 → total 150/300 = 50 %, no 60 %.",
             "Líneas: evolución; barras: comparaciones; tablas: detalle."
@@ -93,6 +103,7 @@
         {
           "title": "OLTP frente a OLAP",
           "lines": [
+            "Son dos enfoques complementarios de procesamiento de datos, según se prioricen las transacciones o el análisis histórico.",
             "OLTP: operaciones breves y concurrentes; OLAP: consultas y agregaciones históricas.",
             "Roll-up agrega; drill-down baja al detalle. Slice fija un valor; dice toma un subconjunto.",
             "ROLAP: relacional; MOLAP: multidimensional; HOLAP: híbrido."
@@ -101,6 +112,7 @@
         {
           "title": "Procesamiento de datos",
           "lines": [
+            "Cuando el volumen de datos crece, el modo de procesarlos condiciona la latencia y las garantías de entrega.",
             "Batch procesa lotes; streaming, eventos conforme llegan, según las garantías del sistema.",
             "MapReduce transforma en pares, agrupa por clave y aplica reducción.",
             "Big Data no implica elegir NoSQL por defecto."

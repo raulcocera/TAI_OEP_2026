@@ -8,6 +8,7 @@
         {
           "title": "Qué guarda cada repositorio",
           "lines": [
+            "El **repositorio** organiza elementos del proyecto; el control de versiones añade historial e identificación de cambios.",
             "Código fuente: historial de cambios. Artefactos: binarios y paquetes construidos. Documentación: guías y referencias.",
             "Control de configuración: identifica elementos y versiones, y registra los cambios aprobados."
           ]
@@ -15,6 +16,7 @@
         {
           "title": "Construcción y documentación",
           "lines": [
+            "La generación de código y la construcción (build) automatizan tareas repetitivas antes de documentar el resultado.",
             "Una construcción reproducible fija versiones y declara dependencias.",
             "Herramientas CASE apoyan el modelado y el desarrollo; el código generado debe revisarse.",
             "Documentación de API, manual de uso y guía operativa sirven a lectores distintos."
@@ -23,6 +25,7 @@
         {
           "title": "Modelos de ciclo de vida",
           "lines": [
+            "Un **modelo** organiza las actividades del desarrollo clásico, frente a metodología (procedimientos) y framework (estructura adaptable).",
             "Cascada: fases secuenciales; modelo V: relaciona especificaciones con niveles de prueba.",
             "Incremental entrega por partes; iterativo revisa lo hecho; espiral se organiza alrededor del riesgo."
           ]
@@ -30,6 +33,7 @@
         {
           "title": "MÉTRICA y proceso unificado",
           "lines": [
+            "Son marcos de referencia clásicos para estructurar el ciclo de vida completo de un proyecto de desarrollo.",
             "MÉTRICA v3 cubre planificación, desarrollo y mantenimiento; desarrollo incluye viabilidad, análisis, diseño, construcción e implantación.",
             "El proceso unificado es iterativo; fases: inicio, elaboración, construcción y transición."
           ]
@@ -37,6 +41,7 @@
         {
           "title": "Scrum",
           "lines": [
+            "**Scrum** es el marco ágil más extendido, basado en roles, eventos e incrementos cortos y comprobables.",
             "Product Owner, Scrum Master y Developers. Sprint: un mes o menos, con Planificación, Daily, Revisión y Retrospectiva.",
             "Compromisos: Objetivo del Producto, Objetivo del Sprint y Definición de Terminado. El trabajo que no cumple esta última no forma parte del Incremento."
           ]
@@ -44,6 +49,7 @@
         {
           "title": "Kanban y XP",
           "lines": [
+            "Otros enfoques ágiles complementan a Scrum: uno centrado en el flujo de trabajo, otro en prácticas técnicas de ingeniería.",
             "Kanban visualiza el flujo, limita trabajo en curso y gestiona el avance.",
             "XP favorece prácticas técnicas como TDD, integración continua y programación en pareja.",
             "No confundas método de gestión con herramienta."
@@ -57,6 +63,7 @@
         {
           "title": "CI, entrega y despliegue",
           "lines": [
+            "Forman un continuo con automatización creciente, desde validar cada integración hasta llevarla a producción sin intervención.",
             "Integración continua: integrar a menudo y validar automáticamente.",
             "Entrega continua: versión desplegable; pasar a producción puede requerir decisión manual.",
             "Despliegue continuo: promoción a producción automatizada si supera controles."
@@ -65,6 +72,7 @@
         {
           "title": "Niveles y técnicas",
           "lines": [
+            "Las pruebas se organizan en niveles según el alcance verificado y en técnicas según la visibilidad del código.",
             "Unidad: pieza; integración: colaboración; sistema: producto; aceptación: necesidades.",
             "Caja negra: comportamiento externo, particiones de equivalencia y valores límite. Caja blanca: estructura interna y cobertura.",
             "Regresión busca efectos no deseados sobre lo que antes funcionaba."
@@ -73,6 +81,7 @@
         {
           "title": "Pruebas y automatización",
           "lines": [
+            "Automatizar pruebas sostiene la integración continua, aunque cada tipo de prueba mide un objetivo distinto de calidad.",
             "TDD: prueba que falla → cambio mínimo para que pase → refactorización.",
             "Rendimiento, carga, estrés, accesibilidad y seguridad son objetivos distintos.",
             "La cobertura cuantifica lo ejercitado, no asegura que las aserciones sean buenas."
@@ -81,6 +90,7 @@
         {
           "title": "Las tres áreas de Git",
           "lines": [
+            "**Git** es el sistema de control de versiones distribuido de referencia; su flujo básico mueve cambios por tres áreas.",
             "Directorio de trabajo → git add → índice → git commit → repositorio local.",
             "git diff: trabajo respecto al índice. git diff --staged: índice respecto al commit actual.",
             "push publica referencias; fetch trae datos sin integrar."
@@ -89,6 +99,7 @@
         {
           "title": "Integrar y corregir",
           "lines": [
+            "Git ofrece varias formas de combinar o deshacer cambios; elegir mal puede alterar un historial ya compartido.",
             "merge integra historias; rebase reaplica commits y cambia sus identificadores.",
             "revert crea un commit que invierte cambios; reset puede mover la referencia y modificar índice o trabajo según opción.",
             "Evita reescribir historial ya compartido."
@@ -97,6 +108,7 @@
         {
           "title": "Forjas y colaboración",
           "lines": [
+            "Las plataformas de desarrollo colaborativo añaden a Git un flujo de trabajo en equipo con revisión y trazabilidad.",
             "GitHub, GitLab y otras forjas añaden revisión, incidencias y automatización a Git.",
             "Rama → cambios → solicitud de integración → revisión y CI → fusión según política del equipo.",
             "Una etiqueta marca un punto; una release puede asociar notas y artefactos."

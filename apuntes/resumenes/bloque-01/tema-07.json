@@ -8,13 +8,15 @@
         {
           "title": "Principios y bases",
           "lines": [
-            "Licitud, lealtad, transparencia, finalidad, minimización, exactitud, conservación limitada y seguridad.",
+            "El RGPD exige que todo tratamiento de datos se apoye en un principio y en una base jurídica legítima.",
+            "Licitud, lealtad, transparencia, finalidad, minimización, exactitud, conservación limitada, integridad y confidencialidad. El responsable acredita el cumplimiento.",
             "Bases: consentimiento, contrato, obligación legal, interés vital, interés público o poderes públicos, e interés legítimo en sus términos."
           ]
         },
         {
           "title": "Actores",
           "lines": [
+            "El RGPD distingue papeles con responsabilidades distintas en el tratamiento de datos personales.",
             "Responsable: decide fines y medios. Encargado: trata por cuenta del responsable y conforme a sus instrucciones.",
             "Delegado: asesora y supervisa; no sustituye al responsable. AEPD: autoridad de control."
           ]
@@ -22,29 +24,33 @@
         {
           "title": "Derechos y plazos",
           "lines": [
+            "El RGPD reconoce a las personas varios derechos sobre sus datos, que deben atenderse en plazos tasados.",
             "Acceso, rectificación, supresión, limitación, portabilidad, oposición y garantías ante decisiones automatizadas.",
             "Responder en un mes desde la recepción; ampliable dos meses con aviso motivado dentro del primero."
           ]
         },
         {
-          "title": "Brechas y alto riesgo",
+          "title": "Brechas y evaluación de impacto",
           "lines": [
+            "Una brecha de seguridad y un tratamiento de alto riesgo activan obligaciones específicas de notificación y evaluación.",
             "El encargado avisa al responsable sin dilación indebida. El responsable notifica a la autoridad sin demora y, si es posible, dentro de 72 h desde que tiene constancia, salvo que el riesgo sea improbable.",
-            "Si hay alto riesgo, comunica también a los afectados, salvo excepción. La evaluación de impacto es previa cuando es probable que haya alto riesgo."
+            "Alto riesgo probable: aviso a los afectados, salvo excepción. Se documentan todas las brechas. La evaluación de impacto precede a tratamientos con alto riesgo probable."
           ]
         },
         {
-          "title": "Consentimiento y seguridad",
+          "title": "Consentimiento e identificación",
           "lines": [
+            "El consentimiento debe reunir requisitos estrictos, y existen técnicas para reducir el riesgo de identificación de las personas.",
             "Consentimiento libre, específico, informado e inequívoco; retirar debe ser tan fácil como prestar.",
-            "El RGPD no se aplica a datos que ya no permiten identificar razonablemente a la persona. Los datos seudonimizados siguen protegidos."
+            "Seudonimizar: la identificación exige información adicional. Anonimizar: la persona deja de ser identificable por medios razonables."
           ]
         },
         {
           "title": "Derechos digitales",
           "lines": [
+            "La LOPDGDD añade derechos digitales propios que completan la protección del RGPD en el entorno laboral y en redes.",
             "LOPDGDD: desconexión digital, intimidad frente a dispositivos de trabajo y reglas para videovigilancia y geolocalización.",
-            "Olvido y portabilidad digital tienen reglas propias; no confundir con su régimen general en el RGPD."
+            "Olvido en buscadores: desindexación por nombre. Olvido en redes: supresión de los datos publicados en los casos del art. 94."
           ]
         }
       ]
@@ -55,20 +61,23 @@
         {
           "title": "La lógica del riesgo",
           "lines": [
+            "El Reglamento europeo de IA gradúa sus exigencias según el riesgo que plantea cada sistema.",
             "Reglamento (UE) 2024/1689, directamente aplicable, modificado por el Reglamento (UE) 2026/1744.",
             "Distingue prácticas prohibidas, alto riesgo, obligaciones de transparencia y modelos de uso general."
           ]
         },
         {
-          "title": "Prohibición frente a alto riesgo",
+          "title": "Prácticas prohibidas y alto riesgo",
           "lines": [
+            "Ciertos usos de la IA están vedados por su riesgo inaceptable, y otros se consideran de alto riesgo sujeto a control.",
             "Prohibidos en los términos del art. 5: ciertos usos manipuladores, puntuación social y otros en los supuestos previstos.",
-            "Alto riesgo no significa prohibido: exige gestión de riesgos, datos, documentación, supervisión humana y conformidad."
+            "Los sistemas de alto riesgo se someten a gestión de riesgos, gobernanza de datos, documentación, supervisión humana y evaluación de conformidad."
           ]
         },
         {
           "title": "Anexo I y anexo III",
           "lines": [
+            "Dos anexos del Reglamento delimitan qué sistemas se consideran de alto riesgo según su uso o su producto.",
             "Anexo I: determinados productos o componentes de seguridad sujetos a evaluación externa de conformidad.",
             "Anexo III: usos enumerados, como selección de personal. Si un sistema de ese anexo elabora perfiles de personas físicas, es de alto riesgo."
           ]
@@ -76,6 +85,7 @@
         {
           "title": "Calendario esencial",
           "lines": [
+            "El Reglamento entra en aplicación de forma escalonada, con fechas distintas según el tipo de obligación.",
             "Aplicación general: 2 de agosto de 2026, salvo reglas especiales.",
             "Alto riesgo, capítulo III, secciones 1–3: anexo III desde el 2 de diciembre de 2027; anexo I desde el 2 de agosto de 2028, salvo art. 6.5."
           ]
@@ -83,6 +93,7 @@
         {
           "title": "Transparencia y modelos",
           "lines": [
+            "Más allá del riesgo, el Reglamento impone obligaciones de transparencia y reglas propias para los modelos de uso general.",
             "Distingue aviso de interacción con IA, marcado de contenido sintético y divulgación de ultrafalsificaciones conforme al art. 50.",
             "Modelos de uso general: obligaciones propias, reforzadas cuando existe riesgo sistémico."
           ]
@@ -90,9 +101,9 @@
         {
           "title": "Gobernanza y derechos",
           "lines": [
-            "AESIA es la agencia española especializada; en la UE intervienen la Oficina de IA y otras autoridades.",
-            "Se puede reclamar ante vigilancia de mercado; hay derecho a explicación en los supuestos del art. 86.",
-            "Cumplir el reglamento de IA no sustituye al RGPD."
+            "La supervisión del Reglamento se reparte entre organismos nacionales y europeos, y reconoce derechos a los afectados.",
+            "AESIA: agencia española especializada. La vigilancia de mercado se distribuye por ámbitos. La Oficina de IA forma parte de la Comisión Europea.",
+            "Reclamación ante vigilancia de mercado y explicación de ciertas decisiones (art. 86). Si se tratan datos personales, también se aplica el RGPD."
           ]
         }
       ]

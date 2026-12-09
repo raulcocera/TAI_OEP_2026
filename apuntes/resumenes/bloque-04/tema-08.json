@@ -8,6 +8,7 @@
         {
           "title": "Internet frente a Web",
           "lines": [
+            "No son sinónimos: la Web es una aplicación que funciona sobre la infraestructura global de Internet.",
             "Internet interconecta redes IP; la Web es uno de sus servicios.",
             "URI identifica; URL indica localización; URN designa por nombre durable.",
             "DNS resuelve nombres; un fragmento de URL se procesa normalmente en el cliente."
@@ -16,6 +17,7 @@
         {
           "title": "Métodos HTTP",
           "lines": [
+            "Cada método define una semántica de seguridad e idempotencia que condiciona cómo se puede reintentar o cachear.",
             "GET y HEAD son seguros e idempotentes; HEAD no incluye contenido de respuesta.",
             "PUT y DELETE son idempotentes en su efecto pretendido, aunque cambie la respuesta.",
             "POST no es idempotente por definición; PATCH tampoco lo garantiza."
@@ -24,6 +26,7 @@
         {
           "title": "Respuestas frecuentes",
           "lines": [
+            "El código de estado resume si la petición tuvo éxito, redirigió o falló, y por qué motivo.",
             "201 creado; 202 aceptado para procesamiento; 204 sin contenido.",
             "304 representación no modificada en consulta condicional; 303 dirige a recuperar otro recurso.",
             "401 requiere autenticación válida; 403 deniega; 404 no encontrado; 412 precondición fallida."
@@ -32,6 +35,7 @@
         {
           "title": "Negociación, estado y caché",
           "lines": [
+            "Cabeceras HTTP permiten elegir representación, validar cambios y decidir si reutilizar una respuesta guardada.",
             "Accept indica preferencia; Content-Type identifica el tipo del contenido enviado.",
             "ETag e If-None-Match validan caché; If-Match puede evitar sobrescribir cambios ajenos.",
             "no-store impide almacenar; no-cache puede almacenar, pero exige validar antes de reutilizar."
@@ -40,6 +44,7 @@
         {
           "title": "Versiones",
           "lines": [
+            "Las sucesivas versiones de HTTP mejoran el transporte subyacente sin cambiar su semántica básica.",
             "HTTP/1.1: formato textual y conexiones persistentes.",
             "HTTP/2: tramas binarias y multiplexación sobre TCP.",
             "HTTP/3: QUIC sobre UDP; mantiene la semántica HTTP."
@@ -48,6 +53,7 @@
         {
           "title": "Navegador y sesiones",
           "lines": [
+            "El navegador necesita mecanismos propios para mantener estado y comunicación en tiempo real con el servidor.",
             "Cookies pueden sostener sesiones: Secure, HttpOnly y SameSite cumplen funciones distintas.",
             "CORS regula acceso a respuestas entre orígenes; no sustituye autorización ni control CSRF.",
             "WebSocket: canal bidireccional; SSE: eventos del servidor al cliente."
@@ -61,6 +67,7 @@
         {
           "title": "Qué protege HTTPS",
           "lines": [
+            "HTTPS añade TLS a HTTP para proteger la comunicación, pero su garantía tiene límites concretos.",
             "HTTP sobre TLS protege confidencialidad e integridad en tránsito y autentica normalmente el servidor.",
             "Valida la identidad del servicio y la cadena; HTTPS no garantiza que el sitio sea fiable en sentido amplio.",
             "SSL está obsoleto; TLS 1.0 y 1.1 están deprecados."
@@ -69,6 +76,7 @@
         {
           "title": "Negociación TLS",
           "lines": [
+            "Antes de cifrar datos, cliente y servidor deben ponerse de acuerdo en versión, claves y protocolo.",
             "TLS 1.3: el cliente y el servidor negocian y derivan claves para proteger la sesión.",
             "SNI indica el nombre del servidor; ALPN negocia protocolo de aplicación como h2.",
             "0-RTT con reanudación presenta riesgo de repetición; no equivale a una petición ordinaria."
@@ -77,6 +85,7 @@
         {
           "title": "Certificados",
           "lines": [
+            "El certificado vincula una clave pública a una identidad; validarlo correctamente es clave de la seguridad TLS.",
             "Revisa cadena hasta una raíz de confianza, vigencia e identidad del servicio.",
             "La identidad del servidor se coteja con SAN, no con el Common Name (RFC 9525). Un certificado válido para otro host no basta.",
             "TLS mutuo añade autenticación del cliente mediante certificado."
@@ -85,6 +94,7 @@
         {
           "title": "Políticas de navegador",
           "lines": [
+            "Cabeceras y mecanismos que endurecen cómo el navegador trata la conexión y el contenido de una página.",
             "HSTS indica usar HTTPS en el futuro; precarga puede cubrir el primer acceso.",
             "Contenido mixto aparece al solicitar recursos inseguros desde una página segura.",
             "CSP limita fuentes y ejecución de contenido; no es una política de acceso CORS."
@@ -93,6 +103,7 @@
         {
           "title": "Arquitectura de servicio",
           "lines": [
+            "Distintos elementos intermedios median entre cliente y servidor para mejorar rendimiento o distribuir carga.",
             "Proxy directo actúa por el cliente; proxy inverso se sitúa delante de servidores.",
             "CDN acerca recursos a usuarios; balanceador reparte solicitudes o conexiones.",
             "Terminar TLS en un proxy cambia dónde se cifra: comprueba también el tramo interno."
@@ -101,6 +112,7 @@
         {
           "title": "Orden de diagnóstico",
           "lines": [
+            "Seguir el mismo orden en que se establece la conexión acota rápido dónde está el fallo web.",
             "DNS → conexión → negociación TLS → código HTTP → aplicación.",
             "Fallo de certificado no es 404; 502 suele indicar mala respuesta del servicio ascendente.",
             "No desactives la validación del certificado como solución."

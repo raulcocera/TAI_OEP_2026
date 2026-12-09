@@ -8,6 +8,7 @@
         {
           "title": "Capacidad frente a rendimiento",
           "lines": [
+            "Conviene distinguir las magnitudes que miden un enlace de las que miden el comportamiento real de la señal.",
             "Hz mide banda; baudios, símbolos/s; bit/s, bits por segundo.",
             "Con M = 2^k símbolos y k bits fijos por símbolo: bits/s = baudios × k.",
             "Latencia es retardo; jitter es variación del retardo; no son caudal."
@@ -16,6 +17,7 @@
         {
           "title": "Medios guiados",
           "lines": [
+            "Cada medio físico ofrece un compromiso distinto entre alcance, capacidad e inmunidad al ruido.",
             "Par trenzado: Ethernet habitual; Cat 6A soporta 10GBASE-T en canal de hasta 100 m.",
             "Coaxial: conductor central y blindaje; ejemplo, redes de cable DOCSIS.",
             "Fibra monomodo: más alcance; multimodo: enlaces cortos habituales."
@@ -24,6 +26,7 @@
         {
           "title": "Sentido y sincronía",
           "lines": [
+            "Determinan cómo circula la señal y cómo se combinan varias señales en un mismo medio.",
             "Símplex: un sentido; semidúplex: ambos por turnos; dúplex completo: ambos simultáneamente.",
             "PCM: muestreo → cuantificación → codificación.",
             "Multiplexar reúne señales: TDM por tiempo, FDM por frecuencia y WDM por longitud de onda."
@@ -32,6 +35,7 @@
         {
           "title": "Modulación y errores",
           "lines": [
+            "La modulación codifica bits en la señal; mecanismos simples ayudan a detectar errores en la recepción.",
             "FSK representa estados discretos mediante frecuencias; no es multiplexación.",
             "La paridad detecta un número impar de bits alterados."
           ]
@@ -39,6 +43,7 @@
         {
           "title": "Límite teórico del canal",
           "lines": [
+            "El teorema de Shannon fija la capacidad máxima teórica de un canal según su ancho de banda y el ruido presente.",
             "Shannon: C = B log₂(1 + S/N) para un canal con ruido blanco gaussiano.",
             "B: ancho de banda; S/N: relación señal/ruido en escala lineal, no en dB."
           ]
@@ -51,6 +56,7 @@
         {
           "title": "Equipos y conmutación",
           "lines": [
+            "Cada equipo opera a un nivel distinto, y el modo de conmutación define cómo se comparten los recursos del enlace.",
             "Repetidor regenera señal; switch reenvía tramas; router encamina paquetes.",
             "Conmutación de circuitos reserva recursos; por paquetes comparte enlaces estadísticamente.",
             "MPLS reenvía mediante etiquetas; LDP distribuye etiquetas."
@@ -59,6 +65,7 @@
         {
           "title": "Redes de acceso",
           "lines": [
+            "Las tecnologías de fibra actuales llevan el acceso de banda ancha hasta el propio domicilio del abonado.",
             "FTTH lleva fibra al hogar; PON comparte fibra con divisores pasivos.",
             "OLT: cabecera; ONT/ONU: extremo de abonado; XGS-PON: 10 Gbit/s simétricos nominales."
           ]
@@ -66,6 +73,7 @@
         {
           "title": "Acceso al abonado",
           "lines": [
+            "Recoge las tecnologías de acceso heredadas que aprovechan el cableado de cobre ya instalado en el hogar.",
             "ADSL usa par de cobre y ofrece tasas asimétricas; VDSL da más capacidad a distancias cortas.",
             "DOCSIS transmite sobre la red de cable coaxial o híbrida de fibra y coaxial."
           ]
@@ -73,6 +81,7 @@
         {
           "title": "Móviles",
           "lines": [
+            "Cada generación móvil cambia de núcleo de red y de acceso radio, y 5G añade perfiles de servicio diferenciados.",
             "4G: LTE con EPC. 5G SA: NR con núcleo 5GC; el NSA inicial depende de LTE/EPC.",
             "5G: eMBB capacidad, URLLC baja latencia y alta fiabilidad, mMTC conexión masiva."
           ]
@@ -80,6 +89,7 @@
         {
           "title": "Inalámbricas de corto alcance",
           "lines": [
+            "Tecnologías radio de proximidad para redes locales, dispositivos de bajo consumo e identificación sin contacto.",
             "Wi-Fi 6/6E: 802.11ax; Wi-Fi 7: 802.11be.",
             "BLE prioriza bajo consumo; NFC funciona a muy corta distancia."
           ]

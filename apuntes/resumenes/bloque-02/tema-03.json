@@ -8,6 +8,7 @@
         {
           "title": "Qué define un tipo abstracto",
           "lines": [
+            "El **TAD** separa interfaz de implementación, por eso cada estructura concreta ofrece costes distintos.",
             "Un TAD define operaciones y comportamiento, no cómo se almacena.",
             "Array: acceso por índice O(1); búsqueda no ordenada O(n) en peor caso.",
             "Lista enlazada: acceso por posición O(n); insertar al inicio O(1) si se dispone de la cabeza."
@@ -16,6 +17,7 @@
         {
           "title": "Pilas, colas y montículos",
           "lines": [
+            "Cada estructura restringe el orden de acceso para resolver un problema concreto de gestión de datos.",
             "Pila: LIFO. Cola: FIFO. Deque: opera por ambos extremos.",
             "Cola de prioridad extrae por prioridad, no por llegada salvo desempate.",
             "Montículo binario: raíz O(1); insertar/extraer O(log n). No es un vector ordenado."
@@ -24,6 +26,7 @@
         {
           "title": "Árboles",
           "lines": [
+            "Los **árboles** organizan datos jerárquicamente, permitiendo búsquedas y recorridos más eficientes que una lista.",
             "ABB: menores a la izquierda; mayores a la derecha (política de duplicados aparte).",
             "Preorden: raíz antes; inorden: raíz entre subárboles; postorden: raíz después.",
             "AVL: diferencia de alturas de hasta 1 en cada nodo."
@@ -32,6 +35,7 @@
         {
           "title": "Grafos",
           "lines": [
+            "Un **grafo** modela relaciones entre elementos; su representación y recorrido condicionan el coste de los algoritmos.",
             "Lista de adyacencia: O(V + E); matriz: O(V²) y consulta directa de arista.",
             "BFS usa cola y halla caminos mínimos por número de aristas (grafos sin pesos); DFS usa pila o recursión.",
             "Dijkstra exige pesos no negativos; Kruskal y Prim buscan un árbol de expansión mínima."
@@ -40,6 +44,7 @@
         {
           "title": "Hash",
           "lines": [
+            "Las **tablas hash** buscan acceso casi directo mediante una función que mapea claves a posiciones.",
             "Colisión: distintas claves llegan a la misma posición. Encadenamiento: cubeta con colección.",
             "Sondeo lineal: sigue por posiciones consecutivas dando la vuelta si hace falta.",
             "Buen reparto y carga controlada: búsqueda típica O(1); peor caso O(n)."
@@ -48,6 +53,7 @@
         {
           "title": "Direcciones y registros",
           "lines": [
+            "Calcular la **dirección** de un elemento permite acceder a él sin recorrer la estructura completa.",
             "Array: base + índice × tamaño, numerando desde cero.",
             "Matriz por filas: (fila × columnas + columna) × tamaño; por columnas: (columna × filas + fila) × tamaño.",
             "Registro fijo: cabecera + índice × longitud de registro."
@@ -61,6 +67,7 @@
         {
           "title": "Búsqueda y complejidad",
           "lines": [
+            "La notación de **complejidad** permite comparar algoritmos independientemente del hardware.",
             "Binaria: vector ordenado, O(log n); lineal: no exige orden, O(n).",
             "O: cota superior; Ω: inferior; Θ: ajustada. Indica el caso analizado.",
             "Un bucle que duplica el índice positivo hasta n itera Θ(log n)."
@@ -69,6 +76,7 @@
         {
           "title": "Ordenación",
           "lines": [
+            "Elegir el algoritmo de **ordenación** adecuado depende del tamaño de los datos y de si ya están casi ordenados.",
             "Inserción usual: estable, útil con entrada casi ordenada. Selección usual: pocos intercambios, no estable.",
             "Mezcla: Θ(n log n), estable con desempate adecuado. Quicksort: media Θ(n log n), peor Θ(n²).",
             "Heapsort: O(n log n) en peor caso."
@@ -77,6 +85,7 @@
         {
           "title": "Diseño y comprobación",
           "lines": [
+            "Las técnicas de **diseño** de algoritmos guían cómo descomponer un problema antes de verificar la solución.",
             "Recursión: caso base y avance hacia él. Divide y vencerás: dividir, resolver, combinar.",
             "Voraz: decisión local, sin garantía general de óptimo. Dinámica: reutiliza subproblemas.",
             "Probar vacío, extremos y duplicados."
@@ -85,6 +94,7 @@
         {
           "title": "Organización de ficheros",
           "lines": [
+            "El modo de **organización** de un fichero determina cómo se localizan sus registros en disco.",
             "Secuencial: recorrer; directa: buscar por dirección/clave; indexada: usar el índice.",
             "Sin metadatos ni registros partidos: ⌊bloque/registro⌋ registros por bloque.",
             "4096 B/120 B → 34 por bloque. Para 1000 se necesitan 30 bloques."
@@ -93,6 +103,7 @@
         {
           "title": "Texto y datos",
           "lines": [
+            "Los formatos de **intercambio de datos** definen cómo estructurar texto para que distintos sistemas lo interpreten igual.",
             "CSV serializa filas y campos; las comillas protegen delimitadores internos. JSON distingue objetos y arrays.",
             "XML: bien formado no implica válido frente a un esquema.",
             "Extensión y MIME no garantizan formato real."
@@ -101,6 +112,7 @@
         {
           "title": "Medios y compresión",
           "lines": [
+            "Formatos y **compresión** equilibran calidad y tamaño según el tipo de medio y el uso previsto.",
             "PNG sin pérdida; JPEG habitual con pérdida; GIF indexa colores; SVG es vectorial.",
             "Códec codifica; contenedor agrupa pistas. MP4 no es códec, H.264 sí.",
             "ZIP empaqueta y puede comprimir; TAR agrupa y se puede combinar con gzip."

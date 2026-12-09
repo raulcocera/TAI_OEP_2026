@@ -8,6 +8,7 @@
         {
           "title": "Ámbito de la LSSI-CE",
           "lines": [
+            "La LSSI-CE regula los servicios que se prestan a distancia por medios electrónicos, normalmente con contraprestación.",
             "Servicios prestados a distancia, por vía electrónica y a petición individual, normalmente a título oneroso.",
             "Puede financiarse con publicidad: que el usuario no pague no excluye por sí solo el servicio."
           ]
@@ -15,6 +16,7 @@
         {
           "title": "Contratación y publicidad",
           "lines": [
+            "La contratación electrónica y las comunicaciones comerciales tienen reglas propias de validez y de consentimiento.",
             "El contrato electrónico es válido si concurren sus requisitos; no necesita acuerdo previo sobre el medio.",
             "Publicidad electrónica: autorización previa como regla. Excepción: relación contractual previa, servicios o productos similares propios y opción de oponerse."
           ]
@@ -22,6 +24,7 @@
         {
           "title": "Identificar, autenticar, firmar",
           "lines": [
+            "Son tres conceptos distintos y progresivos que estructuran toda la confianza en las relaciones electrónicas.",
             "Identificar: determinar quién actúa. Autenticar: comprobarlo. Firmar: vincular al firmante con los datos firmados.",
             "eIDAS: niveles de garantía bajo, sustancial y alto para identificación."
           ]
@@ -29,6 +32,7 @@
         {
           "title": "Tipos de firma",
           "lines": [
+            "eIDAS distingue niveles de firma electrónica según su solidez técnica y su equivalencia con la firma manuscrita.",
             "Avanzada: vinculación única, identificación, control del firmante y detección de modificaciones.",
             "Cualificada: avanzada más certificado cualificado y dispositivo cualificado; equivale a la manuscrita."
           ]
@@ -36,6 +40,7 @@
         {
           "title": "Firma y sello",
           "lines": [
+            "La firma identifica a una persona física y el sello a una persona jurídica, con el mismo valor probatorio reforzado.",
             "Firma: persona física. Sello: persona jurídica; acredita origen e integridad.",
             "No puede denegarse efecto a una firma solo por ser electrónica o por no ser cualificada."
           ]
@@ -43,6 +48,7 @@
         {
           "title": "Certificados y confianza",
           "lines": [
+            "El certificado electrónico es la pieza que vincula una identidad con una clave, y su validez debe poder verificarse.",
             "El certificado vincula identidad y clave pública. Validar exige revisar vigencia, cadena y estado.",
             "Sello de tiempo: vincula datos a fecha y hora. No equivale a autenticación ni a firma."
           ]
@@ -55,6 +61,7 @@
         {
           "title": "Identificación frente a firma",
           "lines": [
+            "No todo trámite exige firma: la LPAC distingue cuándo basta con identificarse y cuándo es necesario firmar.",
             "Art. 11 LPAC: como regla general basta acreditar identidad.",
             "Firma: solicitudes, declaraciones responsables o comunicaciones, recursos, desistimientos y renuncias."
           ]
@@ -62,6 +69,7 @@
         {
           "title": "DNI electrónico",
           "lines": [
+            "El DNIe incorpora un chip con certificados que permiten identificarse y firmar electrónicamente.",
             "El chip contiene certificados de autenticación y firma. El PIN protege el uso de las claves.",
             "MiDNI y su QR acreditan presencialmente la identidad en los usos previstos; no sustituyen por sí solos a una firma cualificada."
           ]
@@ -69,6 +77,7 @@
         {
           "title": "DNI: renovación y duplicado",
           "lines": [
+            "La renovación y el duplicado del DNI siguen plazos propios que afectan a su vigencia.",
             "Solicitud ordinaria de renovación: últimos 180 días de vigencia.",
             "Duplicado conserva la vigencia; si se expide en los últimos 90 días, toma la vigencia de una renovación."
           ]
@@ -76,6 +85,7 @@
         {
           "title": "Cartera europea",
           "lines": [
+            "La cartera europea de identidad digital es un instrumento distinto del DNIe pensado para su uso en toda la UE.",
             "eIDAS regula la cartera europea de identidad digital para identificarse y presentar atributos verificables.",
             "DNI físico, MiDNI, Cl@ve y cartera europea no son el mismo instrumento."
           ]
@@ -83,6 +93,7 @@
         {
           "title": "Firma de la Administración",
           "lines": [
+            "Cuando actúa de forma automatizada, la Administración usa sus propios mecanismos de firma y verificación.",
             "Actuación automatizada: sello electrónico o código seguro de verificación, según el sistema previsto.",
             "CSV: permite verificar autenticidad e integridad cotejando en la sede correspondiente."
           ]
@@ -90,6 +101,7 @@
         {
           "title": "Década Digital 2030",
           "lines": [
+            "Es la estrategia europea que fija objetivos de digitalización para esta década.",
             "Cuatro ámbitos: competencias, infraestructuras, empresas y servicios públicos digitales.",
             "Entre sus metas: al menos el 80 % de la población de 16 a 74 años con competencias digitales básicas."
           ]

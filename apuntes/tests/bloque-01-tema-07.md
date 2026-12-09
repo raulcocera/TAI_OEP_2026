@@ -6,7 +6,7 @@
 
 **1.** ¿Cuál es la naturaleza de la Carta de Derechos Digitales española de 2021?
 
-- a) Instrumento orientativo que no crea por sí mismo nuevos derechos fundamentales mediante una ley autónoma.
+- a) Marco orientativo sobre derechos en el entorno digital, sin carácter normativo.
 - b) Reglamento europeo de aplicación directa.
 - c) Ley orgánica que sustituye a la LOPDGDD.
 - d) Real decreto que deroga el RGPD.
@@ -32,7 +32,7 @@
 - c) En vestuarios, aseos, comedores y lugares análogos de descanso o esparcimiento.
 - d) En cualquier entrada de acceso al edificio.
 
-**5.** El Reglamento europeo de inteligencia artificial (RIA) se aprobó mediante:
+**5.** ¿Qué norma establece el Reglamento europeo de inteligencia artificial (RIA)?
 
 - a) Reglamento (UE) 2024/1183.
 - b) Reglamento (UE) 2022/2065.
@@ -81,7 +81,7 @@
 - c) Un año, no renovable.
 - d) Tres años, renovable.
 
-**12.** Una Administración determina las finalidades y los medios del tratamiento y contrata alojamiento siguiendo sus instrucciones. ¿Qué papel desempeña la empresa de alojamiento en ese tratamiento?
+**12.** Una Administración determina los fines y medios del tratamiento y contrata a una empresa que aloja los datos por cuenta de la Administración y sigue sus instrucciones. ¿Qué papel desempeña esa empresa?
 
 - a) Delegado de protección de datos.
 - b) Responsable necesariamente.
@@ -144,10 +144,10 @@
 - c) Cuando sea improbable que entrañe un riesgo para los derechos y libertades de las personas físicas.
 - d) Siempre que afecte a menos de cien interesados.
 
-**21.** Según el artículo 4 RGPD, ¿qué diferencia existe entre la seudonimización y una anonimización efectiva?
+**21.** Una entidad sustituye los nombres por códigos y conserva por separado una tabla que permite relacionarlos con las personas. ¿Cómo afecta esta medida a la aplicación del RGPD?
 
 - a) Los datos seudonimizados quedan siempre excluidos del RGPD.
-- b) Ambas técnicas son equivalentes a efectos jurídicos.
+- b) La separación física de la tabla convierte por sí sola los datos en anónimos.
 - c) La anonimización exige conservar una tabla de correspondencias que permita identificar a todos los interesados.
 - d) Los datos seudonimizados siguen siendo personales cuando pueden atribuirse a una persona mediante información adicional.
 
@@ -190,7 +190,7 @@
 
 - a) Multa obligatoria del 4 % de su presupuesto.
 - b) Suspensión automática de todos sus servicios electrónicos.
-- c) Resolución de apercibimiento y medidas para el cese o corrección de los efectos.
+- c) Declaración de la infracción y, cuando proceda, medidas para que cese la conducta o se corrijan sus efectos.
 - d) Pérdida de su personalidad jurídica.
 
 **28.** En caso de especial complejidad o elevado número de solicitudes, ¿cuánto puede ampliarse el plazo ordinario de respuesta a una solicitud de ejercicio de derechos, según el artículo 12.3 RGPD?
@@ -235,12 +235,12 @@
 - c) 7,5 millones de euros o el 1 %, si es superior.
 - d) 20 millones de euros o el 4 %, si es superior.
 
-**34.** Según el artículo 34 LOPDGDD, las designaciones y ceses del DPD deben comunicarse a la autoridad competente en:
+**34.** ¿En qué plazo deben comunicarse las designaciones y ceses del delegado de protección de datos, conforme al artículo 34.3 y a la disposición adicional tercera LOPDGDD?
 
-- a) Diez días.
+- a) Diez días hábiles.
 - b) Dos meses.
 - c) Un mes.
-- d) Quince días.
+- d) Diez días naturales.
 
 **35.** El bloqueo de datos del artículo 32 LOPDGDD tiene por finalidad:
 
@@ -312,7 +312,7 @@
 - c) Judicial y firme.
 - d) No vinculante.
 
-**45.** El artículo 27 RIA exige, para determinados despliegues de alto riesgo, la evaluación indicada en una de las opciones. Señálela.
+**45.** Un organismo público va a desplegar un sistema de IA de alto riesgo para seleccionar personal, supuesto del anexo III. ¿Qué evaluación exige el artículo 27 RIA antes del primer uso?
 
 - a) Evaluación de impacto de protección de datos del artículo 35 RGPD exclusivamente.
 - b) Evaluación de impacto sobre los derechos fundamentales.

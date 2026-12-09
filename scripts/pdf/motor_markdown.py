@@ -84,6 +84,11 @@ body.tai-tema { max-width: none; }
 """
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
+    # Se fija el tipo MIME de los módulos de Mermaid para evitar valores
+    # incorrectos procedentes de la configuración del sistema.
+    extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map,
+                       ".mjs": "text/javascript"}
+
     def log_message(self, *args):
         pass
 

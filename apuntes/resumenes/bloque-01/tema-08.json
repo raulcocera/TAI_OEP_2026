@@ -8,6 +8,7 @@
         {
           "title": "Derecho o deber de uso",
           "lines": [
+            "La relación electrónica con la Administración es un derecho para las personas físicas y una obligación para otros sujetos.",
             "Personas físicas: eligen canal salvo obligación. Personas jurídicas y entidades sin personalidad: obligadas.",
             "También profesionales colegiados por razón de su actividad, representantes de obligados y empleados públicos según su régimen."
           ]
@@ -15,6 +16,7 @@
         {
           "title": "Registro y plazos",
           "lines": [
+            "El registro electrónico funciona de forma continua, lo que exige reglas propias para el cómputo de plazos.",
             "Registro 24/7. Para plazos en días hábiles, lo presentado en inhábil cuenta en la primera hora del hábil siguiente, salvo norma especial.",
             "Días hábiles: excluyen sábados, domingos y festivos. Si el último es inhábil, vence el siguiente hábil."
           ]
@@ -22,6 +24,7 @@
         {
           "title": "Documentos y expediente",
           "lines": [
+            "El expediente electrónico y sus copias auténticas deben garantizar la integridad y la identidad del contenido original.",
             "Expediente: actuaciones y documentos ordenados; su remisión electrónica utiliza índice autenticado.",
             "Copia auténtica: garantiza identidad de órgano y contenido; tiene validez y eficacia del original."
           ]
@@ -29,6 +32,7 @@
         {
           "title": "Notificación electrónica",
           "lines": [
+            "La notificación electrónica se practica cuando el interesado accede a su contenido, no cuando se envía.",
             "Por comparecencia en sede, DEHú o ambos. Se practica al acceder a su contenido.",
             "Si es obligatoria o elegida, se entiende rechazada tras 10 días naturales sin acceso desde puesta a disposición."
           ]
@@ -36,14 +40,16 @@
         {
           "title": "Aviso y plazo máximo",
           "lines": [
+            "El aviso de notificación informa, pero no sustituye a la notificación ni determina por sí mismo el cómputo de plazos.",
             "El aviso por correo o móvil no es la notificación; su ausencia no invalida la notificación.",
-            "La puesta a disposición permite cumplir el plazo máximo de notificación, sin equivaler a acceso."
+            "La puesta a disposición en plazo cumple la obligación de notificar. Si se accede, el plazo para recurrir se cuenta desde el día siguiente al acceso."
           ]
         },
         {
           "title": "Papel y notificación fallida",
           "lines": [
-            "Si nadie recibe en domicilio: un segundo intento dentro de los tres días siguientes, en la franja opuesta respecto de las 15 h y con al menos tres horas de diferencia.",
+            "Cuando la notificación en papel resulta infructuosa, existen reglas subsidiarias hasta llegar al anuncio en el BOE.",
+            "Si nadie recibe en domicilio: segundo intento en los tres días hábiles siguientes, en la franja opuesta respecto de las 15 h y con al menos tres horas de diferencia.",
             "Si es infructuosa en los supuestos del art. 44, anuncio en el BOE."
           ]
         }
@@ -55,6 +61,7 @@
         {
           "title": "ENS y ENI",
           "lines": [
+            "ENS y ENI son los dos esquemas que garantizan, respectivamente, la seguridad y la interoperabilidad entre Administraciones.",
             "ENS: protege información, servicios y sistemas (RD 311/2022).",
             "ENI: permite compartir y conservar información utilizable entre Administraciones (RD 4/2010)."
           ]
@@ -62,27 +69,31 @@
         {
           "title": "ENS: dimensiones y categoría",
           "lines": [
+            "El ENS valora cada sistema en varias dimensiones de seguridad, y la más exigente fija su categoría global.",
             "Disponibilidad, autenticidad, integridad, confidencialidad y trazabilidad.",
-            "Nivel de cada dimensión: bajo, medio o alto. El superior determina la categoría del sistema: básica, media o alta."
+            "Nivel por dimensión: bajo, medio o alto. El mayor fija la categoría del sistema: básica, media o alta. Cada dimensión conserva su nivel."
           ]
         },
         {
           "title": "ENS: gestión y control",
           "lines": [
+            "El ENS exige una gestión continua del riesgo, con revisiones periódicas que varían según la categoría del sistema.",
             "Seguridad integral, gestión de riesgos, prevención, detección, respuesta y reevaluación.",
-            "Media y alta: auditoría ordinaria al menos cada dos años; extraordinaria ante modificaciones sustanciales. Básica: autoevaluación."
+            "Al menos cada dos años: autoevaluación para básica y auditoría para media y alta. En media o alta, los cambios sustanciales en seguridad exigen auditoría extraordinaria."
           ]
         },
         {
           "title": "Responsabilidades",
           "lines": [
+            "El ENS distingue varios roles de responsabilidad, cada uno con funciones propias sobre la seguridad del sistema.",
             "Distingue responsables de información, servicio, seguridad y sistema.",
-            "Las guías CCN-STIC serie 800 orientan la implantación; no son por sí solas el real decreto."
+            "Las ITS son obligatorias. Las guías CCN-STIC 800 orientan la implantación y forman parte de la documentación de auditoría."
           ]
         },
         {
           "title": "ENI: tres dimensiones",
           "lines": [
+            "El ENI estructura la interoperabilidad en tres dimensiones para que la información pueda compartirse entre organismos.",
             "Organizativa, semántica y técnica; considera también interoperabilidad a lo largo del tiempo.",
             "Estándares, reutilización de servicios y políticas de gestión documental sostienen el intercambio."
           ]
@@ -90,6 +101,7 @@
         {
           "title": "NTI y registro",
           "lines": [
+            "Las normas técnicas de interoperabilidad concretan el ENI, y SICRES y SIR permiten el intercambio registral.",
             "Las NTI concretan reglas de documento, expediente, digitalización, firma e intermediación.",
             "SICRES normaliza el intercambio registral. SIR es la infraestructura que lo realiza."
           ]

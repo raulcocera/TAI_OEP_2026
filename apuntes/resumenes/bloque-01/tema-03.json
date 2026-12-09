@@ -8,6 +8,7 @@
         {
           "title": "Composición y función constitucional",
           "lines": [
+            "El Gobierno dirige la acción política y administrativa del Estado y ejerce la función ejecutiva.",
             "Presidente, vicepresidentes si los hay y ministros. Dirige la política interior y exterior, la Administración civil y militar y la defensa (arts. 97–98 CE).",
             "Ejerce la **función ejecutiva** y la **potestad reglamentaria**."
           ]
@@ -15,13 +16,15 @@
         {
           "title": "Órganos del Gobierno y de apoyo",
           "lines": [
+            "Junto al Consejo de Ministros existen órganos de preparación y apoyo que facilitan su funcionamiento.",
             "**Consejo de Ministros y Comisiones Delegadas** son órganos colegiados. Las Delegadas resuelven asuntos que no deban elevarse al Consejo.",
-            "La **Comisión General de Secretarios de Estado y Subsecretarios** prepara asuntos sin decidir por delegación. El Secretariado presta apoyo técnico y los Gabinetes asesoran."
+            "La **Comisión General de Secretarios de Estado y Subsecretarios** prepara asuntos sin decidir. El Secretariado presta apoyo técnico y los Gabinetes asesoran."
           ]
         },
         {
           "title": "Investidura, nombramiento y cese",
           "lines": [
+            "La investidura liga la formación del Gobierno a la confianza del Congreso y marca el inicio y el fin del mandato.",
             "El Rey propone tras consultar a los grupos políticos con representación parlamentaria. Mayoría **absoluta** del Congreso o **simple** en segunda votación, 48 h después.",
             "Si pasan **2 meses** desde la primera votación sin investidura, el Rey disuelve ambas Cámaras con refrendo del presidente del Congreso.",
             "El Rey nombra a vicepresidentes y ministros a propuesta del presidente. Cese del Gobierno tras elecciones generales, pérdida de confianza, dimisión o fallecimiento del presidente."
@@ -30,23 +33,25 @@
         {
           "title": "Atribuciones y delegación",
           "lines": [
+            "El presidente dirige al Gobierno, pero puede delegar ciertas funciones en órganos colegiados inferiores.",
             "El presidente dirige y coordina. Cada ministro ejerce la potestad reglamentaria en su departamento.",
             "El Consejo aprueba proyectos de ley, incluido el de Presupuestos, y reglamentos de su competencia.",
-            "A propuesta del presidente, el Consejo puede delegar **funciones administrativas** en las Comisiones Delegadas o asumir un asunto suyo por **acuerdo motivado** (avocación)."
+            "El Consejo puede delegar **funciones administrativas** en las Comisiones Delegadas o asumir un asunto suyo por **acuerdo motivado** (avocación)."
           ]
         },
         {
           "title": "Instrumentos normativos",
           "lines": [
+            "El Gobierno dispone de normas con fuerza de ley distintas del reglamento, cada una con su propio procedimiento.",
             "**Real decreto legislativo** · Delegación de las Cortes, por ley de bases para texto articulado o ley ordinaria para texto refundido.",
-            "**Real decreto-ley** · Extraordinaria y urgente necesidad. El Congreso convalida o deroga en **30 días** desde la promulgación.",
-            "Un real decreto reglamentario tiene rango superior a una orden ministerial reglamentaria."
+            "**Real decreto-ley** · Extraordinaria y urgente necesidad; el Congreso convalida o deroga en **30 días**. El real decreto reglamentario tiene rango superior a la orden ministerial."
           ]
         },
         {
           "title": "Elaboración de normas",
           "lines": [
-            "**Consulta previa** · Antes del texto, **15 días naturales**. **Audiencia e información pública** · Sobre el texto redactado, **15 días hábiles**. Son plazos mínimos ordinarios.",
+            "La elaboración de reglamentos sigue trámites de participación previos a su aprobación definitiva.",
+            "**Consulta previa** · Antes del texto, **15 días naturales**. **Audiencia e información pública** · Sobre el texto redactado, **15 días hábiles**.",
             "Memoria de impacto preceptiva. En urgencia, dispensa de consulta previa y audiencia de **7 días hábiles** cuando proceda."
           ]
         }
@@ -58,14 +63,15 @@
         {
           "title": "Control y Gobierno en funciones",
           "lines": [
-            "**Congreso y Senado** controlan al Gobierno, incluso en funciones. Solo ante el **Congreso** responde solidariamente de su gestión política.",
-            "En funciones se limita al despacho ordinario, salvo urgencia acreditada o interés general justificado.",
-            "Quedan vedados la disolución, el referéndum consultivo y la cuestión de confianza. El Gobierno tampoco presenta proyectos de ley ni aprueba el proyecto de Presupuestos."
+            "El control parlamentario no cesa aunque el Gobierno esté en funciones.",
+            "**Congreso y Senado** controlan al Gobierno; ante el **Congreso** responde de su gestión.",
+            "Se limita al despacho ordinario, salvo urgencia o interés general; no disuelve, ni plantea referéndum o confianza, ni presenta proyectos."
           ]
         },
         {
           "title": "Cuestión de confianza",
           "lines": [
+            "Es la vía por la que el presidente somete su programa a la confianza del Congreso.",
             "El presidente, previa deliberación del Consejo de Ministros, la plantea sobre su programa o una declaración de política general.",
             "El Congreso vota tras **24 h** por mayoría **simple**. Si la deniega, dimite el Gobierno y se abre una investidura."
           ]
@@ -73,13 +79,15 @@
         {
           "title": "Moción de censura",
           "lines": [
-            "Mínimo **1/10** de diputados (35) y candidato alternativo. Votación tras **5 días**, con alternativas en los **2 primeros**.",
-            "Mayoría **absoluta** (176 de 350). Si prospera, dimite el Gobierno y queda investido el candidato. Si fracasa, sus firmantes esperan otro período de sesiones."
+            "Instrumento de la oposición para exigir responsabilidad y proponer candidato alternativo.",
+            "**1/10** de diputados (35) y candidato alternativo; votación tras **5 días** (alternativas en los 2 primeros).",
+            "Mayoría **absoluta** (176 de 350); si prospera, dimite el Gobierno y queda investido el candidato. Si fracasa, otro período de sesiones."
           ]
         },
         {
           "title": "Disolución ordinaria (art. 115 CE)",
           "lines": [
+            "Permite al presidente anticipar elecciones, con límites frente a su uso abusivo.",
             "El presidente propone tras deliberación del Consejo de Ministros. El Rey decreta y el presidente refrenda.",
             "Se impide con censura en trámite o antes de **1 año** desde la anterior, salvo el art. 99.5 CE."
           ]
@@ -87,21 +95,24 @@
         {
           "title": "Alarma, excepción y sitio",
           "lines": [
-            "**Alarma** · Gobierno hasta **15 días**. El Congreso recibe información y autoriza la prórroga.",
-            "**Excepción** · Gobierno con autorización previa del Congreso. Hasta **30 días**, prorrogables por otros **30** con autorización.",
-            "**Sitio** · Congreso por **mayoría absoluta**, a propuesta exclusiva del Gobierno."
+            "Tres estados excepcionales, con distinto grado de intervención parlamentaria.",
+            "**Alarma** · Gobierno hasta **15 días**; el Congreso recibe información y autoriza la prórroga.",
+            "**Excepción** · Autorización previa del Congreso, hasta **30 días**, prorrogables por otros **30**.",
+            "**Sitio** · Mayoría **absoluta** del Congreso, a propuesta exclusiva del Gobierno."
           ]
         },
         {
           "title": "Otras intervenciones de las Cámaras",
           "lines": [
+            "Las Cortes también intervienen en materias presupuestarias y en decisiones excepcionales.",
             "El Gobierno presenta el proyecto de Presupuestos y las Cortes examinan, enmiendan y aprueban.",
-            "Por **mayoría absoluta**, el Congreso autoriza el referéndum consultivo y el Senado las medidas del art. 155 tras requerimiento desatendido."
+            "**Mayoría absoluta**: el Congreso autoriza el referéndum consultivo; el Senado, el art. 155 tras requerimiento desatendido."
           ]
         },
         {
           "title": "Responsabilidad penal (art. 102 CE)",
           "lines": [
+            "Fuero especial del presidente y los ministros para exigir responsabilidad penal.",
             "Presidente y demás miembros del Gobierno ante la Sala de lo Penal del Tribunal Supremo.",
             "Por traición o delito contra la seguridad del Estado en el ejercicio de sus funciones, se exige iniciativa de **1/4** del Congreso (88) y mayoría **absoluta**."
           ]

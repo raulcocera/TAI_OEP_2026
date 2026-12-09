@@ -8,6 +8,7 @@
         {
           "title": "Qué administra el SO",
           "lines": [
+            "El **sistema operativo** intermedia entre aplicaciones y hardware mediante abstracciones de procesos, memoria y archivos.",
             "Gestiona CPU, memoria, dispositivos, archivos, usuarios y permisos.",
             "Una llamada al sistema cruza la frontera hacia el núcleo; la shell interpreta comandos.",
             "Monolítico: más servicios en el núcleo; micronúcleo: desplaza servicios a usuario."
@@ -16,6 +17,7 @@
         {
           "title": "Proceso, hilo y estados",
           "lines": [
+            "El proceso es la unidad que el SO planifica y aísla; el hilo permite concurrencia dentro de un mismo proceso.",
             "Hilos de un proceso comparten memoria y archivos, no pila ni registros.",
             "Listo espera CPU; bloqueado espera un evento. Finalizar E/S no implica ejecutar inmediatamente.",
             "Un cambio de contexto guarda y restaura el estado."
@@ -24,6 +26,7 @@
         {
           "title": "Planificación",
           "lines": [
+            "El planificador decide qué proceso ocupa la CPU para repartir el tiempo de ejecución según distintos criterios.",
             "FCFS: llegada; SJF: trabajo más corto; SRTF: versión apropiativa por tiempo restante.",
             "Round Robin reparte turnos; un quantum pequeño aumenta conmutaciones.",
             "Tiempo real duro: incumplir un plazo es un fallo."
@@ -32,6 +35,7 @@
         {
           "title": "IPC e interbloqueo",
           "lines": [
+            "Los mecanismos de sincronización coordinan procesos concurrentes y previenen bloqueos permanentes por recursos compartidos.",
             "Mutex protege la sección crítica. Semáforo controla permisos; tuberías, colas y memoria compartida permiten IPC.",
             "Interbloqueo: exclusión mutua, retención y espera, no expropiación y espera circular.",
             "Inanición: uno espera indefinidamente mientras otros progresan."
@@ -40,6 +44,7 @@
         {
           "title": "Memoria virtual",
           "lines": [
+            "Permite a cada proceso usar más memoria de la física disponible y aísla su espacio de direcciones del resto.",
             "Páginas y marcos de tamaño fijo. Tabla traduce; TLB guarda traducciones.",
             "Fallo de página no equivale a fallo de TLB. FIFO expulsa la más antigua; LRU, la menos recientemente usada.",
             "Paginación: posible fragmentación interna; segmentación variable: externa."
@@ -48,6 +53,7 @@
         {
           "title": "Archivos y E/S",
           "lines": [
+            "El sistema de archivos organiza los datos persistentes y la E/S coordina dispositivos y controladores con la CPU.",
             "Enlace duro: nombre del mismo objeto. Simbólico: referencia por ruta.",
             "Búfer regula ritmos; caché evita lecturas; spool encola trabajos.",
             "Journaling ayuda a recuperar coherencia, no sustituye un backup."
@@ -61,6 +67,7 @@
         {
           "title": "Windows",
           "lines": [
+            "Windows es el SO de escritorio más extendido; su sistema de archivos y su Registro definen seguridad y configuración.",
             "NTFS: ACL, journaling y compresión. exFAT favorece intercambio. El Registro de Windows guarda configuración.",
             "En Windows x64, System32 contiene binarios nativos; SysWOW64, componentes de 32 bits.",
             "Los servicios los administra el SCM."
@@ -69,6 +76,7 @@
         {
           "title": "Consolas y administración",
           "lines": [
+            "Las consolas de Windows permiten administrar el sistema mediante comandos en lugar de la interfaz gráfica.",
             "CMD trabaja principalmente con texto; PowerShell canaliza objetos entre cmdlets.",
             "Get-Process: procesos; Get-Service: servicios; Get-ChildItem: archivos y directorios.",
             "UAC facilita elevar privilegios, no sustituye las ACL de NTFS."
@@ -77,6 +85,7 @@
         {
           "title": "Unix y Linux",
           "lines": [
+            "Unix y Linux organizan el sistema en capas y gestionan el arranque hasta llegar al primer proceso de usuario.",
             "Kernel, shell y utilidades son capas distintas; Linux usa un núcleo monolítico modular.",
             "UEFI/BIOS → cargador → kernel y entorno inicial → proceso PID 1 (p. ej., systemd).",
             "systemctl gestiona unidades; journalctl consulta registros."
@@ -85,6 +94,7 @@
         {
           "title": "Rutas, sistemas y permisos",
           "lines": [
+            "La jerarquía de directorios y los permisos definen dónde está cada recurso y quién puede acceder a él.",
             "/etc: configuración; /var: datos variables; /dev: dispositivos; /proc: información virtual.",
             "ext4, XFS y Btrfs son sistemas de archivos. Montar enlaza uno con un punto del árbol.",
             "r=4, w=2, x=1; 750 = rwx/r-x/---. En directorios, x permite recorrerlos."
@@ -93,6 +103,7 @@
         {
           "title": "Herramientas Linux",
           "lines": [
+            "Son los comandos básicos para monitorizar procesos, discos y dispositivos desde la línea de comandos.",
             "ps/top: procesos; df: uso por sistema de archivos; du: espacio ocupado por archivos y directorios.",
             "lsblk: dispositivos de bloque; mount: montar; chown: propietario; chmod: modo.",
             "Una tubería conecta salida y entrada estándar; > trunca y >> añade."
@@ -101,6 +112,7 @@
         {
           "title": "Móviles",
           "lines": [
+            "Los sistemas operativos móviles adaptan el aislamiento de apps y la gestión de permisos a dispositivos y empresas.",
             "Android: núcleo Linux y runtime ART; aísla apps y controla permisos.",
             "iOS/iPadOS: núcleo XNU y APFS; sandbox, permisos y firma de código.",
             "MDM administra dispositivos y políticas."

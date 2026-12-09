@@ -6,8 +6,9 @@
       "subtitle": "Entrar, identificarse y tramitar",
       "cards": [
         {
-          "title": "Portal, sede y PAG",
+          "title": "Portal, sede y PAGe",
           "lines": [
+            "Portal, sede electrónica y Punto de Acceso General cumplen funciones distintas en el acceso a la Administración.",
             "Portal: informa y facilita acceso. Sede: dirección oficial con responsabilidad sobre integridad, veracidad y actualización.",
             "Punto de Acceso General (PAGe): facilita el acceso a información, servicios y sedes."
           ]
@@ -15,13 +16,15 @@
         {
           "title": "Carpeta Ciudadana",
           "lines": [
-            "Vista personalizada de datos, expedientes y trámites obtenidos de otros sistemas.",
-            "No sustituye al registro que recibe el escrito, a su expediente original ni a DEHú."
+            "Es el espacio personal que centraliza la consulta de expedientes y notificaciones del ciudadano.",
+            "Área personalizada de consulta de datos y expedientes de organismos integrados.",
+            "Para comparecer a una notificación pendiente, enlaza con DEHú."
           ]
         },
         {
           "title": "Cl@ve, certificado y firma",
           "lines": [
+            "Cl@ve, el certificado electrónico y el DNIe son medios distintos para identificarse o firmar ante la Administración.",
             "Cl@ve ofrece sistemas concertados de identificación; identificarse no implica firmar.",
             "Cl@ve Firma es firma en la nube en los supuestos habilitados. Certificado y DNIe son otros medios admitidos."
           ]
@@ -29,6 +32,7 @@
         {
           "title": "Validación y portafirmas",
           "lines": [
+            "Existen herramientas específicas para verificar firmas y certificados y para gestionar el circuito de firma de los documentos.",
             "@firma: validación de certificados y firmas. VALIDe: permite verificar firmas y certificados.",
             "AutoFirma: aplicación cliente para firmar. Portafirmas: gestiona el circuito de firmas."
           ]
@@ -36,15 +40,17 @@
         {
           "title": "Registro e interconexión",
           "lines": [
-            "REG-AGE recibe escritos y solicitudes. SIR interconecta registros; ORVE y GEISER son aplicaciones registrales.",
-            "SICRES define cómo se intercambian asientos; no es una oficina ni una aplicación."
+            "Varias aplicaciones comunes gestionan el registro de entrada y su transporte entre Administraciones.",
+            "REG-AGE: recepción de escritos y solicitudes. GEISER y ORVE: aplicaciones de registro.",
+            "SIR transporta los asientos. SICRES 4.0 define su modelo de intercambio."
           ]
         },
         {
           "title": "Canales y representación",
           "lines": [
+            "La Administración ofrece distintos canales de atención y mecanismos para acreditar la representación de terceros.",
             "Asistencia presencial, electrónica o telefónica según el servicio; oficinas de asistencia apoyan en digitalización y registro.",
-            "REA registra apoderamientos. La representación no es un sistema de identificación."
+            "REA: poderes inscritos. Representa: verificación de la habilitación de profesionales que representan a terceros."
           ]
         }
       ]
@@ -55,6 +61,7 @@
         {
           "title": "Intermediación de datos",
           "lines": [
+            "La intermediación de datos evita pedir al ciudadano documentos que la Administración ya puede consultar de otro organismo.",
             "PID permite consultar datos de otras Administraciones cuando procede, evitando solicitar al ciudadano documentos ya disponibles.",
             "SCSP facilita el intercambio de datos y certificados; no equivale a un registro de entrada."
           ]
@@ -62,13 +69,15 @@
         {
           "title": "Notificaciones",
           "lines": [
-            "Notific@ gestiona envíos; DEHú centraliza el acceso para destinatarios y representantes habilitados.",
-            "Carpeta Ciudadana y aviso por correo o móvil no sustituyen por sí solos a la comparecencia."
+            "Notifica y DEHú son los servicios comunes que gestionan el envío y el acceso a las notificaciones electrónicas.",
+            "Notifica distribuye los envíos del organismo. DEHú concentra el acceso para destinatarios y representantes habilitados.",
+            "La comparecencia se produce al acceder al contenido en sede o en DEHú. El aviso informa de la puesta a disposición."
           ]
         },
         {
           "title": "Directorios y conectividad",
           "lines": [
+            "DIR3, SIA y la Red SARA son infraestructuras comunes que identifican organismos, procedimientos y conexiones.",
             "DIR3 codifica unidades, organismos y oficinas. SIA inventaría procedimientos y servicios.",
             "Red SARA conecta Administraciones y servicios comunes: es infraestructura de comunicaciones."
           ]
@@ -76,6 +85,7 @@
         {
           "title": "Documento y archivo",
           "lines": [
+            "InSide y Archive gestionan, respectivamente, el expediente electrónico activo y su conservación posterior.",
             "InSide gestiona documentos y expedientes conforme al ENI; G-InSide genera estructuras interoperables.",
             "Archive apoya conservación y archivo de expedientes finalizados."
           ]
@@ -83,15 +93,17 @@
         {
           "title": "Facturas y reutilización",
           "lines": [
+            "FACe, CTT y datos.gob.es son servicios comunes orientados a la facturación electrónica y a la reutilización de información.",
             "FACe recibe facturas electrónicas dirigidas a las Administraciones adheridas. No es el registro general.",
             "CTT facilita reutilizar soluciones; datos.gob.es facilita localizar información pública reutilizable."
           ]
         },
         {
-          "title": "Mapa rápido de una solicitud",
+          "title": "Servicios transversales",
           "lines": [
-            "Entrar en sede → identificarse → firmar si corresponde → registrar → consultar seguimiento.",
-            "Si llega notificación: acceso en sede o DEHú según el canal habilitado; la alerta no es el acto."
+            "Un servicio puede declararse de uso obligatorio para toda la Administración cuando se considera transversal.",
+            "El Consejo Rector de la AEAD propone. La Comisión de Estrategia TIC declara la transversalidad.",
+            "Su uso es obligatorio y sustitutivo en el ámbito correspondiente, con las excepciones previstas."
           ]
         }
       ]

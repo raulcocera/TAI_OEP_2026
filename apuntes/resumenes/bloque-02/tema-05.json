@@ -8,6 +8,7 @@
         {
           "title": "Tres niveles",
           "lines": [
+            "La arquitectura ANSI/SPARC separa vistas de usuario, esquema lógico y almacenamiento físico para lograr independencia de datos.",
             "Externo: vistas; conceptual: esquema lógico global; interno: almacenamiento físico.",
             "Independencia física: cambiar índices sin cambiar esquema lógico. La lógica protege vistas frente a cambios conceptuales compatibles.",
             "El SGBD gestiona seguridad, integridad, concurrencia y recuperación."
@@ -16,6 +17,7 @@
         {
           "title": "Consulta y persistencia",
           "lines": [
+            "El SGBD transforma cada consulta en un plan de ejecución eficiente y gestiona cómo se almacenan físicamente los datos.",
             "Analizador valida; optimizador elige un plan; ejecutor aplica operadores.",
             "Almacenamiento y búfer gestionan páginas; catálogo conserva metadatos.",
             "Índice B+ favorece rangos; hash, igualdad. El índice tiene coste en escrituras."
@@ -24,6 +26,7 @@
         {
           "title": "Relación y restricciones",
           "lines": [
+            "El modelo relacional organiza los datos en tablas y usa claves para garantizar la integridad entre filas relacionadas.",
             "Fila/tupla; columna/atributo; grado = atributos; cardinalidad = tuplas.",
             "Candidata: superclave mínima; primaria: candidata elegida; foránea: referencia con integridad.",
             "Vista ordinaria: consulta guardada. Materializada: conserva resultado según su refresco."
@@ -32,6 +35,7 @@
         {
           "title": "Transacciones y registro",
           "lines": [
+            "Las transacciones agrupan operaciones que deben ejecutarse de forma fiable, y el registro permite recuperarlas tras un fallo.",
             "ACID: atomicidad, consistencia, aislamiento, durabilidad. La transferencia no puede quedar aplicada a medias.",
             "WAL: el registro se asegura antes de persistir las páginas afectadas.",
             "Redo reaplica; undo deshace cuando lo exige el mecanismo de recuperación."
@@ -40,6 +44,7 @@
         {
           "title": "Anomalías y aislamiento",
           "lines": [
+            "El nivel de aislamiento elegido determina qué anomalías de concurrencia pueden aparecer entre transacciones simultáneas.",
             "Sucia: leer sin confirmar; no repetible: releer fila modificada; fantasma: cambia el conjunto que satisface la condición.",
             "Serializable equivale a algún orden serial de las transacciones confirmadas; puede exigir reintentos.",
             "PostgreSQL: Read Uncommitted equivale a Read Committed; Repeatable Read evita fantasmas, no todas las anomalías."
@@ -48,6 +53,7 @@
         {
           "title": "Concurrencia",
           "lines": [
+            "El control de concurrencia evita que transacciones simultáneas interfieran entre sí o se bloqueen mutuamente.",
             "Bloqueos regulan acceso; MVCC mantiene versiones para que las lecturas tengan una instantánea.",
             "Interbloqueo: transacciones se esperan circularmente.",
             "Optimista valida al escribir o confirmar; pesimista reserva acceso con bloqueos."
@@ -61,6 +67,7 @@
         {
           "title": "Objetos y mapeo",
           "lines": [
+            "Los SGBD orientados a objetos y objeto-relacionales permiten representar datos complejos más cercanos a la programación.",
             "SGBD de objetos: identidad, clases, persistencia, relaciones y navegación.",
             "Objeto-relacional: conserva base relacional y amplía tipos/capacidades.",
             "ORM traduce entre objetos y tablas; no convierte el motor en orientado a objetos."
@@ -69,6 +76,7 @@
         {
           "title": "Clave-valor y documentos",
           "lines": [
+            "Las bases clave-valor y documentales priorizan la flexibilidad y velocidad frente a la rigidez del esquema relacional.",
             "Redis: clave → valor o estructura; TTL indica el tiempo restante; SET admite EX para fijar caducidad.",
             "MongoDB: documentos BSON; admite campos anidados y consultas sobre ellos.",
             "Documento flexible no significa ausencia de validación."
@@ -77,6 +85,7 @@
         {
           "title": "Columnas anchas y grafos",
           "lines": [
+            "Los modelos de columnas anchas y de grafos optimizan, respectivamente, grandes volúmenes distribuidos y relaciones complejas.",
             "Cassandra usa la clave de partición para agrupar filas y las columnas de clustering para ordenarlas dentro de la partición.",
             "Columnas anchas no son almacenamiento columnar analítico.",
             "Neo4j: nodos, relaciones y propiedades."
@@ -85,6 +94,7 @@
         {
           "title": "Partición y replicación",
           "lines": [
+            "Partición y replicación son las técnicas básicas para escalar y dar disponibilidad a un sistema distribuido.",
             "Partición reparte subconjuntos; replicación mantiene varias copias. Se pueden combinar.",
             "Líder-seguidores centraliza escrituras en el líder; varios líderes exigen resolver conflictos.",
             "Replicar no sustituye una copia recuperable."
@@ -93,6 +103,7 @@
         {
           "title": "CAP y cuórum",
           "lines": [
+            "El teorema CAP y las técnicas de cuórum explican los compromisos entre consistencia y disponibilidad en sistemas distribuidos.",
             "Ante partición de red, no se puede garantizar simultáneamente consistencia fuerte y disponibilidad según CAP.",
             "Consistencia eventual: sin nuevas escrituras, las réplicas convergen con el tiempo.",
             "R + W > N garantiza solapamiento con N réplicas fijas; no garantiza por sí solo linealizabilidad."
@@ -101,6 +112,7 @@
         {
           "title": "Elegir según el problema",
           "lines": [
+            "La elección del modelo de base de datos depende del tipo de consulta, relación y estructura que requiera el problema.",
             "Relacional: restricciones, transacciones y consultas cruzadas. Documental: datos agregados con estructura variable.",
             "Grafo: relaciones y recorridos. Clave-valor: accesos directos.",
             "2PC coordina confirmación distribuida; no es una política de backup."
